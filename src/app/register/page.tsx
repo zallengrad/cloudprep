@@ -5,10 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Cloud, Loader2 } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
-import {
-  fetchAuthProviderSettings,
-  formatAuthError,
-} from "@/lib/supabase/auth-helpers";
+import { formatAuthError } from "@/lib/supabase/auth-helpers";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import {
@@ -28,20 +25,6 @@ export default function RegisterPage() {
   const [error, setError] = React.useState<string | null>(null);
   const [successMsg, setSuccessMsg] = React.useState<string | null>(null);
   const [loading, setLoading] = React.useState(false);
-  const [googleLoading, setGoogleLoading] = React.useState(false);
-  const [googleEnabled, setGoogleEnabled] = React.useState<boolean | null>(
-    null
-  );
-
-  React.useEffect(() => {
-    let active = true;
-    fetchAuthProviderSettings().then((settings) => {
-      if (active) setGoogleEnabled(settings.googleEnabled);
-    });
-    return () => {
-      active = false;
-    };
-  }, []);
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -76,34 +59,6 @@ export default function RegisterPage() {
       setError("Gagal mendaftar. Silakan coba lagi.");
     } finally {
       setLoading(false);
-    }
-  }
-
-  async function handleGoogleLogin() {
-    if (googleLoading) return;
-    setError(null);
-    setGoogleLoading(true);
-    try {
-      const settings = await fetchAuthProviderSettings();
-      if (!settings.googleEnabled) {
-        setGoogleEnabled(false);
-        setError(formatAuthError("Unsupported provider: provider is not enabled"));
-        return;
-      }
-
-      const supabase = createClient();
-      const { error: oauthError } = await supabase.auth.signInWithOAuth({
-        provider: "google",
-        options: {
-          redirectTo: `${window.location.origin}/auth/callback?next=/dashboard`,
-        },
-      });
-      if (oauthError) setError(formatAuthError(oauthError.message));
-    } catch (err) {
-      console.error("[Google Register Error]", err);
-      setError("Gagal memulai pendaftaran dengan Google. Silakan coba lagi.");
-    } finally {
-      setGoogleLoading(false);
     }
   }
 
@@ -183,32 +138,6 @@ export default function RegisterPage() {
               Daftar Gratis
             </Button>
           </form>
-
-          {googleEnabled && (
-            <>
-              <div className="relative">
-                <div className="absolute inset-0 flex items-center">
-                  <span className="w-full border-t border-slate-200 dark:border-slate-800" />
-                </div>
-                <div className="relative flex justify-center text-xs uppercase">
-                  <span className="bg-white px-2 text-slate-500 dark:bg-slate-900 dark:text-slate-400">
-                    atau
-                  </span>
-                </div>
-              </div>
-
-              <Button
-                type="button"
-                variant="outline"
-                className="w-full"
-                disabled={googleLoading}
-                onClick={handleGoogleLogin}
-              >
-                {googleLoading && <Loader2 className="h-4 w-4 animate-spin" />}
-                Daftar dengan Google
-              </Button>
-            </>
-          )}
         </CardContent>
 
         <CardFooter className="justify-center text-sm text-slate-600 dark:text-slate-400">

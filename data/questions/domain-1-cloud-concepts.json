@@ -1,0 +1,948 @@
+[
+  {
+    "code": "CLF-D1-001",
+    "domainId": 1,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["cloud-economics"],
+    "text": {
+      "en": {
+        "stem": "A company wants to move from an on-premises data center to AWS to avoid large upfront investments in hardware and instead pay only for the compute resources it consumes. Which advantage of cloud computing does this describe?"
+      },
+      "id": {
+        "explanation": "Salah satu dari 6 keunggulan utama AWS Cloud adalah mengganti biaya modal tetap (Capital Expenditure / CapEx) dengan biaya variabel (Variable Expense / OpEx). Perusahaan tidak perlu membeli server di muka dan hanya membayar sesuai pemakaian aktual.",
+        "examTip": "Kata kunci 'avoid upfront investments' atau 'pay only for what you consume' selalu merujuk pada Trade fixed expense for variable expense (CapEx ke OpEx)."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Trade fixed expense for variable expense" },
+          "id": { "why": "Benar. Mengubah pembelian hardware di muka (CapEx/fixed expense) menjadi pembayaran sesuai pemakaian (OpEx/variable expense)." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Benefit from massive economies of scale" },
+          "id": { "why": "Salah. Economies of scale merujuk pada harga per unit yang lebih rendah karena skala agregat ratusan ribu pelanggan AWS." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Go global in minutes" },
+          "id": { "why": "Salah. Go global in minutes merujuk pada kemampuan men-deploy aplikasi ke berbagai AWS Regions di seluruh dunia dengan cepat." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Increase speed and agility" },
+          "id": { "why": "Salah. Agility merujuk pada kecepatan provisioning resource dalam hitungan menit dibanding berminggu-minggu." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Six Advantages of Cloud Computing",
+        "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D1-002",
+    "domainId": 1,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["well-architected"],
+    "text": {
+      "en": {
+        "stem": "Which pillar of the AWS Well-Architected Framework focuses on the ability to run workloads effectively, gain insight into operations, and continuously improve supporting processes?"
+      },
+      "id": {
+        "explanation": "Pilar Operational Excellence dalam AWS Well-Architected Framework berfokus pada menjalankan dan memantau sistem untuk memberikan nilai bisnis serta terus meningkatkan proses dan prosedur pendukung (termasuk automasi, IaC, dan runbooks).",
+        "examTip": "Ingat 6 pilar Well-Architected: Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization, dan Sustainability."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Operational Excellence" },
+          "id": { "why": "Benar. Operational Excellence berfokus pada eksekusi operasional, observabilitas, dan perbaikan proses secara berkelanjutan." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Reliability" },
+          "id": { "why": "Salah. Reliability berfokus pada kemampuan workload pulih dari kegagalan dan memenuhi permintaan secara konsisten." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Performance Efficiency" },
+          "id": { "why": "Salah. Performance Efficiency berfokus pada pemilihan tipe resource yang tepat dan mempertahankan efisiensi saat beban berubah." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Sustainability" },
+          "id": { "why": "Salah. Sustainability berfokus pada meminimalkan dampak lingkungan dari menjalankan workload di cloud." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Well-Architected Framework",
+        "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D1-003",
+    "domainId": 1,
+    "type": "multiple",
+    "correctCount": 2,
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["well-architected"],
+    "text": {
+      "en": {
+        "stem": "Which of the following are design principles of the Reliability pillar in the AWS Well-Architected Framework? (Select TWO.)"
+      },
+      "id": {
+        "explanation": "Prinsip desain pilar Reliability mencakup: Automatically recover from failure, Test recovery procedures, Scale horizontally to increase aggregate workload availability, Stop guessing capacity, dan Manage change in automation.",
+        "examTip": "Soal 'Select TWO' tidak punya nilai parsial! Untuk Reliability, cari kata kunci 'recover from failure', 'test recovery', atau 'scale horizontally'."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Automatically recover from failure" },
+          "id": { "why": "Benar. Memantau KPI dan memicu pemulihan otomatis saat ambang batas terlewati adalah prinsip inti Reliability." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": true,
+        "text": {
+          "en": { "label": "Scale horizontally to increase aggregate workload availability" },
+          "id": { "why": "Benar. Mengganti satu resource besar dengan beberapa resource kecil mengurangi dampak single point of failure." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Use serverless architectures" },
+          "id": { "why": "Salah. 'Use serverless architectures' adalah prinsip desain pilar Performance Efficiency." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Implement a strong identity foundation" },
+          "id": { "why": "Salah. Prinsip ini termasuk dalam pilar Security." }
+        }
+      },
+      {
+        "position": 5,
+        "correct": false,
+        "text": {
+          "en": { "label": "Adopt a consumption model" },
+          "id": { "why": "Salah. Prinsip ini termasuk dalam pilar Cost Optimization." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Reliability Pillar - AWS Well-Architected",
+        "url": "https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/design-principles.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D1-004",
+    "domainId": 1,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["caf"],
+    "text": {
+      "en": {
+        "stem": "A company is planning its cloud transformation using the AWS Cloud Adoption Framework (AWS CAF). Which perspective focuses on ensuring that cloud investments accelerate digital transformation ambitions and business outcomes?"
+      },
+      "id": {
+        "explanation": "AWS CAF memiliki 6 perspektif: 3 perspektif bisnis (Business, People, Governance) dan 3 perspektif teknis (Platform, Security, Operations). Perspektif Business memastikan investasi cloud selaras dengan hasil bisnis dan transformasi digital.",
+        "examTip": "Kelompokkan 6 perspektif CAF: Bisnis (Business, People, Governance) vs Teknis (Platform, Security, Operations)."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Business perspective" },
+          "id": { "why": "Benar. Business perspective menjembatani investasi cloud dengan target strategi dan hasil bisnis perusahaan." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Platform perspective" },
+          "id": { "why": "Salah. Platform perspective berfokus pada pembangunan arsitektur cloud, data, dan platform aplikasi." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Governance perspective" },
+          "id": { "why": "Salah. Governance perspective berfokus pada orkestrasi inisiatif cloud sambil memaksimalkan manfaat organisasi dan meminimalkan risiko." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "People perspective" },
+          "id": { "why": "Salah. People perspective berfokus pada budaya kerja, kesiapan SDM, dan pelatihan tim." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Cloud Adoption Framework (AWS CAF)",
+        "url": "https://aws.amazon.com/cloud-adoption-framework/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D1-005",
+    "domainId": 1,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["migration"],
+    "text": {
+      "en": {
+        "stem": "A retail company needs to migrate a legacy ERP application to AWS quickly without making any code or architecture changes. Which of the 7 Rs migration strategies should the company choose?"
+      },
+      "id": {
+        "explanation": "Rehosting (dikenal juga sebagai 'lift and shift') memindahkan aplikasi ke cloud tanpa mengubah arsitektur atau kode aplikasi. Strategi ini paling cepat untuk migrasi skala besar.",
+        "examTip": "Hafalkan cepat 7 Rs: Rehost = Lift & Shift, Replatform = Lift-Tinker-Shift, Refactor = Tulis ulang cloud-native, Repurchase = Pindah ke SaaS."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Rehost" },
+          "id": { "why": "Benar. Rehost (lift and shift) memindahkan aplikasi apa adanya ke AWS dengan cepat tanpa perubahan kode." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Refactor" },
+          "id": { "why": "Salah. Refactor memerlukan perancangan ulang aplikasi menggunakan fitur cloud-native, yang memakan waktu paling lama." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Repurchase" },
+          "id": { "why": "Salah. Repurchase berarti berpindah ke produk lain, biasanya ke layanan SaaS." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Retire" },
+          "id": { "why": "Salah. Retire berarti mematikan aplikasi yang sudah tidak diperlukan lagi." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Migration Strategies - AWS Prescriptive Guidance",
+        "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D1-006",
+    "domainId": 1,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["global-infrastructure"],
+    "text": {
+      "en": {
+        "stem": "How does AWS design Availability Zones (AZs) within an AWS Region to provide high availability and fault tolerance?"
+      },
+      "id": {
+        "explanation": "Setiap Availability Zone (AZ) terdiri dari satu atau lebih data center fisik yang terpisah secara geografis (berjarak beberapa kilometer) dengan pasokan listrik, pendingin, dan jaringan independen, namun terhubung lewat jaringan fiber ultra-low-latency.",
+        "examTip": "AZ = data center terpisah secara fisik dalam 1 Region, dihubungkan fiber latensi sangat rendah. Deploy di Multi-AZ = High Availability!"
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Each AZ consists of one or more discrete data centers with redundant power, networking, and connectivity, physically separated within a Region" },
+          "id": { "why": "Benar. Pemisahan fisik dan redundansi listrik/jaringan antar-AZ mencegah kegagalan lokal menjatuhkan seluruh Region." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Each AZ is located in a different country to ensure global disaster recovery" },
+          "id": { "why": "Salah. AZ selalu berada dalam satu AWS Region yang sama, bukan lintas negara." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AZs are edge caching locations used exclusively by Amazon CloudFront" },
+          "id": { "why": "Salah. Lokasi caching CloudFront disebut Edge Locations (Points of Presence), bukan Availability Zones." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "All AZs in a Region share a single power grid to minimize latency" },
+          "id": { "why": "Salah. AZ sengaja dipisah sumber listriknya agar pemadaman listrik tidak memengaruhi semua AZ sekaligus." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Regions and Availability Zones",
+        "url": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D1-007",
+    "domainId": 1,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["cloud-economics"],
+    "text": {
+      "en": {
+        "stem": "An e-commerce website experiences a 10x traffic spike during annual flash sales and returns to normal levels afterward. Which cloud computing concept allows the application to automatically add and remove compute capacity to match demand?"
+      },
+      "id": {
+        "explanation": "Elasticity adalah kemampuan menambah (scale out) dan mengurangi (scale in) kapasitas resource secara otomatis sesuai fluktuasi permintaan, sehingga perusahaan hanya membayar resource yang benar-benar dibutuhkan.",
+        "examTip": "Bedakan Elasticity (naik-turun otomatis sesuai beban) dengan High Availability (tetap online meski ada kegagalan komponen)."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Elasticity" },
+          "id": { "why": "Benar. Elasticity menyesuaikan kapasitas naik dan turun secara dinamis mengikuti permintaan trafik." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Durability" },
+          "id": { "why": "Salah. Durability merujuk pada ketahanan data dari kehilangan atau kerusakan (misal S3 11 nines)." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Fault tolerance" },
+          "id": { "why": "Salah. Fault tolerance adalah kemampuan sistem tetap beroperasi tanpa gangguan ketika ada komponen yang rusak." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Compliance" },
+          "id": { "why": "Salah. Compliance berkaitan dengan kepatuhan terhadap regulasi dan standar industri." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Overview of Amazon Web Services",
+        "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/introduction.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D1-008",
+    "domainId": 1,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["well-architected"],
+    "text": {
+      "en": {
+        "stem": "A company wants to reduce the carbon footprint of its cloud workloads by selecting regions powered by renewable energy and right-sizing instances to maximize hardware utilization. Which AWS Well-Architected Framework pillar does this align with?"
+      },
+      "id": {
+        "explanation": "Pilar Sustainability (pilar ke-6 yang ditambahkan AWS) berfokus pada meminimalkan dampak lingkungan dari menjalankan workload di cloud, seperti memilih Region rendah karbon, memaksimalkan utilisasi hardware, dan menggunakan prosesor hemat energi seperti AWS Graviton.",
+        "examTip": "Setiap kali melihat kata 'carbon footprint', 'environmental impact', atau 'energy efficiency', jawabannya pasti pilar Sustainability."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Sustainability" },
+          "id": { "why": "Benar. Sustainability berfokus pada pengurangan jejak karbon dan konsumsi energi workload cloud." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Cost Optimization" },
+          "id": { "why": "Salah. Meskipun right-sizing juga menghemat biaya, tujuan utama soal ini adalah mengurangi carbon footprint." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Security" },
+          "id": { "why": "Salah. Pilar Security berfokus pada perlindungan data, sistem, dan aset." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Operational Excellence" },
+          "id": { "why": "Salah. Operational Excellence berfokus pada otomasi dan perbaikan proses operasional." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Sustainability Pillar - AWS Well-Architected",
+        "url": "https://docs.aws.amazon.com/wellarchitected/latest/sustainability-pillar/sustainability-pillar.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D1-009",
+    "domainId": 1,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["cloud-economics"],
+    "text": {
+      "en": {
+        "stem": "A financial institution keeps sensitive core banking databases in its on-premises data center due to regulatory requirements, while running its customer-facing web application on AWS. Which cloud deployment model is this?"
+      },
+      "id": {
+        "explanation": "Model deployment Hybrid Cloud menggabungkan infrastruktur on-premises dengan layanan cloud publik (AWS), memungkinkan organisasi mempertahankan beban kerja tertentu di lokasi sambil memanfaatkan fleksibilitas cloud.",
+        "examTip": "3 model deployment utama: Cloud-based (semua di cloud), On-premises (private cloud lokal), dan Hybrid (gabungan keduanya)."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Hybrid cloud" },
+          "id": { "why": "Benar. Hybrid cloud menghubungkan resource on-premises dengan resource di AWS Cloud." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "All-in cloud" },
+          "id": { "why": "Salah. All-in cloud (cloud-native) berarti seluruh komponen aplikasi berjalan sepenuhnya di cloud." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Private cloud (on-premises)" },
+          "id": { "why": "Salah. Private cloud sepenuhnya dijalankan di data center internal tanpa memanfaatkan public cloud." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Multi-cloud" },
+          "id": { "why": "Salah. Multi-cloud berarti menggunakan lebih dari satu penyedia public cloud (misalnya AWS dan GCP)." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Types of Cloud Computing",
+        "url": "https://aws.amazon.com/types-of-cloud-computing/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D1-010",
+    "domainId": 1,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["migration"],
+    "text": {
+      "en": {
+        "stem": "A company migrates its self-managed MySQL database from on-premises servers to Amazon RDS for MySQL to offload OS patching and backups without modifying the application logic. Which migration strategy is this?"
+      },
+      "id": {
+        "explanation": "Replatforming ('lift, tinker, and shift') melakukan beberapa optimasi cloud untuk mendapatkan manfaat nyata (seperti pindah dari DB self-managed ke Amazon RDS) tanpa mengubah arsitektur inti aplikasi.",
+        "examTip": "Pindah DB lokal ke Amazon RDS tanpa ubah kode aplikasi = contoh klasik Replatform!"
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Replatform" },
+          "id": { "why": "Benar. Menggunakan managed service seperti RDS sambil mempertahankan logika aplikasi adalah definisi Replatform." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Rehost" },
+          "id": { "why": "Salah. Rehost berarti memindahkan MySQL ke EC2 dan tetap mengelolanya sendiri seperti di on-premises." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Retain" },
+          "id": { "why": "Salah. Retain berarti membiarkan aplikasi tetap di on-premises untuk saat ini." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Relocate" },
+          "id": { "why": "Salah. Relocate merujuk pada pemindahan infrastruktur di level hypervisor, seperti VMware Cloud on AWS." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "7 Rs Migration Strategies",
+        "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D1-011",
+    "domainId": 1,
+    "type": "multiple",
+    "correctCount": 2,
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["global-infrastructure"],
+    "text": {
+      "en": {
+        "stem": "Which factors should a company consider when choosing an AWS Region for a new application? (Select TWO.)"
+      },
+      "id": {
+        "explanation": "Ada 4 faktor utama saat memilih AWS Region: (1) Kepatuhan data & regulasi (Compliance/Data Residency), (2) Kedekatan dengan pengguna untuk mengurangi latensi (Proximity/Latency), (3) Ketersediaan layanan AWS yang dibutuhkan, dan (4) Harga (Pricing berbeda antar-Region).",
+        "examTip": "Ingat akronim CLAP untuk memilih Region: Compliance, Latency, Available services, Pricing!"
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Data governance and legal compliance requirements" },
+          "id": { "why": "Benar. Regulasi negara sering mewajibkan data disimpan di dalam wilayah geografis tertentu." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": true,
+        "text": {
+          "en": { "label": "Proximity to end users to reduce latency" },
+          "id": { "why": "Benar. Memilih Region terdekat dengan pengguna akhir akan meminimalkan latensi jaringan." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Number of IAM users allowed in the Region" },
+          "id": { "why": "Salah. AWS IAM adalah layanan global, tidak terikat pada Region tertentu." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Whether AWS Support is available in that Region" },
+          "id": { "why": "Salah. AWS Support tersedia untuk seluruh akun AWS secara global, bukan per Region." }
+        }
+      },
+      {
+        "position": 5,
+        "correct": false,
+        "text": {
+          "en": { "label": "Access to the AWS Management Console" },
+          "id": { "why": "Salah. AWS Management Console dapat diakses dari mana saja untuk mengelola semua Region." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Choosing an AWS Region",
+        "url": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D1-012",
+    "domainId": 1,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["well-architected"],
+    "text": {
+      "en": {
+        "stem": "A solutions architect designs a web application by separating the frontend tier from the backend processing tier using Amazon SQS queues so that failures in one tier do not cascade to the other. Which cloud architecture design principle is being applied?"
+      },
+      "id": {
+        "explanation": "Loose coupling (decoupling) memisahkan komponen aplikasi menggunakan antrean pesan (seperti Amazon SQS) atau event bus agar kegagalan pada satu komponen tidak langsung meruntuhkan komponen lain.",
+        "examTip": "Jika soal menyebut Amazon SQS/SNS untuk mencegah cascading failure, prinsip arsitekturnya adalah Loose Coupling / Decoupling."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Implement loose coupling" },
+          "id": { "why": "Benar. Loose coupling memastikan antar-komponen berkomunikasi lewat antarmuka/antrean yang terpisah sehingga lebih tahan gangguan." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Design for monolithic scaling" },
+          "id": { "why": "Salah. Arsitektur monolitik justru tightly coupled dan rentan terhadap cascading failure." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Maintain stateful servers" },
+          "id": { "why": "Salah. Best practice cloud adalah membuat server stateless, bukan stateful." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Provision static peak capacity" },
+          "id": { "why": "Salah. Menyediakan kapasitas puncak statis bertentangan dengan elastisitas cloud." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Architecting for the Cloud: AWS Best Practices",
+        "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/welcome.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D1-013",
+    "domainId": 1,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["cloud-economics"],
+    "text": {
+      "en": {
+        "stem": "Why can AWS offer lower pay-as-you-go prices to customers compared to what an individual company could achieve building its own data center?"
+      },
+      "id": {
+        "explanation": "Karena AWS menggabungkan penggunaan dari ratusan ribu pelanggan di seluruh dunia, AWS mencapai skala ekonomi yang sangat besar (Massive Economies of Scale) yang menurunkan biaya infrastruktur dan diteruskan ke pelanggan dalam bentuk harga lebih rendah.",
+        "examTip": "Agregasi ratusan ribu pelanggan -> harga lebih murah = Economies of Scale."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Economies of scale from aggregating usage across hundreds of thousands of customers" },
+          "id": { "why": "Benar. Skala pembelian dan operasional AWS yang masif menurunkan biaya per unit secara signifikan." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS requires customers to sign 5-year upfront contracts" },
+          "id": { "why": "Salah. AWS tidak mewajibkan kontrak jangka panjang; komitmen maksimal untuk RI/Savings Plans pun hanya 1 atau 3 tahun." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS eliminates the need for network encryption" },
+          "id": { "why": "Salah. AWS justru menyediakan enkripsi kuat di berbagai layanan." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Customers share the exact same VPC by default" },
+          "id": { "why": "Salah. Setiap akun memiliki VPC terisolasi sendiri." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Six Advantages of Cloud Computing",
+        "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D1-014",
+    "domainId": 1,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["caf"],
+    "text": {
+      "en": {
+        "stem": "Which AWS Cloud Adoption Framework (AWS CAF) perspective helps organizations evolve their culture, organizational structure, leadership, and workforce skills for cloud adoption?"
+      },
+      "id": {
+        "explanation": "Perspektif People dalam AWS CAF berperan sebagai jembatan antara teknologi dan bisnis, membantu mempercepat adopsi cloud melalui budaya inovasi berkelanjutan, struktur organisasi, dan peningkatan keterampilan (upskilling) karyawan.",
+        "examTip": "Kata kunci 'culture', 'workforce skills', 'training', atau 'organizational change' -> CAF People perspective."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "People perspective" },
+          "id": { "why": "Benar. People perspective fokus pada SDM, pelatihan, kepemimpinan, dan budaya organisasi." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Operations perspective" },
+          "id": { "why": "Salah. Operations perspective berfokus pada menjalankan dan memantau layanan cloud sehari-hari sesuai SLA." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Security perspective" },
+          "id": { "why": "Salah. Security perspective berfokus pada kerahasiaan, integritas, dan ketersediaan data serta workload." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Platform perspective" },
+          "id": { "why": "Salah. Platform perspective berfokus pada desain arsitektur cloud dan modernisasi aplikasi." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS CAF People Perspective",
+        "url": "https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/people-perspective.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D1-015",
+    "domainId": 1,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["global-infrastructure"],
+    "text": {
+      "en": {
+        "stem": "A media streaming company needs to deliver video content with single-digit millisecond latency to users in major metropolitan areas where no full AWS Region exists. Which AWS infrastructure offering extends AWS compute and storage closer to end users in large cities?"
+      },
+      "id": {
+        "explanation": "AWS Local Zones menempatkan layanan compute, storage, dan database AWS lebih dekat ke pusat populasi besar, industri, dan pusat TI sehingga aplikasi sensitif latensi dapat mencapai latensi satu digit milidetik.",
+        "examTip": "Bedakan: Local Zones = dekat kota besar (compute/storage), Wavelength = di jaringan 5G operator seluler, Outposts = rack hardware AWS di data center on-premises kamu."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Local Zones" },
+          "id": { "why": "Benar. AWS Local Zones memperluas AWS Region ke area metropolitan besar untuk latensi single-digit millisecond." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Outposts" },
+          "id": { "why": "Salah. AWS Outposts adalah rack fisik yang dipasang langsung di data center on-premises milik pelanggan." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Wavelength" },
+          "id": { "why": "Salah. AWS Wavelength menanamkan infrastruktur AWS di dalam jaringan 5G penyedia telekomunikasi." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Direct Connect" },
+          "id": { "why": "Salah. AWS Direct Connect adalah koneksi jaringan fisik privat antara on-premises dan AWS." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Local Zones",
+        "url": "https://aws.amazon.com/about-aws/global-infrastructure/localzones/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D1-016",
+    "domainId": 1,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["well-architected"],
+    "text": {
+      "en": {
+        "stem": "A startup wants to stop spending time managing physical servers, racking hardware, and patching operating systems so its engineers can focus on building product features. Which AWS concept describes eliminating this undifferentiated heavy lifting?"
+      },
+      "id": {
+        "explanation": "Salah satu keunggulan utama AWS adalah 'Stop spending money running and maintaining data centers' — menghilangkan 'undifferentiated heavy lifting' (pekerjaan rutin infrastruktur yang tidak membedakan bisnis Anda dari kompetitor) agar tim fokus pada inovasi pelanggan.",
+        "examTip": "Frasa 'undifferentiated heavy lifting' sering muncul di ujian AWS, artinya tugas operasional infrastruktur yang bisa diserahkan ke AWS Managed Services."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Stop spending money running and maintaining data centers" },
+          "id": { "why": "Benar. Membiarkan AWS menangani infrastruktur fisik membuat tim bisa fokus pada produk dan pelanggan." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Stop guessing capacity" },
+          "id": { "why": "Salah. Stop guessing capacity berkaitan dengan menghindari over-provisioning atau under-provisioning server." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Go global in minutes" },
+          "id": { "why": "Salah. Go global in minutes berkaitan dengan deployment lintas Region di seluruh dunia." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Vertical scaling" },
+          "id": { "why": "Salah. Vertical scaling berarti memperbesar spesifikasi (CPU/RAM) satu instance." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Six Advantages of Cloud Computing",
+        "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html"
+      }
+    ]
+  }
+]

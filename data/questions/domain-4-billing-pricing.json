@@ -1,0 +1,475 @@
+[
+  {
+    "code": "CLF-D4-001",
+    "domainId": 4,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["pricing-calculator"],
+    "text": {
+      "en": {
+        "stem": "A company plans to migrate 20 servers and a relational database to AWS next quarter and wants to estimate the monthly cost before deploying any resources. Which AWS tool should the company use?"
+      },
+      "id": {
+        "explanation": "AWS Pricing Calculator adalah alat berbasis web gratis untuk memperkirakan biaya bulanan arsitektur AWS sebelum resource benar-benar di-deploy.",
+        "examTip": "Estimasi biaya SEBELUM deploy = AWS Pricing Calculator. Analisis biaya SETELAH/SEDANG berjalan = AWS Cost Explorer."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Pricing Calculator" },
+          "id": { "why": "Benar. AWS Pricing Calculator dirancang khusus untuk memodelkan dan memperkirakan biaya sebelum migrasi atau deployment." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Cost Explorer" },
+          "id": { "why": "Salah. Cost Explorer memvisualisasikan histori dan proyeksi biaya dari resource yang sudah berjalan di akun AWS." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Budgets" },
+          "id": { "why": "Salah. AWS Budgets digunakan untuk menetapkan batas anggaran dan mengirim notifikasi saat biaya mendekati atau melewati batas." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Cost and Usage Report (CUR)" },
+          "id": { "why": "Salah. CUR menghasilkan laporan detail tagihan historis dalam format CSV/Parquet ke S3." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Pricing Calculator",
+        "url": "https://calculator.aws/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D4-002",
+    "domainId": 4,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["support-plans"],
+    "text": {
+      "en": {
+        "stem": "An enterprise customer needs 24/7 access to Cloud Support Engineers with a 15-minute response time for business-critical system outages, plus a designated Technical Account Manager (TAM). Which is the lowest-cost AWS Support plan that meets these requirements?"
+      },
+      "id": {
+        "explanation": "Hanya AWS Enterprise Support yang menyertakan Technical Account Manager (TAM) khusus dan SLA waktu respons <= 15 menit untuk gangguan sistem business-critical.",
+        "examTip": "Hafalkan SLA Support Plan: Developer (12-24 jam), Business (1 jam untuk production down), Enterprise On-Ramp (30 menit + pool of TAMs), Enterprise (15 menit + dedicated TAM)."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Enterprise Support" },
+          "id": { "why": "Benar. Enterprise Support menyediakan 15-minute response time untuk business-critical system down dan dedicated TAM." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Business Support" },
+          "id": { "why": "Salah. Business Support memiliki SLA 1 jam untuk production system down dan tidak menyertakan TAM." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Developer Support" },
+          "id": { "why": "Salah. Developer Support hanya menyediakan dukungan email pada jam kerja (business hours)." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Enterprise On-Ramp Support" },
+          "id": { "why": "Salah. Enterprise On-Ramp memiliki SLA 30 menit dan menggunakan pool of TAMs (bukan designated/dedicated TAM)." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Compare AWS Support Plans",
+        "url": "https://aws.amazon.com/premiumsupport/plans/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D4-003",
+    "domainId": 4,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["budgets"],
+    "text": {
+      "en": {
+        "stem": "A startup wants to receive an automated email alert whenever its monthly AWS spending is forecasted to exceed $500. Which AWS service provides this capability?"
+      },
+      "id": {
+        "explanation": "AWS Budgets memungkinkan pengguna membuat anggaran khusus (berdasarkan biaya atau pemakaian aktual maupun proyeksi/forecast) dan mengirim peringatan otomatis melalui email atau Amazon SNS saat ambang batas terlampaui.",
+        "examTip": "Ada kata 'alert' atau 'notification' ketika biaya/forecast melebihi angka tertentu -> AWS Budgets!"
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Budgets" },
+          "id": { "why": "Benar. AWS Budgets mendukung alert otomatis untuk pengeluaran aktual maupun proyeksi (forecasted)." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Trusted Advisor" },
+          "id": { "why": "Salah. Trusted Advisor memberikan rekomendasi best practice (biaya, keamanan, performa), bukan alert batas budget kustom." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Artifact" },
+          "id": { "why": "Salah. AWS Artifact adalah portal untuk mengunduh laporan kepatuhan (compliance reports) dan perjanjian AWS." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Pricing Calculator" },
+          "id": { "why": "Salah. Pricing Calculator hanya untuk simulasi estimasi awal, tidak memantau akun secara real-time." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Managing Your Costs with AWS Budgets",
+        "url": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D4-004",
+    "domainId": 4,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["savings-plans", "ec2"],
+    "text": {
+      "en": {
+        "stem": "A company runs steady-state workloads across Amazon EC2, AWS Fargate, and AWS Lambda, and wants the maximum flexibility to switch instance families or Regions while getting significant discounts for a 1-year or 3-year commitment. Which pricing model should it choose?"
+      },
+      "id": {
+        "explanation": "Compute Savings Plans menawarkan diskon hingga 66% dengan fleksibilitas tertinggi: otomatis berlaku untuk Amazon EC2 (lintas instance family, ukuran, OS, tenancy, dan Region), AWS Fargate, serta AWS Lambda.",
+        "examTip": "Diskon fleksibel lintas EC2 + Fargate + Lambda + Region = Compute Savings Plans!"
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Compute Savings Plans" },
+          "id": { "why": "Benar. Compute Savings Plans secara otomatis menerapkan diskon lintas EC2, Fargate, Lambda, dan antar-Region." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Standard Reserved Instances" },
+          "id": { "why": "Salah. Standard RI terikat pada instance family dan Region tertentu serta tidak mencakup Fargate atau Lambda." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "EC2 Instance Savings Plans" },
+          "id": { "why": "Salah. EC2 Instance Savings Plans terikat pada satu instance family dan satu Region, serta tidak mencakup Lambda/Fargate." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Spot Instances" },
+          "id": { "why": "Salah. Spot Instances cocok untuk workload yang toleran terhadap interupsi, bukan steady-state dengan komitmen 1-3 tahun." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "What are Savings Plans?",
+        "url": "https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D4-005",
+    "domainId": 4,
+    "type": "multiple",
+    "correctCount": 2,
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["consolidated-billing", "organizations"],
+    "text": {
+      "en": {
+        "stem": "Which benefits does Consolidated Billing in AWS Organizations provide to a company managing multiple AWS accounts? (Select TWO.)"
+      },
+      "id": {
+        "explanation": "Consolidated Billing di AWS Organizations menggabungkan pembayaran beberapa akun ke satu tagihan (one bill) dan menggabungkan volume pemakaian seluruh akun sehingga lebih cepat mencapai tier diskon volume (volume discounts) serta berbagi diskon Reserved Instances/Savings Plans.",
+        "examTip": "Consolidated Billing = 1 tagihan (One Bill) + Volume Discounts gabungan + Sharing RI/Savings Plans, dan fitur ini GRATIS!"
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Combined usage across accounts to qualify for volume pricing discounts" },
+          "id": { "why": "Benar. Total pemakaian (misal S3 atau data transfer) dari semua akun digabung untuk mendapatkan tarif tier yang lebih murah." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": true,
+        "text": {
+          "en": { "label": "A single consolidated invoice for all member accounts" },
+          "id": { "why": "Benar. Management account menerima satu tagihan terpadu untuk semua akun anggota." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Free AWS Enterprise Support for all member accounts" },
+          "id": { "why": "Salah. AWS Enterprise Support tetap berbayar sesuai persentase tagihan total, tidak gratis." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Automatic deletion of unused EC2 instances across accounts" },
+          "id": { "why": "Salah. Consolidated Billing tidak menghapus resource secara otomatis." }
+        }
+      },
+      {
+        "position": 5,
+        "correct": false,
+        "text": {
+          "en": { "label": "Elimination of all outbound data transfer charges" },
+          "id": { "why": "Salah. Data transfer keluar ke internet tetap dikenakan biaya sesuai tier." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Consolidated Billing for AWS Organizations",
+        "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D4-006",
+    "domainId": 4,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["cost-explorer"],
+    "text": {
+      "en": {
+        "stem": "A FinOps team wants to visualize historical AWS spending over the past 12 months grouped by department using cost allocation tags and forecast spending for the next 3 months. Which tool should they use?"
+      },
+      "id": {
+        "explanation": "AWS Cost Explorer menyediakan antarmuka visual untuk melihat grafik pengeluaran historis (hingga 12-13 bulan terakhir), mengelompokkan berdasarkan Cost Allocation Tags atau layanan, serta memproyeksikan biaya hingga 12 bulan ke depan.",
+        "examTip": "Visualisasi histori biaya + grouping per tag + forecast biaya = AWS Cost Explorer."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Cost Explorer" },
+          "id": { "why": "Benar. Cost Explorer ideal untuk analisis tren biaya historis, filter per tag, dan forecasting." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS CloudTrail" },
+          "id": { "why": "Salah. CloudTrail mencatat log aktivitas API dan audit keamanan, bukan analitik biaya." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Marketplace" },
+          "id": { "why": "Salah. AWS Marketplace adalah katalog digital untuk membeli software pihak ketiga yang berjalan di AWS." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Compute Optimizer" },
+          "id": { "why": "Salah. Compute Optimizer memberikan rekomendasi ukuran instance berbasis ML, bukan grafik biaya per departemen." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Analyzing Your Costs with AWS Cost Explorer",
+        "url": "https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D4-007",
+    "domainId": 4,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["free-tier"],
+    "text": {
+      "en": {
+        "stem": "Which of the following AWS services has an 'Always Free' tier offer that does not expire after the initial 12 months of an AWS account?"
+      },
+      "id": {
+        "explanation": "AWS Free Tier terdiri dari 3 kategori: Free Trials, 12 Months Free (misalnya EC2 t2/t3.micro, S3 5GB), dan Always Free (misalnya AWS Lambda 1 juta request/bulan dan Amazon DynamoDB 25 GB storage).",
+        "examTip": "Layanan Always Free yang sering keluar di ujian: AWS Lambda (1M request/bulan) & Amazon DynamoDB (25 GB storage)."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Lambda (up to 1 million free requests per month)" },
+          "id": { "why": "Benar. AWS Lambda termasuk dalam kategori Always Free untuk 1 juta permintaan pertama setiap bulan." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon EC2 (750 hours per month of t2.micro)" },
+          "id": { "why": "Salah. Kuota gratis EC2 750 jam/bulan hanya berlaku selama 12 Months Free." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon S3 (5 GB of Standard storage)" },
+          "id": { "why": "Salah. Kuota gratis 5 GB Amazon S3 hanya berlaku selama 12 Months Free." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon RDS (750 hours per month of db.t3.micro)" },
+          "id": { "why": "Salah. Kuota gratis Amazon RDS hanya berlaku selama 12 Months Free." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Free Tier",
+        "url": "https://aws.amazon.com/free/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D4-008",
+    "domainId": 4,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["trusted-advisor"],
+    "text": {
+      "en": {
+        "stem": "A company wants automated recommendations to identify idle Amazon EC2 instances, unassociated Elastic IP addresses, and underutilized Amazon EBS volumes to reduce monthly AWS bills. Which service provides these checks?"
+      },
+      "id": {
+        "explanation": "AWS Trusted Advisor memeriksa lingkungan AWS Anda dan memberikan rekomendasi real-time di 5 kategori: Cost Optimization, Performance, Security, Fault Tolerance, dan Service Limits (termasuk mendeteksi EC2 idle dan Elastic IP tak terpakai).",
+        "examTip": "5 pilar cek AWS Trusted Advisor: Cost Optimization, Performance, Security, Fault Tolerance, Service Limits. Full checks butuh Business Support atau lebih tinggi!"
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Trusted Advisor" },
+          "id": { "why": "Benar. Trusted Advisor secara otomatis mengecek resource idle atau underutilized di kategori Cost Optimization." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Inspector" },
+          "id": { "why": "Salah. Amazon Inspector memindai kerentanan keamanan (CVE) pada EC2, container, dan Lambda, bukan optimasi biaya." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Shield" },
+          "id": { "why": "Salah. AWS Shield adalah layanan proteksi DDoS." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Config" },
+          "id": { "why": "Salah. AWS Config melacak riwayat perubahan konfigurasi resource dan kepatuhan aturan, bukan rekomendasi idle cost." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Trusted Advisor",
+        "url": "https://aws.amazon.com/premiumsupport/technology/trusted-advisor/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1113 @@
+[
+  {
+    "code": "CLF-D2-001",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["shared-responsibility"],
+    "text": {
+      "en": {
+        "stem": "Under the AWS Shared Responsibility Model, which security task is the responsibility of AWS?"
+      },
+      "id": {
+        "explanation": "AWS bertanggung jawab atas 'Security OF the Cloud' — yaitu infrastruktur fisik, data center, hardware, jaringan fisik, dan lapisan virtualisasi (hypervisor). Pelanggan bertanggung jawab atas 'Security IN the Cloud' (data, IAM, OS guest di EC2, firewall/Security Group).",
+        "examTip": "AWS = Security OF the Cloud (fisik, hardware, hypervisor). Customer = Security IN the Cloud (data, enkripsi data, IAM, OS di EC2)."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Physical security of data centers and maintenance of host virtualization hypervisors" },
+          "id": { "why": "Benar. Keamanan fisik data center dan lapisan hypervisor sepenuhnya merupakan tanggung jawab AWS." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Patching the guest operating system on Amazon EC2 instances" },
+          "id": { "why": "Salah. Karena EC2 adalah IaaS, patching guest OS sepenuhnya tanggung jawab pelanggan." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Configuring IAM policies and enabling MFA for users" },
+          "id": { "why": "Salah. Manajemen akses dan identitas IAM adalah tanggung jawab pelanggan." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Encrypting customer data stored in Amazon S3 buckets" },
+          "id": { "why": "Salah. Pelanggan bertanggung jawab mengatur enkripsi dan izin akses data mereka sendiri." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Shared Responsibility Model",
+        "url": "https://aws.amazon.com/compliance/shared-responsibility-model/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-002",
+    "domainId": 2,
+    "type": "multiple",
+    "correctCount": 2,
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["iam"],
+    "text": {
+      "en": {
+        "stem": "Which security best practices should be applied immediately to the AWS account root user? (Select TWO.)"
+      },
+      "id": {
+        "explanation": "AWS account root user memiliki akses penuh tanpa batas ke seluruh akun. Best practice utamanya adalah mengaktifkan Multi-Factor Authentication (MFA) pada root user, tidak membuat access keys untuk root user, dan tidak menggunakan root user untuk tugas sehari-hari.",
+        "examTip": "Root user MFA + jangan dipakai harian + jangan buat access key root user — topik paling sering muncul di Domain 2!"
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Enable Multi-Factor Authentication (MFA) on the root user" },
+          "id": { "why": "Benar. Mengaktifkan MFA menambahkan lapisan proteksi krusial untuk mencegah pengambilalihan akun." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": true,
+        "text": {
+          "en": { "label": "Avoid using the root user for everyday administrative tasks" },
+          "id": { "why": "Benar. Gunakan IAM user/role (atau IAM Identity Center) dengan prinsip least privilege untuk operasional harian." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Create and share root user access keys with the DevOps team" },
+          "id": { "why": "Salah. Membuat atau membagikan access key root user sangat berbahaya dan melanggar best practice IAM." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Attach an IAM AdministratorAccess policy to the root user" },
+          "id": { "why": "Salah. Root user sudah memiliki akses penuh secara inheren dan tidak bisa dipasangi IAM policy." }
+        }
+      },
+      {
+        "position": 5,
+        "correct": false,
+        "text": {
+          "en": { "label": "Delete the root user after creating an IAM admin user" },
+          "id": { "why": "Salah. Root user tidak dapat dihapus tanpa menutup seluruh akun AWS." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Security Best Practices in IAM",
+        "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-003",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["iam", "ec2"],
+    "text": {
+      "en": {
+        "stem": "An application running on an Amazon EC2 instance needs to read files from an Amazon S3 bucket. What is the MOST secure way to grant this permission?"
+      },
+      "id": {
+        "explanation": "Cara paling aman memberikan izin ke aplikasi di EC2 adalah membuat IAM Role dengan izin S3 (least privilege) dan melampirkannya ke EC2 instance (Instance Profile). Kredensial sementara otomatis dirotasi oleh AWS tanpa perlu menyimpan access key statis.",
+        "examTip": "Aplikasi di EC2/Lambda butuh akses layanan AWS lain -> SELALU gunakan IAM Role (temporary credentials), jangan hardcode access key!"
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Create an IAM role with S3 read permissions and attach it to the EC2 instance" },
+          "id": { "why": "Benar. IAM Role memberikan kredensial sementara yang otomatis dirotasi tanpa menyimpan secret key di kode atau server." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Store IAM user access keys in an environment variable on the EC2 instance" },
+          "id": { "why": "Salah. Kredensial jangka panjang di EC2 berisiko bocor dan sulit dirotasi." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Make the Amazon S3 bucket publicly readable" },
+          "id": { "why": "Salah. Membuka akses publik ke S3 melanggar prinsip least privilege dan membahayakan data." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Embed AWS root user credentials inside the application source code" },
+          "id": { "why": "Salah. Ini adalah praktik keamanan terburuk yang sangat rentan kebocoran." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "IAM Roles for Amazon EC2",
+        "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/iam-roles-for-amazon-ec2.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-004",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["cloudtrail"],
+    "text": {
+      "en": {
+        "stem": "A security auditor needs to investigate who terminated a production Amazon EC2 instance yesterday and from which IP address the API call originated. Which AWS service provides this audit history?"
+      },
+      "id": {
+        "explanation": "AWS CloudTrail mencatat seluruh panggilan API dan aktivitas manajemen akun AWS (siapa melakukan apa, kapan, dan dari IP mana), sehingga sangat penting untuk governance, compliance, dan audit keamanan.",
+        "examTip": "Bedakan: CloudTrail = audit 'siapa memanggil API apa' (governance). CloudWatch = monitoring metrik performa (CPU, RAM, log aplikasi)."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS CloudTrail" },
+          "id": { "why": "Benar. CloudTrail mencatat riwayat panggilan API di AWS Console, CLI, dan SDK termasuk identitas pemanggil dan alamat IP." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon CloudWatch" },
+          "id": { "why": "Salah. CloudWatch berfokus pada metrik operasional, alarm, dan log aplikasi, bukan audit panggilan API." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon GuardDuty" },
+          "id": { "why": "Salah. GuardDuty adalah layanan deteksi ancaman (threat detection) berbasis ML, bukan catatan audit API lengkap." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Trusted Advisor" },
+          "id": { "why": "Salah. Trusted Advisor memberikan rekomendasi best practice, bukan log aktivitas pengguna." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "What Is AWS CloudTrail?",
+        "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-005",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["waf"],
+    "text": {
+      "en": {
+        "stem": "A web application hosted behind an Application Load Balancer is experiencing SQL injection and cross-site scripting (XSS) attacks. Which AWS service should be used to filter and block this malicious HTTP traffic?"
+      },
+      "id": {
+        "explanation": "AWS WAF (Web Application Firewall) melindungi aplikasi web pada Layer 7 (HTTP/HTTPS) dari eksploitasi web umum seperti SQL injection, XSS, dan bot berbahaya. WAF dapat dipasang di CloudFront, ALB, dan API Gateway.",
+        "examTip": "SQL injection / XSS / Layer 7 HTTP filtering = AWS WAF. Serangan DDoS Layer 3/4/7 = AWS Shield."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS WAF" },
+          "id": { "why": "Benar. AWS WAF memfilter request HTTP/HTTPS untuk memblokir SQL injection, XSS, dan pola serangan web lainnya." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Shield Standard" },
+          "id": { "why": "Salah. AWS Shield fokus pada proteksi DDoS (SYN flood, UDP reflection), bukan inspeksi payload SQL injection/XSS." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Inspector" },
+          "id": { "why": "Salah. Amazon Inspector memindai kerentanan paket software di dalam EC2/container, bukan memblokir trafik HTTP masuk." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "VPC Network ACL" },
+          "id": { "why": "Salah. Network ACL bekerja di Layer 3/4 (IP dan port), tidak dapat memeriksa isi query SQL di HTTP." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS WAF",
+        "url": "https://aws.amazon.com/waf/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-006",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["shield"],
+    "text": {
+      "en": {
+        "stem": "Which AWS service automatically protects all AWS customers at no additional cost against common network and transport layer Distributed Denial of Service (DDoS) attacks?"
+      },
+      "id": {
+        "explanation": "AWS Shield Standard aktif secara otomatis dan gratis untuk seluruh pelanggan AWS, melindungi dari serangan DDoS Layer 3 dan Layer 4 paling umum seperti SYN/UDP floods. AWS Shield Advanced adalah versi berbayar dengan dukungan 24/7 AWS Shield Response Team (SRT) dan proteksi biaya scaling.",
+        "examTip": "Gratis + otomatis untuk semua pelanggan AWS melawan DDoS = AWS Shield Standard."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Shield Standard" },
+          "id": { "why": "Benar. AWS Shield Standard gratis dan aktif otomatis untuk semua akun AWS guna menangkis serangan DDoS Layer 3/4." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Shield Advanced" },
+          "id": { "why": "Salah. Shield Advanced berbayar ($3.000/bulan) dengan fitur tambahan seperti akses 24/7 SRT dan DDoS cost protection." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon GuardDuty" },
+          "id": { "why": "Salah. GuardDuty adalah layanan deteksi ancaman berbayar berbasis ML, bukan mitigasi DDoS gratis." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Network Firewall" },
+          "id": { "why": "Salah. AWS Network Firewall adalah layanan firewall VPC stateful berbayar." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Shield",
+        "url": "https://aws.amazon.com/shield/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-007",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["macie", "s3"],
+    "text": {
+      "en": {
+        "stem": "A healthcare startup stores millions of documents in Amazon S3 and needs an automated service that uses machine learning to discover and protect Personally Identifiable Information (PII) such as credit card numbers and medical IDs. Which service should they use?"
+      },
+      "id": {
+        "explanation": "Amazon Macie adalah layanan keamanan data berbasis machine learning yang secara otomatis menemukan, mengklasifikasikan, dan melindungi data sensitif seperti PII (Personally Identifiable Information) dan informasi keuangan di dalam bucket Amazon S3.",
+        "examTip": "PII + S3 + Machine Learning = Amazon Macie!"
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Amazon Macie" },
+          "id": { "why": "Benar. Amazon Macie secara khusus menggunakan ML untuk mendeteksi PII dan data sensitif di Amazon S3." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Inspector" },
+          "id": { "why": "Salah. Amazon Inspector memindai kerentanan software/CVE di EC2, ECR, dan Lambda, bukan PII di S3." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon GuardDuty" },
+          "id": { "why": "Salah. GuardDuty mendeteksi aktivitas mencurigakan (cryptomining, panggilan API aneh), bukan klasifikasi PII di S3." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS KMS" },
+          "id": { "why": "Salah. KMS mengelola kunci enkripsi, tidak memindai atau mengklasifikasikan isi file untuk PII." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Amazon Macie",
+        "url": "https://aws.amazon.com/macie/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-008",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["guardduty"],
+    "text": {
+      "en": {
+        "stem": "A security team wants continuous, intelligent threat detection that analyzes AWS CloudTrail logs, VPC Flow Logs, and DNS logs to identify compromised EC2 instances or unauthorized cryptocurrency mining. Which AWS service should they enable?"
+      },
+      "id": {
+        "explanation": "Amazon GuardDuty adalah layanan threat detection terkelola yang terus menganalisis log CloudTrail, VPC Flow Logs, DNS logs, S3 data events, dan lainnya menggunakan machine learning untuk mendeteksi perilaku jahat seperti cryptomining atau akses mencurigakan.",
+        "examTip": "Continuous threat detection + analisis CloudTrail/VPC Flow/DNS logs + ML = Amazon GuardDuty."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Amazon GuardDuty" },
+          "id": { "why": "Benar. GuardDuty menganalisis berbagai sumber log AWS secara otomatis untuk mendeteksi ancaman aktif." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Artifact" },
+          "id": { "why": "Salah. AWS Artifact adalah portal dokumen compliance (SOC, ISO, PCI), bukan deteksi ancaman." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Certificate Manager (ACM)" },
+          "id": { "why": "Salah. ACM digunakan untuk membuat dan mengelola sertifikat SSL/TLS." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS WAF" },
+          "id": { "why": "Salah. WAF adalah firewall aplikasi web Layer 7, bukan penganalisis CloudTrail/VPC Flow/DNS logs." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Amazon GuardDuty",
+        "url": "https://aws.amazon.com/guardduty/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-009",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["artifact"],
+    "text": {
+      "en": {
+        "stem": "An external auditor asks a company to provide AWS SOC 2 and ISO 27001 compliance reports for the underlying cloud infrastructure. Where can the company download these documents on demand?"
+      },
+      "id": {
+        "explanation": "AWS Artifact adalah portal self-service gratis di AWS Console yang menyediakan akses on-demand ke laporan keamanan & kepatuhan AWS (SOC, PCI DSS, ISO 27001) serta perjanjian seperti BAA (HIPAA).",
+        "examTip": "Download laporan compliance AWS (SOC, ISO, PCI) atau BAA -> AWS Artifact!"
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Artifact" },
+          "id": { "why": "Benar. AWS Artifact adalah repositori pusat untuk mengunduh laporan compliance dan perjanjian AWS." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Audit Manager" },
+          "id": { "why": "Salah. Audit Manager membantu mengaudit penggunaan AWS oleh pelanggan secara terus-menerus, bukan portal unduh laporan SOC/ISO milik AWS." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Security Hub" },
+          "id": { "why": "Salah. Security Hub mengumpulkan temuan keamanan (security findings) dari layanan seperti GuardDuty dan Inspector." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Config" },
+          "id": { "why": "Salah. AWS Config mengevaluasi kepatuhan konfigurasi resource di akun pelanggan." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Artifact",
+        "url": "https://aws.amazon.com/artifact/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-010",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["inspector"],
+    "text": {
+      "en": {
+        "stem": "A DevSecOps engineer needs an automated vulnerability management service that continuously scans Amazon EC2 instances, container images in Amazon ECR, and AWS Lambda functions for software vulnerabilities (CVEs) and unintended network exposure. Which service fits best?"
+      },
+      "id": {
+        "explanation": "Amazon Inspector adalah layanan manajemen kerentanan otomatis yang terus memindai workload (EC2, image container di ECR, dan fungsi Lambda) terhadap CVE (Common Vulnerabilities and Exposures) dan eksposur jaringan yang tidak diinginkan.",
+        "examTip": "Scan software vulnerabilities / CVE pada EC2, ECR, Lambda = Amazon Inspector."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Amazon Inspector" },
+          "id": { "why": "Benar. Amazon Inspector secara otomatis memindai EC2, ECR, dan Lambda terhadap kerentanan software (CVE)." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Macie" },
+          "id": { "why": "Salah. Macie berfokus pada penemuan PII/data sensitif di Amazon S3." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS CloudTrail" },
+          "id": { "why": "Salah. CloudTrail mencatat panggilan API, bukan pemindai kerentanan CVE." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Shield" },
+          "id": { "why": "Salah. AWS Shield melindungi dari serangan DDoS." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Amazon Inspector",
+        "url": "https://aws.amazon.com/inspector/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-011",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["kms"],
+    "text": {
+      "en": {
+        "stem": "Which AWS service enables customers to create, manage, and control cryptographic keys used to encrypt data at rest across AWS services such as Amazon EBS, Amazon S3, and Amazon RDS?"
+      },
+      "id": {
+        "explanation": "AWS Key Management Service (AWS KMS) adalah layanan terkelola untuk membuat dan mengontrol kunci kriptografi guna mengenkripsi data at rest di berbagai layanan AWS serta terintegrasi dengan CloudTrail untuk audit penggunaan kunci.",
+        "examTip": "Kunci enkripsi terkelola = AWS KMS. Jika butuh hardware dedicated single-tenant FIPS 140-2 Level 3 -> AWS CloudHSM."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Key Management Service (AWS KMS)" },
+          "id": { "why": "Benar. AWS KMS memudahkan pembuatan dan pengelolaan kunci enkripsi terintegrasi dengan EBS, S3, RDS, dan layanan AWS lainnya." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Secrets Manager" },
+          "id": { "why": "Salah. Secrets Manager digunakan untuk menyimpan dan merotasi rahasia seperti password database dan API key." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Certificate Manager" },
+          "id": { "why": "Salah. ACM mengelola sertifikat TLS/SSL untuk enkripsi data in transit (HTTPS), bukan kunci enkripsi data at rest di EBS/RDS." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS IAM" },
+          "id": { "why": "Salah. IAM mengelola autentikasi dan otorisasi identitas, bukan kunci kriptografi." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Key Management Service (KMS)",
+        "url": "https://aws.amazon.com/kms/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-012",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["secrets-manager"],
+    "text": {
+      "en": {
+        "stem": "A company wants to store Amazon RDS database credentials securely and automatically rotate the passwords every 30 days without modifying application code. Which AWS service should be used?"
+      },
+      "id": {
+        "explanation": "AWS Secrets Manager dirancang untuk menyimpan, mengambil, dan secara otomatis merotasi kredensial database (seperti RDS, Aurora, Redshift), API key, dan rahasia lainnya sepanjang siklus hidupnya.",
+        "examTip": "Simpan password DB + 'automatic rotation' = AWS Secrets Manager (bukan Parameter Store biasa)."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Secrets Manager" },
+          "id": { "why": "Benar. Secrets Manager memiliki integrasi bawaan untuk rotasi password otomatis pada Amazon RDS." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS KMS" },
+          "id": { "why": "Salah. KMS mengelola kunci enkripsi, bukan menyimpan dan merotasi password database." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon S3" },
+          "id": { "why": "Salah. Menyimpan kredensial di S3 tidak menyediakan fitur rotasi password database terkelola." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Cognito" },
+          "id": { "why": "Salah. Cognito adalah layanan autentikasi untuk pengguna akhir aplikasi web/mobile." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Secrets Manager",
+        "url": "https://aws.amazon.com/secrets-manager/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-013",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["organizations", "iam"],
+    "text": {
+      "en": {
+        "stem": "An enterprise manages 50 AWS accounts using AWS Organizations and wants to prevent any user—including administrators in member accounts—from launching resources outside the ap-southeast-1 Region. Which feature should be used?"
+      },
+      "id": {
+        "explanation": "Service Control Policies (SCPs) di AWS Organizations menetapkan batas maksimum izin (guardrails) untuk akun anggota atau Organizational Units (OU). Bahkan administrator di akun anggota tidak dapat melanggar batasan yang ditetapkan SCP.",
+        "examTip": "Membatasi izin maksimum lintas banyak akun di AWS Organizations = Service Control Policies (SCPs)."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Service Control Policies (SCPs)" },
+          "id": { "why": "Benar. SCP menetapkan guardrail izin tingkat organisasi yang mengikat seluruh user dan role di akun anggota." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Security Groups" },
+          "id": { "why": "Salah. Security Group adalah firewall jaringan tingkat instance di dalam VPC." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon S3 Bucket Policies" },
+          "id": { "why": "Salah. Bucket policy hanya mengatur akses ke satu bucket S3 tertentu." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS IAM Groups" },
+          "id": { "why": "Salah. IAM Group hanya berlaku di dalam satu akun AWS dan tidak bisa membatasi akun lain di AWS Organizations." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Service Control Policies (SCPs)",
+        "url": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-014",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["vpc"],
+    "text": {
+      "en": {
+        "stem": "How does a VPC Security Group differ from a Network ACL (NACL) in Amazon VPC?"
+      },
+      "id": {
+        "explanation": "Security Group bekerja di tingkat instance (ENI), bersifat STATEFUL (trafik balasan otomatis diizinkan), dan hanya mendukung aturan ALLOW. Sebaliknya, Network ACL bekerja di tingkat subnet, bersifat STATELESS, dan mendukung aturan ALLOW serta DENY.",
+        "examTip": "SG = Instance level, Stateful, Allow only. NACL = Subnet level, Stateless, Allow & Deny!"
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Security Groups operate at the instance level and are stateful, whereas Network ACLs operate at the subnet level and are stateless" },
+          "id": { "why": "Benar. Ini adalah perbedaan arsitektural paling fundamental antara Security Group dan Network ACL." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Security Groups support explicit DENY rules, whereas Network ACLs only support ALLOW rules" },
+          "id": { "why": "Salah. Justru terbalik: NACL mendukung ALLOW dan DENY, sedangkan Security Group hanya mendukung aturan ALLOW." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Security Groups are stateless, whereas Network ACLs are stateful" },
+          "id": { "why": "Salah. Terbalik: Security Group bersifat stateful dan NACL bersifat stateless." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Security Groups filter Layer 7 HTTP traffic, whereas Network ACLs filter Layer 4 traffic" },
+          "id": { "why": "Salah. Keduanya bekerja di Layer 3/4 (IP/port/protokol). Filtering Layer 7 HTTP adalah tugas AWS WAF." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Compare Security Groups and Network ACLs",
+        "url": "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-015",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["security-hub"],
+    "text": {
+      "en": {
+        "stem": "A security operations center (SOC) wants a single dashboard to aggregate, organize, and prioritize security alerts and findings from Amazon GuardDuty, Amazon Inspector, Amazon Macie, and AWS Firewall Manager. Which AWS service should they use?"
+      },
+      "id": {
+        "explanation": "AWS Security Hub memberikan tampilan terpusat atas postur keamanan di seluruh akun AWS, mengumpulkan temuan (findings) dari GuardDuty, Inspector, Macie, IAM Access Analyzer, dan partner pihak ketiga, serta menjalankan pemeriksaan standar keamanan otomatis (seperti CIS Benchmarks).",
+        "examTip": "Dashboard pusat yang menggabungkan security findings dari GuardDuty + Inspector + Macie = AWS Security Hub."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Security Hub" },
+          "id": { "why": "Benar. Security Hub adalah agregator terpusat untuk temuan keamanan dan pemeriksaan compliance otomatis." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS CloudTrail" },
+          "id": { "why": "Salah. CloudTrail mencatat log API, bukan dashboard agregasi temuan keamanan." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Trusted Advisor" },
+          "id": { "why": "Salah. Trusted Advisor memeriksa best practice umum, tidak mengagregasi temuan GuardDuty/Inspector/Macie." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Artifact" },
+          "id": { "why": "Salah. AWS Artifact adalah portal unduh dokumen compliance AWS." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Security Hub",
+        "url": "https://aws.amazon.com/security-hub/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-016",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["config"],
+    "text": {
+      "en": {
+        "stem": "A compliance team wants to continuously record configuration changes to AWS resources and automatically detect whenever an Amazon EBS volume is created without encryption enabled. Which AWS service provides this?"
+      },
+      "id": {
+        "explanation": "AWS Config terus memantau dan mencatat konfigurasi resource AWS serta mengevaluasinya terhadap aturan kepatuhan (AWS Config Rules), misalnya memastikan semua volume EBS terenkripsi atau bucket S3 tidak publik.",
+        "examTip": "Lacak perubahan konfigurasi resource dari waktu ke waktu + cek kepatuhan rule (misal EBS harus terenkripsi) = AWS Config."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Config" },
+          "id": { "why": "Benar. AWS Config mencatat riwayat konfigurasi resource dan mengevaluasi kepatuhannya menggunakan Config Rules." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS CloudFormation" },
+          "id": { "why": "Salah. CloudFormation adalah layanan Infrastructure as Code (IaC) untuk men-deploy resource, bukan audit konfigurasi berjalan." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon CloudWatch" },
+          "id": { "why": "Salah. CloudWatch memantau metrik performa dan log, bukan inventaris perubahan konfigurasi resource." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Systems Manager" },
+          "id": { "why": "Salah. Systems Manager digunakan untuk operasional/patching/Session Manager pada instance." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Config",
+        "url": "https://aws.amazon.com/config/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-017",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["cognito"],
+    "text": {
+      "en": {
+        "stem": "A developer is building a mobile and web application for millions of consumers and needs to add user sign-up, sign-in, and social login (Google, Apple, Facebook) quickly without building an authentication backend. Which AWS service should be used?"
+      },
+      "id": {
+        "explanation": "Amazon Cognito menyediakan autentikasi, otorisasi, dan manajemen pengguna (sign-up, sign-in, social login seperti Google/Apple/Facebook, serta SAML/OIDC) yang sangat skalabel untuk aplikasi web dan mobile.",
+        "examTip": "Login untuk end-user / customer aplikasi web & mobile (termasuk social login) = Amazon Cognito. Untuk karyawan internal/SSO akun AWS = IAM Identity Center."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Amazon Cognito" },
+          "id": { "why": "Benar. Amazon Cognito dirancang khusus untuk autentikasi pengguna akhir aplikasi web dan mobile." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS IAM Users" },
+          "id": { "why": "Salah. IAM Users ditujukan untuk administrator/developer akun AWS, tidak skalabel untuk jutaan pengguna aplikasi." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Directory Service" },
+          "id": { "why": "Salah. Directory Service ditujukan untuk mengintegrasikan Microsoft Active Directory perusahaan." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Secrets Manager" },
+          "id": { "why": "Salah. Secrets Manager menyimpan kredensial backend/DB, bukan sistem autentikasi end-user." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Amazon Cognito",
+        "url": "https://aws.amazon.com/cognito/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-018",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["shared-responsibility"],
+    "text": {
+      "en": {
+        "stem": "In the AWS Shared Responsibility Model, which controls are considered 'Shared Controls' between AWS and the customer?"
+      },
+      "id": {
+        "explanation": "Shared Controls berlaku baik untuk lapisan infrastruktur (tanggung jawab AWS) maupun lapisan pelanggan (tanggung jawab pelanggan), contohnya Patch Management, Configuration Management, serta Awareness & Training.",
+        "examTip": "3 contoh klasik Shared Controls di ujian CLF-C02: Patch Management, Configuration Management, dan Awareness & Training!"
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Patch management, configuration management, and awareness & training" },
+          "id": { "why": "Benar. AWS menangani patching/konfigurasi/pelatihan staf di sisi infrastruktur, sementara pelanggan menanganinya di sisi OS guest, aplikasi, dan tim internal." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Physical and environmental controls of AWS data centers" },
+          "id": { "why": "Salah. Ini adalah Inherited Controls yang 100% menjadi tanggung jawab AWS." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Decommissioning of physical storage drives" },
+          "id": { "why": "Salah. Penghancuran media penyimpanan fisik 100% tanggung jawab AWS." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Customer application source code vulnerabilities" },
+          "id": { "why": "Salah. Keamanan kode aplikasi 100% tanggung jawab pelanggan." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Shared Responsibility Model Controls",
+        "url": "https://aws.amazon.com/compliance/shared-responsibility-model/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D2-019",
+    "domainId": 2,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["iam"],
+    "text": {
+      "en": {
+        "stem": "A company grants a junior developer read-only access to a single development S3 bucket instead of full AdministratorAccess across the AWS account. Which core security principle is being followed?"
+      },
+      "id": {
+        "explanation": "Principle of Least Privilege berarti hanya memberikan izin minimum yang benar-benar dibutuhkan oleh user, role, atau layanan untuk menyelesaikan tugasnya—tidak lebih.",
+        "examTip": "Memberikan izin seminimal mungkin sesuai kebutuhan tugas = Principle of Least Privilege."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Principle of least privilege" },
+          "id": { "why": "Benar. Membatasi akses hanya pada satu bucket dev secara read-only adalah penerapan langsung least privilege." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Security by obscurity" },
+          "id": { "why": "Salah. Security by obscurity mengandalkan kerahasiaan desain sistem dan bukan best practice keamanan AWS." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Horizontal scaling" },
+          "id": { "why": "Salah. Horizontal scaling adalah konsep menambah jumlah instance, bukan konsep izin akses." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Data residency" },
+          "id": { "why": "Salah. Data residency merujuk pada lokasi geografis penyimpanan data." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Grant Least Privilege - AWS IAM",
+        "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html#grant-least-privilege"
+      }
+    ]
+  }
+]

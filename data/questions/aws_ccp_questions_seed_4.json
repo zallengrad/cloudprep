@@ -1,0 +1,5255 @@
+{
+  "meta": {
+    "title": "AWS Certified Cloud Practitioner - Practice Test #4 seed",
+    "exam": "CLF-C02",
+    "question_count": 65,
+    "languages": [
+      "en",
+      "id"
+    ],
+    "notes": "Teks soal (en) berasal dari Practice Test #4; pembahasan (id) diringkas dan diterjemahkan. status=draft agar ditinjau sebelum dipublikasikan. Kunci jawaban hanya boleh dikirim ke klien setelah jawaban disubmit."
+  },
+  "domains": [
+    {
+      "id": 1,
+      "name": {
+        "en": "Cloud Concepts",
+        "id": "Konsep Cloud"
+      },
+      "weight_pct": 24
+    },
+    {
+      "id": 2,
+      "name": {
+        "en": "Security and Compliance",
+        "id": "Keamanan dan Kepatuhan"
+      },
+      "weight_pct": 30
+    },
+    {
+      "id": 3,
+      "name": {
+        "en": "Cloud Technology and Services",
+        "id": "Teknologi dan Layanan Cloud"
+      },
+      "weight_pct": 34
+    },
+    {
+      "id": 4,
+      "name": {
+        "en": "Billing, Pricing, and Support",
+        "id": "Penagihan, Harga, dan Dukungan"
+      },
+      "weight_pct": 12
+    }
+  ],
+  "tags": [
+    {
+      "slug": "ai-services",
+      "name": "AI/ML Services"
+    },
+    {
+      "slug": "artifact",
+      "name": "AWS Artifact"
+    },
+    {
+      "slug": "aurora",
+      "name": "Amazon Aurora"
+    },
+    {
+      "slug": "auto-scaling",
+      "name": "EC2 Auto Scaling"
+    },
+    {
+      "slug": "billing",
+      "name": "Billing Alarms"
+    },
+    {
+      "slug": "budgets",
+      "name": "AWS Budgets"
+    },
+    {
+      "slug": "cloud-benefits",
+      "name": "Cloud Benefits"
+    },
+    {
+      "slug": "cloudformation",
+      "name": "AWS CloudFormation"
+    },
+    {
+      "slug": "cloudwatch",
+      "name": "Amazon CloudWatch"
+    },
+    {
+      "slug": "codedeploy",
+      "name": "AWS CodeDeploy"
+    },
+    {
+      "slug": "containers",
+      "name": "Containers"
+    },
+    {
+      "slug": "cost-explorer",
+      "name": "AWS Cost Explorer"
+    },
+    {
+      "slug": "credential-report",
+      "name": "IAM Credential Report"
+    },
+    {
+      "slug": "dedicated-host",
+      "name": "Dedicated Hosts"
+    },
+    {
+      "slug": "device-farm",
+      "name": "AWS Device Farm"
+    },
+    {
+      "slug": "direct-connect",
+      "name": "AWS Direct Connect"
+    },
+    {
+      "slug": "disaster-recovery",
+      "name": "Disaster Recovery"
+    },
+    {
+      "slug": "dynamodb",
+      "name": "Amazon DynamoDB"
+    },
+    {
+      "slug": "ebs",
+      "name": "Amazon EBS"
+    },
+    {
+      "slug": "ec2",
+      "name": "Amazon EC2"
+    },
+    {
+      "slug": "ec2-pricing",
+      "name": "EC2 Pricing Options"
+    },
+    {
+      "slug": "efs",
+      "name": "Amazon EFS"
+    },
+    {
+      "slug": "elb",
+      "name": "Elastic Load Balancing"
+    },
+    {
+      "slug": "fargate",
+      "name": "AWS Fargate"
+    },
+    {
+      "slug": "global-accelerator",
+      "name": "AWS Global Accelerator"
+    },
+    {
+      "slug": "global-infrastructure",
+      "name": "Global Infrastructure"
+    },
+    {
+      "slug": "iam",
+      "name": "AWS IAM"
+    },
+    {
+      "slug": "lambda",
+      "name": "AWS Lambda"
+    },
+    {
+      "slug": "loose-coupling",
+      "name": "Loose Coupling"
+    },
+    {
+      "slug": "marketplace",
+      "name": "AWS Marketplace"
+    },
+    {
+      "slug": "mfa",
+      "name": "MFA"
+    },
+    {
+      "slug": "on-demand",
+      "name": "On-Demand Instances"
+    },
+    {
+      "slug": "organizations",
+      "name": "AWS Organizations"
+    },
+    {
+      "slug": "pricing-calculator",
+      "name": "AWS Pricing Calculator"
+    },
+    {
+      "slug": "rds",
+      "name": "Amazon RDS"
+    },
+    {
+      "slug": "redshift",
+      "name": "Amazon Redshift"
+    },
+    {
+      "slug": "reserved-instances",
+      "name": "Reserved Instances"
+    },
+    {
+      "slug": "root-user",
+      "name": "Root User"
+    },
+    {
+      "slug": "route53",
+      "name": "Amazon Route 53"
+    },
+    {
+      "slug": "s3",
+      "name": "Amazon S3"
+    },
+    {
+      "slug": "s3-lifecycle",
+      "name": "S3 Lifecycle"
+    },
+    {
+      "slug": "s3-pricing",
+      "name": "S3 Pricing"
+    },
+    {
+      "slug": "s3-replication",
+      "name": "S3 Replication"
+    },
+    {
+      "slug": "s3-storage-classes",
+      "name": "S3 Storage Classes"
+    },
+    {
+      "slug": "s3-transfer-acceleration",
+      "name": "S3 Transfer Acceleration"
+    },
+    {
+      "slug": "security-group",
+      "name": "Security Group"
+    },
+    {
+      "slug": "serverless",
+      "name": "Serverless"
+    },
+    {
+      "slug": "shared-responsibility",
+      "name": "Shared Responsibility Model"
+    },
+    {
+      "slug": "shield",
+      "name": "AWS Shield"
+    },
+    {
+      "slug": "sns",
+      "name": "Amazon SNS"
+    },
+    {
+      "slug": "spot",
+      "name": "Spot Instances"
+    },
+    {
+      "slug": "sqs",
+      "name": "Amazon SQS"
+    },
+    {
+      "slug": "storage",
+      "name": "Storage"
+    },
+    {
+      "slug": "support-plans",
+      "name": "AWS Support Plans"
+    },
+    {
+      "slug": "systems-manager",
+      "name": "AWS Systems Manager"
+    },
+    {
+      "slug": "transit-gateway",
+      "name": "AWS Transit Gateway"
+    },
+    {
+      "slug": "trusted-advisor",
+      "name": "AWS Trusted Advisor"
+    },
+    {
+      "slug": "vpc",
+      "name": "Amazon VPC"
+    },
+    {
+      "slug": "vpc-endpoint",
+      "name": "VPC Endpoints"
+    },
+    {
+      "slug": "vpc-peering",
+      "name": "VPC Peering"
+    },
+    {
+      "slug": "waf",
+      "name": "AWS WAF"
+    },
+    {
+      "slug": "well-architected",
+      "name": "Well-Architected Framework"
+    }
+  ],
+  "questions": [
+    {
+      "id": "0bd0e909-9ac3-5e50-a90e-bd35bd707cbf",
+      "code": "PT4-001",
+      "domain": 2,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "shared-responsibility",
+        "shield",
+        "waf",
+        "security-group"
+      ],
+      "text": {
+        "en": {
+          "stem": "According to the AWS Shared Responsibility Model, Security and Compliance are shared responsibilities between AWS and customers. Which of the following security services/utilities falls under the AWS scope under the AWS Shared Responsibility Model?"
+        },
+        "id": {
+          "explanation": "AWS Shield Standard aktif otomatis untuk semua pelanggan tanpa opsi kustomisasi, sehingga konfigurasi dan pemeliharaannya dikelola AWS. WAF, Shield Advanced, dan Security Group harus diaktifkan atau dikonfigurasi oleh pelanggan.",
+          "exam_tip": "Shield Standard = AWS. Shield Advanced, WAF, Security Group = customer."
+        }
+      },
+      "options": [
+        {
+          "id": "6eb90288-3f9e-541e-a780-3440f86e565c",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "AWS Web Application Firewall (AWS WAF)"
+          },
+          "why": {
+            "id": "Salah. WAF harus diaktifkan dan dikonfigurasi pelanggan."
+          }
+        },
+        {
+          "id": "252b7a21-7a1e-5d49-a725-befe4f48acca",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "AWS Shield Advanced"
+          },
+          "why": {
+            "id": "Salah. Shield Advanced berbayar dan harus di-subscribe oleh pelanggan."
+          }
+        },
+        {
+          "id": "ddc4a722-e271-54fc-8c02-7fbb2e9276ea",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Security group"
+          },
+          "why": {
+            "id": "Salah. Security group adalah firewall virtual untuk instance EC2 yang dikonfigurasi pelanggan."
+          }
+        },
+        {
+          "id": "bf8d96f8-50eb-5c73-a624-29c39ade87c4",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "AWS Shield Standard"
+          },
+          "why": {
+            "id": "Benar. Shield Standard otomatis, gratis, dan dikelola AWS."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/compliance/shared-responsibility-model/"
+      ]
+    },
+    {
+      "id": "cb99c15a-5637-5365-bb71-a08fbd74c0e5",
+      "code": "PT4-002",
+      "domain": 3,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "s3"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following statements are true about Amazon Simple Storage Service (Amazon S3)?"
+        },
+        "id": {
+          "explanation": "Amazon S3 adalah layanan object storage berbasis key-value dengan struktur flat (non-hierarkis). Objek disimpan di bucket dan dapat dikelompokkan dengan prefix.",
+          "exam_tip": "S3 = object, EBS = block, EFS = file."
+        }
+      },
+      "options": [
+        {
+          "id": "f483fbbe-8520-5561-b312-159d97f7c0c9",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "You can install a database on Amazon S3"
+          },
+          "why": {
+            "id": "Salah. S3 adalah object storage, database tidak dapat diinstal di dalamnya."
+          }
+        },
+        {
+          "id": "b82a8f8b-dbea-5b3a-83ff-3063466163d6",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "Amazon S3 is a key-value based object storage service"
+          },
+          "why": {
+            "id": "Benar. S3 menyimpan objek sebagai pasangan key-value."
+          }
+        },
+        {
+          "id": "a1eb5d23-298c-51de-af4a-f5ac96625351",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Amazon S3 is a fully managed and elastic file system storage service used as database backup"
+          },
+          "why": {
+            "id": "Salah. Itu deskripsi Amazon EFS (file system NFS), bukan S3."
+          }
+        },
+        {
+          "id": "9eca4909-d893-5d1c-9cdc-7ac2fb47b11e",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Amazon S3 is a block storage service designed for a broad range of workloads"
+          },
+          "why": {
+            "id": "Salah. Block storage disediakan oleh Amazon EBS."
+          }
+        },
+        {
+          "id": "cc784236-6e3a-5613-a61e-884228cb4f99",
+          "position": 5,
+          "correct": true,
+          "body": {
+            "en": "Amazon S3 stores data in a flat non-hierarchical structure"
+          },
+          "why": {
+            "id": "Benar. Strukturnya flat; semua objek ada di bucket dan diatur lewat prefix."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/s3/features/"
+      ]
+    },
+    {
+      "id": "969dff3c-36fe-503b-ac7b-5fd7d4bd1cb7",
+      "code": "PT4-003",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "dynamodb",
+        "rds",
+        "aurora",
+        "redshift"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which AWS service would you choose for a data processing project that requires a schemaless database?"
+        },
+        "id": {
+          "explanation": "DynamoDB adalah database NoSQL key-value dan document yang tidak memerlukan skema tetap, cocok untuk data semi-terstruktur seperti JSON.",
+          "exam_tip": "Schemaless = DynamoDB."
+        }
+      },
+      "options": [
+        {
+          "id": "6d53c8bb-e7f1-5a81-af3f-189701e76680",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Amazon Redshift"
+          },
+          "why": {
+            "id": "Salah. Redshift adalah data warehouse dan membutuhkan skema yang terdefinisi."
+          }
+        },
+        {
+          "id": "e6f9d60e-de9e-5b83-97b0-7a98a1461c3d",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "Amazon DynamoDB"
+          },
+          "why": {
+            "id": "Benar. DynamoDB schemaless dan memberi performa milidetik satu digit pada skala besar."
+          }
+        },
+        {
+          "id": "9e2960f7-b8bc-5068-a6ee-8fb83d119288",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Amazon Aurora"
+          },
+          "why": {
+            "id": "Salah. Aurora adalah database relasional yang membutuhkan skema."
+          }
+        },
+        {
+          "id": "a29cf7f3-1583-549c-8c85-2cf30792cf3e",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Amazon Relational Database Service (Amazon RDS)"
+          },
+          "why": {
+            "id": "Salah. RDS adalah layanan database relasional yang membutuhkan skema."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/dynamodb/features/"
+      ]
+    },
+    {
+      "id": "78d802ae-6da5-573e-9474-ba2fbace979d",
+      "code": "PT4-004",
+      "domain": 4,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 3,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "organizations",
+        "reserved-instances"
+      ],
+      "text": {
+        "en": {
+          "stem": "Bob and Susan each have an AWS account in AWS Organizations. Susan has five Reserved Instances (RIs) of the same type and Bob has none. During one particular hour, Susan uses three instances and Bob uses six instances, for a total of nine instances on the organization's consolidated bill. Which of the following statements are correct about consolidated billing in AWS Organizations?"
+        },
+        "id": {
+          "explanation": "Consolidated billing memperlakukan semua akun dalam organisasi sebagai satu akun untuk keperluan penagihan. Susan punya 5 RI, jadi dari 9 instance, 5 ditagih sebagai RI dan 4 sebagai instance reguler. Menurut materi soal, Bob mendapat manfaat RI Susan hanya bila meluncurkan instance di Availability Zone yang sama.",
+          "exam_tip": "Consolidated billing: RI dan volume discount dibagi lintas akun."
+        }
+      },
+      "options": [
+        {
+          "id": "b21ff327-0f4f-5ed8-99a4-b51cecce3efc",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "AWS bills five instances as Reserved Instances, and the remaining four instances as regular instances"
+          },
+          "why": {
+            "id": "Benar. Ada 5 RI, jadi 5 instance ditagih dengan tarif RI dan 4 sisanya reguler."
+          }
+        },
+        {
+          "id": "1d6ec3a2-ab20-524c-98aa-04cd7e42662f",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "AWS bills three instances as Reserved Instances (RIs), and the remaining six instances as regular instances"
+          },
+          "why": {
+            "id": "Salah. Jumlah RI adalah 5, bukan 3."
+          }
+        },
+        {
+          "id": "d880aa59-710e-5598-9c0e-b2add0578df0",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Bob does not receive any cost benefit because he did not purchase a Reserved Instance (RI). If his account had just one RI, the cost benefit from Susan's account would also be added to his account"
+          },
+          "why": {
+            "id": "Salah. Dalam consolidated billing semua akun dapat menerima manfaat RI milik akun lain."
+          }
+        },
+        {
+          "id": "0258f502-9d9d-5dde-9e51-5139b000a2ff",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "Bob receives the cost benefit from Susan's Reserved Instances (RIs) only if he launches his instances in the same Availability Zone (AZ) where Susan purchased her Reserved Instances"
+          },
+          "why": {
+            "id": "Benar. Manfaat RI berlaku jika instance berada di AZ yang sama dengan RI yang dibeli."
+          }
+        },
+        {
+          "id": "3c67ad7f-aba8-52d6-a018-e21570106e75",
+          "position": 5,
+          "correct": false,
+          "body": {
+            "en": "Bob receives the cost benefit from Susan's Reserved Instances (RIs) only if he launches his instances in the same AWS Region where Susan purchased her Reserved Instances"
+          },
+          "why": {
+            "id": "Salah. Menurut penjelasan soal, kuncinya adalah Availability Zone yang sama, bukan hanya Region."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidatedbilling-other.html"
+      ]
+    },
+    {
+      "id": "fcc4471e-f267-5acf-a2d0-e3fb8ad62301",
+      "code": "PT4-005",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "ec2"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following can you use to run a bootstrap script while launching an Amazon Elastic Compute Cloud (Amazon EC2) instance?"
+        },
+        "id": {
+          "explanation": "User data adalah data berupa skrip bootstrap atau parameter konfigurasi yang Anda tentukan saat meluncurkan instance EC2 dan dijalankan saat boot.",
+          "exam_tip": "User data = jalankan skrip saat launch. Metadata = info tentang instance."
+        }
+      },
+      "options": [
+        {
+          "id": "5078d537-3499-59aa-ae9b-e357ee751f97",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "Amazon EC2 instance user data"
+          },
+          "why": {
+            "id": "Benar. User data dipakai untuk menjalankan skrip bootstrap saat launch."
+          }
+        },
+        {
+          "id": "33bef458-35ac-5083-ba29-99d0d6e15b2f",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Amazon EC2 instance metadata"
+          },
+          "why": {
+            "id": "Salah. Instance metadata berisi informasi tentang instance (ami-id, hostname, IP), bukan untuk menjalankan skrip."
+          }
+        },
+        {
+          "id": "77917a26-3689-5855-945f-87ac9345630c",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Amazon EC2 instance configuration data"
+          },
+          "why": {
+            "id": "Salah. Opsi ini tidak ada di AWS, hanya distraktor."
+          }
+        },
+        {
+          "id": "71db2481-c2c1-5665-895c-46d9c57d76a6",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Amazon EC2 instance AMI data"
+          },
+          "why": {
+            "id": "Salah. Opsi ini tidak ada di AWS, hanya distraktor."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-metadata.html"
+      ]
+    },
+    {
+      "id": "f1fd6a00-f1b8-5d40-b3fd-2e9b578193ef",
+      "code": "PT4-006",
+      "domain": 2,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "root-user",
+        "iam",
+        "mfa"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following are recommended security best practices for the AWS account root user?"
+        },
+        "id": {
+          "explanation": "Root user punya akses penuh ke akun. Praktik terbaiknya: aktifkan MFA, pakai IAM user dengan izin admin untuk tugas harian, hapus atau jangan buat access key root, dan jangan bagikan kredensial root.",
+          "exam_tip": "Root: MFA ON, jangan dipakai harian, tanpa access key."
+        }
+      },
+      "options": [
+        {
+          "id": "a57d193d-0792-543b-8941-60913ce8a45e",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "Set up an IAM user with administrator permissions and do not use the AWS account root user for administrative tasks"
+          },
+          "why": {
+            "id": "Benar. Gunakan IAM user admin, bukan root user, untuk tugas administratif."
+          }
+        },
+        {
+          "id": "dd4dba7b-935d-587e-b175-7cc31b7032eb",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Disable multi-factor authentication (MFA) for the AWS account root user because it can lock the entire AWS account if the MFA device is lost"
+          },
+          "why": {
+            "id": "Salah. AWS menyarankan MFA diaktifkan, bukan dinonaktifkan."
+          }
+        },
+        {
+          "id": "21b14935-072b-5637-9a9a-90cccdd51a79",
+          "position": 3,
+          "correct": true,
+          "body": {
+            "en": "Enable multi-factor authentication (MFA) for the AWS account root user"
+          },
+          "why": {
+            "id": "Benar. MFA pada root user adalah praktik terbaik."
+          }
+        },
+        {
+          "id": "9911199f-ad7b-5e87-bd69-a6653e2058d7",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Share the AWS account root user access keys with other administrators"
+          },
+          "why": {
+            "id": "Salah. Access key root tidak boleh dibagikan, bahkan kepada administrator."
+          }
+        },
+        {
+          "id": "f6bb5eeb-0ea1-5170-a89d-0920e913bd85",
+          "position": 5,
+          "correct": false,
+          "body": {
+            "en": "Keep your AWS account root user access keys in an encrypted file on Amazon S3"
+          },
+          "why": {
+            "id": "Salah. Jika ada access key root, sebaiknya dihapus, bukan disimpan."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+      ]
+    },
+    {
+      "id": "38c0a095-6fed-59a0-9147-1ebb9a7cade4",
+      "code": "PT4-007",
+      "domain": 3,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "s3-storage-classes"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following Amazon Simple Storage Service (Amazon S3) storage classes do not charge any data retrieval fee?"
+        },
+        "id": {
+          "explanation": "S3 Standard dan S3 Intelligent-Tiering tidak membebankan biaya pengambilan data (retrieval). Kelas IA dan Glacier memiliki biaya retrieval.",
+          "exam_tip": "No retrieval fee: Standard dan Intelligent-Tiering."
+        }
+      },
+      "options": [
+        {
+          "id": "6c410f62-d237-5f2f-95c2-0ba9f511a74c",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "Amazon S3 Standard"
+          },
+          "why": {
+            "id": "Benar. S3 Standard tanpa biaya retrieval."
+          }
+        },
+        {
+          "id": "ced5fc82-8899-590f-a772-2a70eda2d793",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "Amazon S3 Intelligent-Tiering"
+          },
+          "why": {
+            "id": "Benar. Intelligent-Tiering tanpa biaya retrieval."
+          }
+        },
+        {
+          "id": "23120dfd-262b-558f-b272-aed406072493",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Amazon S3 Standard-Infrequent Access (S3 Standard-IA)"
+          },
+          "why": {
+            "id": "Salah. Standard-IA memiliki biaya retrieval per GB."
+          }
+        },
+        {
+          "id": "da9e676f-9784-5169-98fe-f2c8d01449bb",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Amazon S3 Glacier Flexible Retrieval"
+          },
+          "why": {
+            "id": "Salah. Glacier Flexible Retrieval memiliki biaya retrieval."
+          }
+        },
+        {
+          "id": "c50b76a4-fc0e-5332-a0be-2653356a4e06",
+          "position": 5,
+          "correct": false,
+          "body": {
+            "en": "Amazon S3 One Zone-Infrequent Access (S3 One Zone-IA)"
+          },
+          "why": {
+            "id": "Salah. One Zone-IA memiliki biaya retrieval dan hanya menyimpan data di satu AZ."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/s3/storage-classes/"
+      ]
+    },
+    {
+      "id": "957cb964-4d93-5a18-af00-a4314d79d350",
+      "code": "PT4-008",
+      "domain": 2,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "shield"
+      ],
+      "text": {
+        "en": {
+          "stem": "AWS Shield Advanced provides expanded DDoS attack protection for web applications running on the following resources?"
+        },
+        "id": {
+          "explanation": "Shield Advanced memperluas perlindungan DDoS untuk EC2, Elastic Load Balancing, CloudFront, Route 53, dan Global Accelerator.",
+          "exam_tip": "Shield Advanced: EC2, ELB, CloudFront, Route 53, Global Accelerator."
+        }
+      },
+      "options": [
+        {
+          "id": "04fa12c7-5aae-5c00-81cc-b5b8be9fda9f",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Amazon Simple Storage Service (Amazon S3)"
+          },
+          "why": {
+            "id": "Salah. S3 tidak termasuk resource yang didukung Shield Advanced."
+          }
+        },
+        {
+          "id": "43fdd620-86d7-5690-80ae-886d00279ea4",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "Amazon Elastic Compute Cloud (Amazon EC2)"
+          },
+          "why": {
+            "id": "Benar. EC2 didukung Shield Advanced."
+          }
+        },
+        {
+          "id": "ad1faace-4209-57a4-b6b2-107728fb334e",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "AWS Elastic Beanstalk"
+          },
+          "why": {
+            "id": "Salah. Elastic Beanstalk tidak termasuk resource yang didukung."
+          }
+        },
+        {
+          "id": "6c50994b-7c0c-5d50-80aa-d28a4c16af02",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "Amazon CloudFront"
+          },
+          "why": {
+            "id": "Benar. CloudFront didukung Shield Advanced."
+          }
+        },
+        {
+          "id": "d0232125-be1d-5fb6-993b-6ee3abedc013",
+          "position": 5,
+          "correct": false,
+          "body": {
+            "en": "AWS Identity and Access Management (AWS IAM)"
+          },
+          "why": {
+            "id": "Salah. IAM bukan resource yang dilindungi Shield Advanced."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/waf/latest/developerguide/ddos-overview.html"
+      ]
+    },
+    {
+      "id": "caaa2e9e-1448-5755-9a32-ec99ab804cc5",
+      "code": "PT4-009",
+      "domain": 4,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "ec2-pricing",
+        "spot",
+        "reserved-instances",
+        "on-demand"
+      ],
+      "text": {
+        "en": {
+          "stem": "A social media company wants to have the MOST cost-optimal strategy for deploying Amazon Elastic Compute Cloud (Amazon EC2) instances. As a Cloud Practitioner, which of the following options would you recommend?"
+        },
+        "id": {
+          "explanation": "Reserved Instances cocok untuk beban stabil dan dapat diprediksi (hemat hingga 75%). Spot Instances cocok untuk pekerjaan fleksibel yang bisa diinterupsi (hemat hingga 90%). On-Demand bukan opsi paling hemat untuk kedua kasus ini.",
+          "exam_tip": "Predictable = RI. Interruptible = Spot."
+        }
+      },
+      "options": [
+        {
+          "id": "7b000597-60a3-5fc6-b74c-1c97babf2f27",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Use On-Demand Instances for interruptible ad-hoc jobs"
+          },
+          "why": {
+            "id": "Salah. On-Demand kurang hemat dibanding Spot untuk job yang bisa diinterupsi."
+          }
+        },
+        {
+          "id": "536f1da2-8cab-53e9-b204-2d05a736ee7b",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Use Reserved Instances (RIs) for interruptible ad-hoc jobs"
+          },
+          "why": {
+            "id": "Salah. Untuk job interruptible, Spot lebih hemat daripada RI."
+          }
+        },
+        {
+          "id": "0365f5d1-3ad6-5ca9-80ce-bf87a4a980b1",
+          "position": 3,
+          "correct": true,
+          "body": {
+            "en": "Use Reserved Instances (RIs) to run applications with predictable usage over the next year"
+          },
+          "why": {
+            "id": "Benar. RI ideal untuk usage yang dapat diprediksi selama 1 tahun."
+          }
+        },
+        {
+          "id": "d634b844-bc07-5197-99ae-08cc04d77e6b",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "Use Spot Instances for interruptible ad-hoc jobs"
+          },
+          "why": {
+            "id": "Benar. Spot ideal untuk job ad-hoc yang boleh diinterupsi."
+          }
+        },
+        {
+          "id": "c2d3cd5b-d5bc-5a67-90c2-76265bd9efee",
+          "position": 5,
+          "correct": false,
+          "body": {
+            "en": "Use On-Demand Instances to run applications with predictable usage over the next year"
+          },
+          "why": {
+            "id": "Salah. Untuk usage yang dapat diprediksi, RI lebih hemat daripada On-Demand."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/ec2/pricing/"
+      ]
+    },
+    {
+      "id": "7c3cc8cb-6d20-5c6c-ba4d-353ae4adc7e6",
+      "code": "PT4-010",
+      "domain": 3,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "lambda",
+        "serverless"
+      ],
+      "text": {
+        "en": {
+          "stem": "A social media analytics company wants to migrate to a serverless stack on AWS. Which of the following scenarios can be handled by AWS Lambda?"
+        },
+        "id": {
+          "explanation": "Lambda menjalankan kode tanpa mengelola server, dipicu oleh event (misalnya S3 atau DynamoDB), dan cocok untuk preprocessing data. Karena serverless, Anda tidak bisa menginstal software atau database di dalamnya.",
+          "exam_tip": "Lambda = event-driven, bukan tempat install software."
+        }
+      },
+      "options": [
+        {
+          "id": "d044f4d8-2681-5da4-92d8-9e1816eb4fcf",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "You can install a container service on AWS Lambda"
+          },
+          "why": {
+            "id": "Salah. Lambda tidak memberi akses ke server, jadi container service tidak bisa diinstal."
+          }
+        },
+        {
+          "id": "b26a848a-f310-5260-880a-cb5450d6dfb2",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "AWS Lambda can be used to store sensitive environment variables"
+          },
+          "why": {
+            "id": "Salah. Lambda bukan layanan penyimpanan untuk data sensitif."
+          }
+        },
+        {
+          "id": "9cee06fb-53ee-59fc-ace7-38b4b05e4507",
+          "position": 3,
+          "correct": true,
+          "body": {
+            "en": "AWS Lambda can be used to preprocess data before it is stored in an Amazon S3 bucket"
+          },
+          "why": {
+            "id": "Benar. Lambda bisa dipakai untuk preprocessing data sebelum disimpan ke S3."
+          }
+        },
+        {
+          "id": "1f4df37e-866f-5af3-a8e5-eb7dcf760f55",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "You can install a low-latency database on AWS Lambda"
+          },
+          "why": {
+            "id": "Salah. Database tidak dapat diinstal di Lambda."
+          }
+        },
+        {
+          "id": "2f676ceb-d506-50a6-884c-9e36bae391ba",
+          "position": 5,
+          "correct": true,
+          "body": {
+            "en": "AWS Lambda can be used to execute code in response to events such as updates to a DynamoDB table"
+          },
+          "why": {
+            "id": "Benar. Lambda dapat dipicu oleh event seperti update tabel DynamoDB."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/lambda/"
+      ]
+    },
+    {
+      "id": "549adbec-bec7-5d20-ab9e-20f8d02a1b24",
+      "code": "PT4-011",
+      "domain": 4,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "support-plans"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following is available on all AWS Support plans?"
+        },
+        "id": {
+          "explanation": "Hanya AWS Health Dashboard (Your account health) yang tersedia di semua paket Support. Full Trusted Advisor checks, enhanced technical support, dan third-party software support hanya di paket Business ke atas.",
+          "exam_tip": "Semua plan: Health Dashboard. Full Trusted Advisor: Business ke atas."
+        }
+      },
+      "options": [
+        {
+          "id": "1e6bdd41-7335-56b3-95ad-9b3421e99fcd",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Enhanced Technical Support with unlimited cases and unlimited contacts"
+          },
+          "why": {
+            "id": "Salah. Hanya untuk paket Business dan Enterprise menurut materi soal."
+          }
+        },
+        {
+          "id": "b809b3b8-ba59-5e5f-9d6c-faca3c1e7932",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "AWS Health Dashboard - Your account health"
+          },
+          "why": {
+            "id": "Benar. Health Dashboard tersedia di semua paket Support."
+          }
+        },
+        {
+          "id": "862eac09-983d-5c19-8e2b-ed99ae9ad52d",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Full set of AWS Trusted Advisor best practice checks"
+          },
+          "why": {
+            "id": "Salah. Full Trusted Advisor checks hanya di Business dan Enterprise."
+          }
+        },
+        {
+          "id": "2abea7ad-a019-5a2f-9f25-076d5e6a151f",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Third-Party Software Support"
+          },
+          "why": {
+            "id": "Salah. Third-party software support hanya di Business dan Enterprise."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/premiumsupport/plans/"
+      ]
+    },
+    {
+      "id": "a0dabd0c-56cc-5fee-b18d-3a00c2a61aad",
+      "code": "PT4-012",
+      "domain": 4,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "budgets",
+        "reserved-instances"
+      ],
+      "text": {
+        "en": {
+          "stem": "An e-commerce company wants to receive alerts when the utilization of its Amazon EC2 Reserved Instances (RIs) falls below a certain threshold. Which AWS service can be used to address this use case?"
+        },
+        "id": {
+          "explanation": "AWS Budgets dapat membuat reservation utilization budget dan mengirim alert saat pemakaian RI turun di bawah ambang batas.",
+          "exam_tip": "Alert dan threshold = AWS Budgets."
+        }
+      },
+      "options": [
+        {
+          "id": "55346d33-44df-5035-8fa4-c476634239fd",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "AWS Cost Explorer"
+          },
+          "why": {
+            "id": "Salah. Cost Explorer untuk visualisasi dan analisis biaya, bukan alert utilisasi RI."
+          }
+        },
+        {
+          "id": "728081a6-e151-5f28-a52c-ed2e2af8398d",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "AWS Trusted Advisor"
+          },
+          "why": {
+            "id": "Salah. Trusted Advisor memberi rekomendasi best practice, bukan alert ambang utilisasi RI."
+          }
+        },
+        {
+          "id": "6b78feda-3674-512d-b61a-044452c9d5b1",
+          "position": 3,
+          "correct": true,
+          "body": {
+            "en": "AWS Budgets"
+          },
+          "why": {
+            "id": "Benar. Budgets bisa memberi alert saat utilisasi RI di bawah threshold."
+          }
+        },
+        {
+          "id": "af8a72b5-cc7a-5f17-8e86-1ecdb9d4f220",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "AWS Systems Manager"
+          },
+          "why": {
+            "id": "Salah. Systems Manager untuk manajemen operasional infrastruktur."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/budgets-managing-costs.html"
+      ]
+    },
+    {
+      "id": "c62fd9f0-d763-58ae-8537-6836773a76b1",
+      "code": "PT4-013",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "s3",
+        "s3-replication"
+      ],
+      "text": {
+        "en": {
+          "stem": "A company wants to maintain the same data in Amazon Simple Storage Service (Amazon S3) between the production account and multiple test accounts. Which technique should you choose to copy data to multiple test accounts while retaining the object metadata?"
+        },
+        "id": {
+          "explanation": "S3 Replication menyalin objek otomatis dan asinkron antar bucket (akun sama atau berbeda, Region sama atau berbeda) sambil mempertahankan metadata seperti waktu pembuatan dan version ID.",
+          "exam_tip": "Salin antar bucket + metadata = S3 Replication (CRR/SRR)."
+        }
+      },
+      "options": [
+        {
+          "id": "087a5a62-0038-5ec8-aea4-a4274b109e1a",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "Amazon S3 Replication"
+          },
+          "why": {
+            "id": "Benar. Replication mempertahankan metadata dan bisa lintas akun."
+          }
+        },
+        {
+          "id": "20754747-c004-5542-9519-ceba41cb7431",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Amazon S3 Bucket Policy"
+          },
+          "why": {
+            "id": "Salah. Bucket policy hanya mengatur izin akses, tidak mereplikasi data."
+          }
+        },
+        {
+          "id": "5e08e631-ac13-5d4e-b665-45f7a772a5bb",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Amazon S3 Storage Classes"
+          },
+          "why": {
+            "id": "Salah. Storage class menentukan jenis penyimpanan, bukan replikasi."
+          }
+        },
+        {
+          "id": "99a50f62-8dd9-5b0c-8a36-85921f241c1a",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Amazon S3 Transfer Acceleration (Amazon S3TA)"
+          },
+          "why": {
+            "id": "Salah. Transfer Acceleration mempercepat transfer, bukan mereplikasi data."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/AmazonS3/latest/dev/replication.html"
+      ]
+    },
+    {
+      "id": "aed8c6bf-ca1c-5d56-ac02-0468830e23ec",
+      "code": "PT4-014",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "fargate",
+        "containers",
+        "serverless"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following is a container service of AWS?"
+        },
+        "id": {
+          "explanation": "AWS Fargate adalah compute engine serverless untuk container yang bekerja dengan Amazon ECS dan EKS.",
+          "exam_tip": "Container serverless = Fargate."
+        }
+      },
+      "options": [
+        {
+          "id": "7cb39c4a-3559-5ce0-a87e-c2da2a5848f6",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Amazon SageMaker"
+          },
+          "why": {
+            "id": "Salah. SageMaker adalah layanan machine learning."
+          }
+        },
+        {
+          "id": "e6a0e2f6-6988-5ae2-b7c7-0f280265f161",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "AWS Elastic Beanstalk"
+          },
+          "why": {
+            "id": "Salah. Elastic Beanstalk menyediakan server dan bukan layanan container serverless."
+          }
+        },
+        {
+          "id": "a1bcb067-1833-5f1a-8d6e-9e1d02e1c2b6",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Amazon Simple Notification Service (Amazon SNS)"
+          },
+          "why": {
+            "id": "Salah. SNS adalah layanan pub/sub messaging."
+          }
+        },
+        {
+          "id": "e9267506-75ff-530b-9ea5-27e0c65e5f05",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "AWS Fargate"
+          },
+          "why": {
+            "id": "Benar. Fargate menjalankan container tanpa mengelola server."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/fargate/"
+      ]
+    },
+    {
+      "id": "ff2da177-dfcc-58d3-9073-7990a5975ac3",
+      "code": "PT4-015",
+      "domain": 1,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "loose-coupling",
+        "well-architected"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following is a best practice for application architecture on the AWS Cloud?"
+        },
+        "id": {
+          "explanation": "Best practice AWS adalah membangun komponen yang loosely coupled (microservices), dipisahkan dengan SNS atau SQS. Arsitektur monolitik dan tightly coupled menambah risiko ketersediaan.",
+          "exam_tip": "Loosely coupled + asynchronous (SNS/SQS)."
+        }
+      },
+      "options": [
+        {
+          "id": "7067ee8b-7c51-5cce-ad58-7187a4f1cd15",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Build tightly coupled components"
+          },
+          "why": {
+            "id": "Salah. Komponen tightly coupled berisiko, satu kegagalan merambat ke komponen lain."
+          }
+        },
+        {
+          "id": "ba23bb9b-a021-5cfa-88a9-be3aff2152a1",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Build monolithic applications"
+          },
+          "why": {
+            "id": "Salah. Arsitektur monolitik harus di-scale seluruhnya dan lebih rentan terhadap kegagalan."
+          }
+        },
+        {
+          "id": "04d03fc6-89e8-589d-aae0-c5ae1df9b384",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Use synchronous communication between components"
+          },
+          "why": {
+            "id": "Salah. Komunikasi sinkron bermasalah saat traffic melonjak; gunakan SNS atau SQS."
+          }
+        },
+        {
+          "id": "cc2ac163-3fb4-5200-95d2-fa155fdf434b",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "Build loosely coupled components"
+          },
+          "why": {
+            "id": "Benar. Loosely coupled memudahkan scaling dan pengembangan."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/blogs/compute/understanding-asynchronous-messaging-for-microservices/"
+      ]
+    },
+    {
+      "id": "11d89d95-9e1c-5615-8cbb-9070146f98ef",
+      "code": "PT4-016",
+      "domain": 4,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "marketplace"
+      ],
+      "text": {
+        "en": {
+          "stem": "AWS Marketplace facilitates the following use cases?"
+        },
+        "id": {
+          "explanation": "AWS Marketplace adalah katalog digital software. Penjual dapat menawarkan produk sebagai AMI atau SaaS, dan pelanggan bisa membeli software yang sudah dikemas dalam AMI.",
+          "exam_tip": "Marketplace = beli/jual software (AMI, SaaS)."
+        }
+      },
+      "options": [
+        {
+          "id": "419c3cd0-fe5c-5304-96af-6388bf108c85",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "Sell Software as a Service (SaaS) solutions to AWS customers"
+          },
+          "why": {
+            "id": "Benar. Mitra dapat menjual solusi SaaS di AWS Marketplace."
+          }
+        },
+        {
+          "id": "8e6ef0b7-f56b-585c-8ebb-d235315a35d4",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Buy compliance documents from third-party vendors"
+          },
+          "why": {
+            "id": "Salah. Dokumen kepatuhan tersedia di AWS Artifact, bukan dari vendor pihak ketiga."
+          }
+        },
+        {
+          "id": "b5426fe1-3c9f-5eb0-8a9c-781b27aa953c",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Buy Amazon EC2 Standard Reserved Instances (RIs)"
+          },
+          "why": {
+            "id": "Salah. Standard RI dibeli melalui konsol Amazon EC2."
+          }
+        },
+        {
+          "id": "b05cc20a-79d4-5970-9c43-b3f6d806267d",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "AWS customers can buy software that has been bundled into customized Amazon Machine Images (AMIs) by AWS Marketplace sellers"
+          },
+          "why": {
+            "id": "Benar. Pelanggan dapat membeli software dalam bentuk AMI dari penjual Marketplace."
+          }
+        },
+        {
+          "id": "bdeb2a4f-44e7-5435-a799-cc7127f2d721",
+          "position": 5,
+          "correct": false,
+          "body": {
+            "en": "Raise a purchase request for an AWS Direct Connect connection"
+          },
+          "why": {
+            "id": "Salah. Koneksi Direct Connect diminta melalui konsol Direct Connect."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/partners/aws-marketplace/"
+      ]
+    },
+    {
+      "id": "89378c6c-e6c3-50fe-b3d0-06d342edae72",
+      "code": "PT4-017",
+      "domain": 2,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "shared-responsibility"
+      ],
+      "text": {
+        "en": {
+          "stem": "As per the AWS Shared Responsibility Model, which of the following is a responsibility of AWS from a security and compliance point of view?"
+        },
+        "id": {
+          "explanation": "AWS bertanggung jawab atas keamanan cloud (hardware, software, jaringan, fasilitas), termasuk patching infrastruktur jaringan. Pelanggan bertanggung jawab atas keamanan di dalam cloud.",
+          "exam_tip": "Patching infrastruktur = AWS. Patching OS dan aplikasi tamu = customer."
+        }
+      },
+      "options": [
+        {
+          "id": "00f2a96f-7c5b-55cf-8e0b-ebcf12409f73",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Service and Communications Protection"
+          },
+          "why": {
+            "id": "Salah. Perlindungan layanan dan komunikasi adalah tanggung jawab pelanggan."
+          }
+        },
+        {
+          "id": "ef1e5097-434e-5385-8452-fde31e8df77d",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "Patching network infrastructure"
+          },
+          "why": {
+            "id": "Benar. Patching infrastruktur jaringan adalah tanggung jawab AWS."
+          }
+        },
+        {
+          "id": "40384856-0e33-59e2-8daa-6f6b8adef2fb",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Identity and Access Management"
+          },
+          "why": {
+            "id": "Salah. IAM dikelola pelanggan."
+          }
+        },
+        {
+          "id": "f5f33e2d-d841-554c-a11a-a9ca09aafa9c",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Patching guest OS and applications"
+          },
+          "why": {
+            "id": "Salah. Patching guest OS dan aplikasi adalah tanggung jawab pelanggan."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/compliance/shared-responsibility-model/"
+      ]
+    },
+    {
+      "id": "900d32a7-5fda-5ffe-9f22-5a28d7cc9ba7",
+      "code": "PT4-018",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 3,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "rds"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following is correct regarding the Amazon Relational Database Service (Amazon RDS) service?"
+        },
+        "id": {
+          "explanation": "Read replica meningkatkan performa baca dan dapat ditempatkan di Region lain untuk membantu disaster recovery. Multi-AZ meningkatkan ketersediaan dengan standby sinkron dan failover otomatis, tetapi dengan sendirinya bukan solusi DR dan tidak meningkatkan performa baca.",
+          "exam_tip": "Multi-AZ = high availability. Read replica = read performance + DR."
+        }
+      },
+      "options": [
+        {
+          "id": "fdc86742-6030-5822-b990-42f6d9746c8a",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "You can use read replicas to improve both read performance as well as disaster recovery"
+          },
+          "why": {
+            "id": "Benar. Read replica untuk performa baca dan DR."
+          }
+        },
+        {
+          "id": "38ff9edc-caf3-58c2-aebe-f8c11f6d55bc",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "You can use read replicas to improve read performance and Multi-AZ deployments for disaster recovery"
+          },
+          "why": {
+            "id": "Salah. Multi-AZ tidak dipakai sebagai solusi DR dengan sendirinya."
+          }
+        },
+        {
+          "id": "5f83a2e5-436e-53b0-91da-362e823d74a5",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "You can use both read replicas and Multi-AZ deployments to improve read performance"
+          },
+          "why": {
+            "id": "Salah. Multi-AZ tidak meningkatkan performa baca."
+          }
+        },
+        {
+          "id": "ee7c6646-8f8f-5db6-aab8-62b926ed7e11",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "You can use read replicas for disaster recovery and Multi-AZ deployments to improve read performance"
+          },
+          "why": {
+            "id": "Salah. Fungsinya terbalik."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/rds/features/multi-az/"
+      ]
+    },
+    {
+      "id": "fd0af566-a6cd-5cef-bee7-4904b6cf5073",
+      "code": "PT4-019",
+      "domain": 1,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "vpc",
+        "vpc-peering"
+      ],
+      "text": {
+        "en": {
+          "stem": "An organization has a separate Virtual Private Cloud (VPC) for each of its business units. Two units need to share data privately. Which is the most optimal way to share data privately between the two VPCs?"
+        },
+        "id": {
+          "explanation": "VPC peering adalah koneksi jaringan privat antara dua VPC yang memungkinkan instance berkomunikasi seolah berada di jaringan yang sama.",
+          "exam_tip": "Dua VPC privat = VPC peering."
+        }
+      },
+      "options": [
+        {
+          "id": "8fc53e8d-ffe3-57fc-aef3-5a6c15786aa6",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "VPC peering connection"
+          },
+          "why": {
+            "id": "Benar. VPC peering menghubungkan dua VPC secara privat."
+          }
+        },
+        {
+          "id": "20ddf27a-1030-5c19-ae74-cdbcbcf89daa",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "VPC endpoint"
+          },
+          "why": {
+            "id": "Salah. VPC endpoint menghubungkan VPC ke layanan AWS, bukan ke VPC lain."
+          }
+        },
+        {
+          "id": "bed48adc-01c6-5702-956d-ba7661724eba",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "AWS Direct Connect"
+          },
+          "why": {
+            "id": "Salah. Direct Connect menghubungkan on-premises ke AWS, bukan antar VPC."
+          }
+        },
+        {
+          "id": "177d86ae-de8a-556e-a9bf-d82a23dd3fe8",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "AWS Site-to-Site VPN"
+          },
+          "why": {
+            "id": "Salah. Site-to-Site VPN lewat internet publik dan tidak untuk menghubungkan VPC."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/vpc/latest/peering/what-is-vpc-peering.html"
+      ]
+    },
+    {
+      "id": "db3b5f8f-999d-5b95-a9b2-a4e3914640b8",
+      "code": "PT4-020",
+      "domain": 1,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "cloud-benefits"
+      ],
+      "text": {
+        "en": {
+          "stem": "An e-commerce company has migrated its IT infrastructure from an on-premises data center to the AWS Cloud. Which of the following costs is the company's responsibility?"
+        },
+        "id": {
+          "explanation": "AWS menanggung biaya hardware, listrik, dan keamanan fisik data center. Pelanggan menanggung biaya lisensi software aplikasi dan sumber daya manusia.",
+          "exam_tip": "Customer bayar lisensi software dan SDM."
+        }
+      },
+      "options": [
+        {
+          "id": "9b22bf5e-efd2-516e-86c3-5cc05a67ce88",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Cost of powering servers on the AWS Cloud"
+          },
+          "why": {
+            "id": "Salah. Biaya menyalakan server di cloud ditanggung AWS."
+          }
+        },
+        {
+          "id": "2573dcfb-c617-5ae9-8dc7-b1b5473a6fda",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Cost of physical security of AWS Data Centers"
+          },
+          "why": {
+            "id": "Salah. Keamanan fisik data center adalah tanggung jawab AWS."
+          }
+        },
+        {
+          "id": "ef6b6e70-57ee-53cc-9257-cc9492455ba3",
+          "position": 3,
+          "correct": true,
+          "body": {
+            "en": "Application software license costs"
+          },
+          "why": {
+            "id": "Benar. Lisensi software aplikasi tetap ditanggung pelanggan."
+          }
+        },
+        {
+          "id": "34901d13-df66-5db9-b8e8-baf92d51c447",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Cost of hardware infrastructure on the AWS Cloud"
+          },
+          "why": {
+            "id": "Salah. Infrastruktur hardware dikelola dan dibiayai AWS."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/what-is-cloud-computing.html"
+      ]
+    },
+    {
+      "id": "b974b592-db4b-5a17-8238-06c329427419",
+      "code": "PT4-021",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "codedeploy"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which AWS service will help you install application code automatically to Amazon Elastic Compute Cloud (Amazon EC2) instances?"
+        },
+        "id": {
+          "explanation": "AWS CodeDeploy mengotomatiskan deployment kode aplikasi ke EC2, Fargate, Lambda, dan server on-premises.",
+          "exam_tip": "Deploy kode ke EC2 = CodeDeploy."
+        }
+      },
+      "options": [
+        {
+          "id": "e5a8bf70-b666-5af6-a7d8-92fb1cc85ecf",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "AWS CloudFormation"
+          },
+          "why": {
+            "id": "Salah. CloudFormation menyediakan infrastruktur, bukan men-deploy kode aplikasi ke EC2."
+          }
+        },
+        {
+          "id": "abdb377e-3cab-597d-b984-6a64962363a7",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "AWS CodeDeploy"
+          },
+          "why": {
+            "id": "Benar. CodeDeploy otomatis men-deploy kode ke instance EC2."
+          }
+        },
+        {
+          "id": "2dbd2a56-56f9-54ad-a0c4-ebe48a2c4968",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "AWS Elastic Beanstalk"
+          },
+          "why": {
+            "id": "Salah. Elastic Beanstalk adalah platform aplikasi end-to-end, bukan alat deployment ke EC2 yang ada."
+          }
+        },
+        {
+          "id": "7b5f8ead-e7c6-5641-99f6-5b2b69f53a8b",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "AWS CodeBuild"
+          },
+          "why": {
+            "id": "Salah. CodeBuild untuk compile dan test kode, bukan deployment."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/codedeploy/"
+      ]
+    },
+    {
+      "id": "7c05631d-bcdf-5650-849e-2f606c917797",
+      "code": "PT4-022",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "ai-services"
+      ],
+      "text": {
+        "en": {
+          "stem": "A digital media company wants to convert English language text into Spanish language text. As a Cloud Practitioner, which AWS service would you recommend for this use case?"
+        },
+        "id": {
+          "explanation": "Amazon Translate adalah layanan neural machine translation untuk menerjemahkan teks antar bahasa.",
+          "exam_tip": "Translate = bahasa. Polly = text to speech. Transcribe = speech to text."
+        }
+      },
+      "options": [
+        {
+          "id": "58a85712-aba7-5e69-9757-3e6b11855b19",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "Amazon Translate"
+          },
+          "why": {
+            "id": "Benar. Translate menerjemahkan teks Inggris ke Spanyol."
+          }
+        },
+        {
+          "id": "4f82decf-e327-5b0e-a025-af1a4312120b",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Amazon Polly"
+          },
+          "why": {
+            "id": "Salah. Polly mengubah teks menjadi suara."
+          }
+        },
+        {
+          "id": "f218fdd3-1c00-53f4-986e-cb34e2214d30",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Amazon Transcribe"
+          },
+          "why": {
+            "id": "Salah. Transcribe mengubah suara menjadi teks."
+          }
+        },
+        {
+          "id": "e8428318-b116-5578-8b37-db6f842afc22",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Amazon Rekognition"
+          },
+          "why": {
+            "id": "Salah. Rekognition menganalisis gambar dan video."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/translate/"
+      ]
+    },
+    {
+      "id": "4f575226-0930-5393-80c7-355b3a753913",
+      "code": "PT4-023",
+      "domain": 4,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "trusted-advisor",
+        "ebs"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which AWS service can help you analyze your infrastructure to identify unattached or underutilized Amazon EBS Elastic Volumes?"
+        },
+        "id": {
+          "explanation": "Trusted Advisor memeriksa konfigurasi dan memberi peringatan saat volume EBS tidak terpasang atau kurang dimanfaatkan sebagai bagian dari Cost Optimization.",
+          "exam_tip": "Resource idle atau kurang dimanfaatkan = Trusted Advisor."
+        }
+      },
+      "options": [
+        {
+          "id": "14d19f34-d214-5438-9052-98066ce9f080",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Amazon Inspector"
+          },
+          "why": {
+            "id": "Salah. Inspector adalah penilaian keamanan, bukan pelacak infrastruktur."
+          }
+        },
+        {
+          "id": "557247c9-2983-5866-96ab-ead5ece5a7df",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Amazon CloudWatch"
+          },
+          "why": {
+            "id": "Salah. CloudWatch memantau metrik, tidak mengidentifikasi volume yang kurang dimanfaatkan."
+          }
+        },
+        {
+          "id": "26b792a5-32ba-59c5-aaed-8731316a67b4",
+          "position": 3,
+          "correct": true,
+          "body": {
+            "en": "AWS Trusted Advisor"
+          },
+          "why": {
+            "id": "Benar. Trusted Advisor mengecek volume EBS yang tidak terpasang atau kurang dipakai."
+          }
+        },
+        {
+          "id": "6ed2c229-4ed3-5b01-92bd-55f059b91c4a",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "AWS Config"
+          },
+          "why": {
+            "id": "Salah. AWS Config melacak riwayat konfigurasi dan kepatuhan."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/premiumsupport/technology/trusted-advisor/"
+      ]
+    },
+    {
+      "id": "6dc2ccba-1b32-55b2-9f2d-05cbf57aa724",
+      "code": "PT4-024",
+      "domain": 2,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "vpc-endpoint",
+        "sqs"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which AWS entity enables you to privately connect your Amazon Virtual Private Cloud (Amazon VPC) to an Amazon Simple Queue Service (Amazon SQS) queue?"
+        },
+        "id": {
+          "explanation": "Interface endpoint (didukung AWS PrivateLink) adalah ENI dengan IP privat untuk mengakses layanan AWS yang didukung secara privat. Gateway endpoint hanya untuk S3 dan DynamoDB.",
+          "exam_tip": "Gateway endpoint: S3 dan DynamoDB saja. Lainnya: Interface endpoint."
+        }
+      },
+      "options": [
+        {
+          "id": "7a2f12e1-6d7e-584e-a810-eec6a19d37a0",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Internet Gateway"
+          },
+          "why": {
+            "id": "Salah. Internet Gateway untuk komunikasi VPC dengan internet."
+          }
+        },
+        {
+          "id": "efbeb254-9b43-5577-bebd-7879f5532363",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "VPC Gateway Endpoint"
+          },
+          "why": {
+            "id": "Salah. Gateway endpoint hanya mendukung S3 dan DynamoDB."
+          }
+        },
+        {
+          "id": "2e69ec01-8547-593f-825d-11d79c57abb9",
+          "position": 3,
+          "correct": true,
+          "body": {
+            "en": "VPC Interface Endpoint"
+          },
+          "why": {
+            "id": "Benar. Interface endpoint dipakai untuk SQS dan banyak layanan lain."
+          }
+        },
+        {
+          "id": "2f90aba3-fb10-5421-956d-393167acdbe1",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "AWS Direct Connect"
+          },
+          "why": {
+            "id": "Salah. Direct Connect menghubungkan jaringan on-premises ke AWS."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-endpoints.html"
+      ]
+    },
+    {
+      "id": "d5633166-74ad-56be-aeb9-8a387d524641",
+      "code": "PT4-025",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "s3"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which AWS service can be used to host a static website with the LEAST effort?"
+        },
+        "id": {
+          "explanation": "Untuk hosting situs statis, cukup aktifkan website hosting pada bucket S3, atur izin, dan unggah dokumen index.",
+          "exam_tip": "Static website paling mudah = S3."
+        }
+      },
+      "options": [
+        {
+          "id": "687eede1-84a1-595c-b34c-94ba098ad8b8",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "AWS Storage Gateway"
+          },
+          "why": {
+            "id": "Salah. Storage Gateway adalah layanan hybrid storage."
+          }
+        },
+        {
+          "id": "835a0db9-3719-5004-b4aa-371a4098d388",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "Amazon Simple Storage Service (Amazon S3)"
+          },
+          "why": {
+            "id": "Benar. S3 adalah cara paling sederhana untuk hosting situs statis."
+          }
+        },
+        {
+          "id": "63aee4f6-7467-5625-a9bf-e7a34d27d59f",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Amazon Elastic File System (Amazon EFS)"
+          },
+          "why": {
+            "id": "Salah. EFS harus di-mount ke EC2 agar bisa dipakai untuk web."
+          }
+        },
+        {
+          "id": "aaa3bb6e-0822-5830-8732-d2080f053e9e",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Amazon S3 Glacier"
+          },
+          "why": {
+            "id": "Salah. Glacier adalah penyimpanan arsip."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/AmazonS3/latest/dev/WebsiteHosting.html"
+      ]
+    },
+    {
+      "id": "a3c63f50-b722-54a7-a207-50aa36d8be95",
+      "code": "PT4-026",
+      "domain": 4,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 3,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "s3",
+        "s3-pricing"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following types of data are free under the Amazon Simple Storage Service (Amazon S3) pricing model?"
+        },
+        "id": {
+          "explanation": "Biaya transfer data S3 tidak berlaku untuk data masuk dari internet, data ke EC2 di Region yang sama dengan bucket, dan data ke CloudFront. Biaya penyimpanan tetap berlaku.",
+          "exam_tip": "Data IN dari internet dan same-Region ke EC2 = gratis."
+        }
+      },
+      "options": [
+        {
+          "id": "ad7474fb-743c-53f4-87c8-5907f7b9d1aa",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Storage charges for objects stored in S3 Standard"
+          },
+          "why": {
+            "id": "Salah. Penyimpanan di S3 Standard tetap berbayar."
+          }
+        },
+        {
+          "id": "b7668535-2a5a-56a6-a942-ea98f01db35b",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "Data transferred out to Amazon EC2 instances, when the instances are in the same AWS Region as the S3 bucket"
+          },
+          "why": {
+            "id": "Benar. Transfer ke EC2 di Region yang sama dengan bucket tidak dikenai biaya."
+          }
+        },
+        {
+          "id": "0df5c1d4-3ce3-55aa-b5ad-1193ad4e4e0c",
+          "position": 3,
+          "correct": true,
+          "body": {
+            "en": "Data transferred in from the internet"
+          },
+          "why": {
+            "id": "Benar. Data masuk dari internet gratis."
+          }
+        },
+        {
+          "id": "aff35c1f-abbb-51e7-ba5a-013fa25b9896",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Data transferred out to Amazon EC2 instances in any AWS Region"
+          },
+          "why": {
+            "id": "Salah. Transfer ke EC2 di Region lain dikenai biaya."
+          }
+        },
+        {
+          "id": "b48be364-2142-5142-b054-c4a8510e688e",
+          "position": 5,
+          "correct": false,
+          "body": {
+            "en": "Storage charges for objects stored in S3 Glacier"
+          },
+          "why": {
+            "id": "Salah. Penyimpanan di S3 Glacier tetap berbayar."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/s3/pricing/"
+      ]
+    },
+    {
+      "id": "4d54e28b-023b-5a08-a15f-73ae6150d23d",
+      "code": "PT4-027",
+      "domain": 3,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 3,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "global-accelerator"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following statements are TRUE about AWS Global Accelerator?"
+        },
+        "id": {
+          "explanation": "Global Accelerator memberi alamat IP statis sebagai titik masuk tetap, memakai jaringan global AWS dan edge location (sama dengan CloudFront), dan cocok untuk kasus non-HTTP seperti game (UDP), IoT (MQTT), dan VoIP.",
+          "exam_tip": "Static IP + non-HTTP = Global Accelerator."
+        }
+      },
+      "options": [
+        {
+          "id": "d32602e7-fb94-5ebc-ad83-705a5cbe2394",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "AWS Global Accelerator can be used to host static websites"
+          },
+          "why": {
+            "id": "Salah. Situs statis di-host di S3, bukan Global Accelerator."
+          }
+        },
+        {
+          "id": "9d5e4ea3-677b-58d5-a59c-735f4d25b74c",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "AWS Global Accelerator provides static IP addresses that act as a fixed entry point to your application"
+          },
+          "why": {
+            "id": "Benar. Global Accelerator menyediakan IP statis sebagai entry point tetap."
+          }
+        },
+        {
+          "id": "8e66c766-dd2f-5a07-bc78-12f51244e60d",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "AWS Global Accelerator uses the AWS global network and its edge locations. But, the edge locations used by Global Accelerator are different from Amazon CloudFront edge locations"
+          },
+          "why": {
+            "id": "Salah. Edge location Global Accelerator sama dengan CloudFront."
+          }
+        },
+        {
+          "id": "9583ea8c-1e29-5029-befe-17f6c05ff8d6",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "AWS Global Accelerator cannot be configured with an Elastic Load Balancer (ELB)"
+          },
+          "why": {
+            "id": "Salah. ELB regional adalah target ideal Global Accelerator."
+          }
+        },
+        {
+          "id": "e180ce38-718e-59bf-b2b6-97664b3f0ae3",
+          "position": 5,
+          "correct": true,
+          "body": {
+            "en": "AWS Global Accelerator is a good fit for non-HTTP use cases"
+          },
+          "why": {
+            "id": "Benar. Cocok untuk kasus non-HTTP dan HTTP yang butuh IP statis atau failover cepat."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/global-accelerator/"
+      ]
+    },
+    {
+      "id": "08812ccb-49de-56dd-9b0b-43a5b3db37ac",
+      "code": "PT4-028",
+      "domain": 4,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "pricing-calculator"
+      ],
+      "text": {
+        "en": {
+          "stem": "A financial services company wants to migrate from its on-premises data center to the AWS Cloud. As a Cloud Practitioner, which AWS service would you recommend so that the company can compare the cost of running IT infrastructure on-premises vs the AWS Cloud?"
+        },
+        "id": {
+          "explanation": "AWS Pricing Calculator memodelkan dan memperkirakan biaya solusi di AWS sebelum dibangun, sehingga dapat dibandingkan dengan biaya on-premises. AWS juga punya Migration Evaluator untuk business case migrasi.",
+          "exam_tip": "Estimasi sebelum migrasi = Pricing Calculator."
+        }
+      },
+      "options": [
+        {
+          "id": "c30d981a-d1ad-5794-90e4-90161a253501",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "AWS Budgets"
+          },
+          "why": {
+            "id": "Salah. Budgets untuk menetapkan batas biaya dan alert."
+          }
+        },
+        {
+          "id": "e18b4e3c-627f-5a34-9f95-327d9948fd15",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "AWS Cost Explorer"
+          },
+          "why": {
+            "id": "Salah. Cost Explorer menganalisis biaya AWS yang sudah terjadi."
+          }
+        },
+        {
+          "id": "91a577f8-53d4-53cd-8ae0-3cb3f6081705",
+          "position": 3,
+          "correct": true,
+          "body": {
+            "en": "AWS Pricing Calculator"
+          },
+          "why": {
+            "id": "Benar. Pricing Calculator memperkirakan biaya di AWS untuk dibandingkan."
+          }
+        },
+        {
+          "id": "93c3d111-bb65-58c4-a656-82aec77476d4",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "AWS Trusted Advisor"
+          },
+          "why": {
+            "id": "Salah. Trusted Advisor memberi rekomendasi, bukan perbandingan biaya on-premises."
+          }
+        }
+      ],
+      "references": [
+        "https://calculator.aws/#/"
+      ]
+    },
+    {
+      "id": "acbf9e32-38d8-5a56-9809-fd9301f0778a",
+      "code": "PT4-029",
+      "domain": 1,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "vpc"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following entities are part of Amazon Virtual Private Cloud (Amazon VPC) in the AWS Cloud?"
+        },
+        "id": {
+          "explanation": "Konsep utama VPC: VPC, subnet, route table, internet gateway, dan VPC endpoint. S3 objects, Storage Gateway, dan API Gateway bukan bagian VPC.",
+          "exam_tip": "VPC: subnet, route table, internet gateway, endpoint."
+        }
+      },
+      "options": [
+        {
+          "id": "0537c950-ada2-5e1a-8af1-d31e94e31508",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "Internet Gateway"
+          },
+          "why": {
+            "id": "Benar. Internet Gateway dipasang pada VPC."
+          }
+        },
+        {
+          "id": "2f673c81-08c2-55eb-b19f-5adba4e5cd73",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Objects"
+          },
+          "why": {
+            "id": "Salah. Objects adalah bagian dari S3."
+          }
+        },
+        {
+          "id": "8b9f8de0-845a-5877-b371-258f40f4608f",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "AWS Storage Gateway"
+          },
+          "why": {
+            "id": "Salah. Storage Gateway bukan bagian VPC."
+          }
+        },
+        {
+          "id": "c79fdc2c-5cc7-5796-8783-46f997124321",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "API Gateway"
+          },
+          "why": {
+            "id": "Salah. API Gateway bukan bagian VPC."
+          }
+        },
+        {
+          "id": "9b47c2d9-2a64-5f16-bc5a-447f962cbdf3",
+          "position": 5,
+          "correct": true,
+          "body": {
+            "en": "Subnet"
+          },
+          "why": {
+            "id": "Benar. Subnet adalah rentang IP di dalam VPC."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html"
+      ]
+    },
+    {
+      "id": "676d25e6-502c-5663-8e74-49947d42fc6b",
+      "code": "PT4-030",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "systems-manager"
+      ],
+      "text": {
+        "en": {
+          "stem": "The DevOps team at an IT company wants to centrally manage its servers on the AWS Cloud as well as in on-premises data centers so that it can collect software inventory, run commands, configure, and patch servers at scale. As a Cloud Practitioner, which AWS service would you recommend for this use case?"
+        },
+        "id": {
+          "explanation": "AWS Systems Manager memberi visibilitas dan kontrol atas infrastruktur di AWS dan on-premises: inventory software, run command, patch management, dan konfigurasi.",
+          "exam_tip": "Patch dan run command skala besar (hybrid) = Systems Manager."
+        }
+      },
+      "options": [
+        {
+          "id": "9f38a381-f2f8-5c97-a74b-bc06d2db34a5",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "AWS Systems Manager"
+          },
+          "why": {
+            "id": "Benar. Systems Manager mengelola server di AWS dan on-premises."
+          }
+        },
+        {
+          "id": "9114f7af-014a-5ff3-8e41-7b346ba8c35c",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "AWS CloudFormation"
+          },
+          "why": {
+            "id": "Salah. CloudFormation adalah infrastructure as code."
+          }
+        },
+        {
+          "id": "35451caa-7c33-5b10-bf05-0fda525a9e57",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "AWS OpsWorks"
+          },
+          "why": {
+            "id": "Salah. OpsWorks menyediakan Chef dan Puppet untuk manajemen konfigurasi."
+          }
+        },
+        {
+          "id": "d4e89a28-7361-5365-8746-623955c66d51",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "AWS Config"
+          },
+          "why": {
+            "id": "Salah. AWS Config menilai dan mengaudit konfigurasi, tidak menjalankan perintah atau patch."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/systems-manager/"
+      ]
+    },
+    {
+      "id": "5990c472-9113-5d66-9c3e-ed5d012a7424",
+      "code": "PT4-031",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "s3-storage-classes"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following Amazon Simple Storage Service (Amazon S3) storage classes does NOT have a minimum storage duration for objects?"
+        },
+        "id": {
+          "explanation": "S3 Standard tidak memiliki minimum storage duration. Standard-IA dan One Zone-IA 30 hari, Glacier Flexible Retrieval 90 hari.",
+          "exam_tip": "Tanpa minimum duration = S3 Standard."
+        }
+      },
+      "options": [
+        {
+          "id": "d30d121b-3962-5c1d-ae80-c46573a73d23",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "Amazon S3 Standard"
+          },
+          "why": {
+            "id": "Benar. S3 Standard tanpa minimum storage duration."
+          }
+        },
+        {
+          "id": "3a563df9-ac7e-5159-9a06-b6c64d779833",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Amazon S3 Standard-Infrequent Access (S3 Standard-IA)"
+          },
+          "why": {
+            "id": "Salah. Standard-IA memiliki minimum 30 hari."
+          }
+        },
+        {
+          "id": "20fc1dba-d4fc-5c97-8138-75901a98bae0",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Amazon S3 Glacier Flexible Retrieval"
+          },
+          "why": {
+            "id": "Salah. Glacier Flexible Retrieval memiliki minimum 90 hari."
+          }
+        },
+        {
+          "id": "396ad1dd-f5ce-5215-8230-9945f739cbfa",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Amazon S3 One Zone-Infrequent Access (S3 One Zone-IA)"
+          },
+          "why": {
+            "id": "Salah. One Zone-IA memiliki minimum 30 hari."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/s3/storage-classes/"
+      ]
+    },
+    {
+      "id": "eeec0b6f-c943-55b2-baf1-25cc33b902ad",
+      "code": "PT4-032",
+      "domain": 1,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "ec2"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following entities can be used to connect to an Amazon Elastic Compute Cloud (Amazon EC2) server from a Mac OS, Windows, or Linux based computer via a browser-based client?"
+        },
+        "id": {
+          "explanation": "EC2 Instance Connect memungkinkan koneksi SSH ke instance lewat klien berbasis browser dari Mac OS, Windows, atau Linux, dengan kontrol akses IAM dan log di CloudTrail.",
+          "exam_tip": "Browser-based SSH = EC2 Instance Connect."
+        }
+      },
+      "options": [
+        {
+          "id": "afbb4cf3-c16e-579c-801b-1490e87337fa",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "AWS Direct Connect"
+          },
+          "why": {
+            "id": "Salah. Direct Connect adalah koneksi jaringan khusus, bukan klien SSH."
+          }
+        },
+        {
+          "id": "2a795547-2df1-5202-9a32-b3f545cfc458",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "Amazon EC2 Instance Connect"
+          },
+          "why": {
+            "id": "Benar. EC2 Instance Connect menyediakan klien berbasis browser."
+          }
+        },
+        {
+          "id": "e225ed06-ae6e-5943-9045-87bb1909a726",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Putty"
+          },
+          "why": {
+            "id": "Salah. Putty hanya untuk komputer Windows."
+          }
+        },
+        {
+          "id": "c7c768a0-e46e-53f6-b566-352361644ce1",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "SSH"
+          },
+          "why": {
+            "id": "Salah. SSH biasa bukan klien berbasis browser."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Connect-using-EC2-Instance-Connect.html"
+      ]
+    },
+    {
+      "id": "12eed717-098c-5de7-8d1c-8d6ea3ee0db3",
+      "code": "PT4-033",
+      "domain": 1,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "disaster-recovery"
+      ],
+      "text": {
+        "en": {
+          "stem": "A freight shipping company runs its fleet of servers on Amazon Elastic Compute Cloud (Amazon EC2) instances. Some of these instances host Customer Relationship Management (CRM) applications that must be accessible 24*7. These applications are not mission-critical. In case of a disaster, these applications can be managed with a lower number of instances for some time. Which disaster recovery strategy is the most suitable and cost-effective for this requirement?"
+        },
+        "id": {
+          "explanation": "Warm Standby menjalankan stack fungsional berkapasitas kecil di Region pemulihan yang dapat langsung melayani traffic dengan kapasitas lebih rendah. Ini seimbang antara biaya dan RTO untuk aplikasi non-mission-critical.",
+          "exam_tip": "Non-critical, boleh kapasitas kecil, langsung jalan = Warm Standby."
+        }
+      },
+      "options": [
+        {
+          "id": "2d0b755d-56c3-5d96-a9e0-78284208e971",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "Warm Standby strategy"
+          },
+          "why": {
+            "id": "Benar. Warm Standby hemat dan bisa langsung melayani traffic dengan kapasitas kecil."
+          }
+        },
+        {
+          "id": "dbcdd777-cf47-59c0-8cdd-302e7d0ef03c",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Multi-site active-active strategy"
+          },
+          "why": {
+            "id": "Salah. Active-active mahal dan hanya untuk aplikasi sangat kritis."
+          }
+        },
+        {
+          "id": "15154c94-f0a0-5cae-ba2c-6310522c1790",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Pilot Light strategy"
+          },
+          "why": {
+            "id": "Salah. Pilot Light belum bisa melayani request sebelum infrastruktur di-scale."
+          }
+        },
+        {
+          "id": "a4a7b75d-f5d1-58b2-a411-08c168737c48",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Backup & Restore strategy"
+          },
+          "why": {
+            "id": "Salah. Backup and Restore punya RTO dan RPO tinggi."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/blogs/architecture/disaster-recovery-dr-architecture-on-aws-part-iii-pilot-light-and-warm-standby/"
+      ]
+    },
+    {
+      "id": "e8ccb7ce-9211-5e69-a03b-0fe6a18aa4d9",
+      "code": "PT4-034",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "cloudformation"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which AWS service would you use to provision the same AWS infrastructure across multiple AWS accounts and Regions?"
+        },
+        "id": {
+          "explanation": "CloudFormation StackSets memungkinkan membuat, memperbarui, atau menghapus stack di banyak akun dan Region dengan satu operasi.",
+          "exam_tip": "Infrastructure as code multi-akun = CloudFormation StackSets."
+        }
+      },
+      "options": [
+        {
+          "id": "c79926e2-1d8b-5967-b4c6-9819977b1c13",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "AWS OpsWorks"
+          },
+          "why": {
+            "id": "Salah. OpsWorks untuk Chef dan Puppet, bukan provisioning infrastruktur lintas akun."
+          }
+        },
+        {
+          "id": "76f092f3-e763-5db4-aaf9-d9553db70731",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "AWS Systems Manager"
+          },
+          "why": {
+            "id": "Salah. Systems Manager tidak menyediakan infrastruktur AWS."
+          }
+        },
+        {
+          "id": "fc6b8a91-2471-584a-919e-dd6a3f5ccf9a",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "AWS CodeDeploy"
+          },
+          "why": {
+            "id": "Salah. CodeDeploy men-deploy aplikasi, bukan menyediakan infrastruktur."
+          }
+        },
+        {
+          "id": "01122b3e-b534-5e3d-8ec2-c667d326d1c7",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "AWS CloudFormation"
+          },
+          "why": {
+            "id": "Benar. CloudFormation (StackSets) menyediakan infrastruktur sama di banyak akun dan Region."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/what-is-cfnstacksets.html"
+      ]
+    },
+    {
+      "id": "a06a873b-91cc-5b69-94bd-6de7406b8cb5",
+      "code": "PT4-035",
+      "domain": 2,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "shared-responsibility",
+        "iam",
+        "mfa"
+      ],
+      "text": {
+        "en": {
+          "stem": "As per the AWS Shared Responsibility Model, which of the following are customer responsibilities for AWS Identity and Access Management (AWS IAM)?"
+        },
+        "id": {
+          "explanation": "Untuk IAM, pelanggan bertanggung jawab mengaktifkan MFA, menganalisis pola akses, dan meninjau izin. Infrastruktur keamanan global dan infrastruktur software dasar dikelola AWS.",
+          "exam_tip": "IAM, MFA, dan review izin = customer."
+        }
+      },
+      "options": [
+        {
+          "id": "905cb0a3-4631-54ae-88ec-4dbdcd937433",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Manage global network security infrastructure"
+          },
+          "why": {
+            "id": "Salah. Infrastruktur keamanan jaringan global dikelola AWS."
+          }
+        },
+        {
+          "id": "a69c757a-ab3f-51e2-a86d-7e586ae9b070",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Compliance validation for the underlying software infrastructure"
+          },
+          "why": {
+            "id": "Salah. Validasi kepatuhan infrastruktur dasar adalah tanggung jawab AWS."
+          }
+        },
+        {
+          "id": "f66b1a13-2428-5dd8-9764-2f5fa141fa96",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Configuration and vulnerability analysis for the underlying software infrastructure"
+          },
+          "why": {
+            "id": "Salah. Analisis konfigurasi dan kerentanan infrastruktur dasar adalah tanggung jawab AWS."
+          }
+        },
+        {
+          "id": "5189b4e1-d19a-54b2-8673-085e914fcdc9",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "Enable multi-factor authentication (MFA) on all accounts"
+          },
+          "why": {
+            "id": "Benar. Mengaktifkan MFA adalah tanggung jawab pelanggan."
+          }
+        },
+        {
+          "id": "4fdff080-1b27-52b8-9714-cdcefe8a95bb",
+          "position": 5,
+          "correct": true,
+          "body": {
+            "en": "Analyze user access patterns and review AWS Identity and Access Management (AWS IAM) permissions"
+          },
+          "why": {
+            "id": "Benar. Menganalisis akses dan meninjau izin IAM adalah tanggung jawab pelanggan."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/compliance/shared-responsibility-model/"
+      ]
+    },
+    {
+      "id": "55d3cf99-3002-5460-aa1e-b3d7c01b8baa",
+      "code": "PT4-036",
+      "domain": 1,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "well-architected"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which pillar of the AWS Well-Architected Framework is responsible for ensuring that you select the right type and size of resources based on your workload requirements?"
+        },
+        "id": {
+          "explanation": "Pilar Performance Efficiency berfokus pada penggunaan resource secara efisien, termasuk memilih tipe dan ukuran resource yang tepat sesuai kebutuhan workload.",
+          "exam_tip": "Right type and size = Performance Efficiency."
+        }
+      },
+      "options": [
+        {
+          "id": "7891e061-6da1-571c-99f7-c0d1984c824f",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Reliability"
+          },
+          "why": {
+            "id": "Salah. Reliability adalah kemampuan pulih dari gangguan."
+          }
+        },
+        {
+          "id": "ba6ebff1-6a1e-5360-9776-949fb707976c",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Operational Excellence"
+          },
+          "why": {
+            "id": "Salah. Operational Excellence adalah menjalankan dan memantau sistem."
+          }
+        },
+        {
+          "id": "58cde2cd-9db4-5c4b-aaa6-6eb362660ad0",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Cost Optimization"
+          },
+          "why": {
+            "id": "Salah. Cost Optimization berfokus menghindari biaya yang tidak perlu."
+          }
+        },
+        {
+          "id": "29fc04db-c062-57da-8d5c-b6b272efe41c",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "Performance Efficiency"
+          },
+          "why": {
+            "id": "Benar. Performance Efficiency memilih tipe dan ukuran resource yang tepat."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/architecture/well-architected/"
+      ]
+    },
+    {
+      "id": "979dd7e9-9554-5da0-abb1-cddbe124aeac",
+      "code": "PT4-037",
+      "domain": 1,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "cloud-benefits"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which Cloud Computing benefit allows AWS to offer lower pay-as-you-go prices because usage from hundreds of thousands of customers is aggregated in the cloud?"
+        },
+        "id": {
+          "explanation": "Karena usage ratusan ribu pelanggan digabung, AWS mencapai massive economies of scale yang menghasilkan harga pay-as-you-go lebih rendah.",
+          "exam_tip": "Usage digabung, harga turun = Economies of scale."
+        }
+      },
+      "options": [
+        {
+          "id": "ba133c45-f27b-5824-bbfa-6a2930559cba",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "Benefit from massive economies of scale"
+          },
+          "why": {
+            "id": "Benar. Economies of scale membuat harga per unit lebih rendah."
+          }
+        },
+        {
+          "id": "46726be8-5847-5229-a248-08690de88129",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Go global in minutes"
+          },
+          "why": {
+            "id": "Salah. Go global in minutes adalah manfaat lain (multi-Region)."
+          }
+        },
+        {
+          "id": "bb094179-52a0-5ae0-93ad-e71e7913c97b",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Increase speed and agility"
+          },
+          "why": {
+            "id": "Salah. Speed and agility adalah manfaat lain."
+          }
+        },
+        {
+          "id": "7a45acbc-ec3b-5472-9c29-692bf46c1dcf",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Trade capital expense for variable expense"
+          },
+          "why": {
+            "id": "Salah. Trade capital expense for variable expense adalah manfaat lain."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html"
+      ]
+    },
+    {
+      "id": "3b103796-1c67-56ed-b870-ae7893878a63",
+      "code": "PT4-038",
+      "domain": 2,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "artifact"
+      ],
+      "text": {
+        "en": {
+          "stem": "An e-commerce company wants to review the Payment Card Industry (PCI) reports on the AWS Cloud. Which AWS resource can be used to address this use case?"
+        },
+        "id": {
+          "explanation": "AWS Artifact adalah portal gratis untuk laporan keamanan dan kepatuhan AWS seperti SOC dan PCI, serta perjanjian online tertentu.",
+          "exam_tip": "Compliance report (SOC, PCI) = AWS Artifact."
+        }
+      },
+      "options": [
+        {
+          "id": "092f1ad2-81a0-58a7-8ec7-c02a2aa033af",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "AWS Trusted Advisor"
+          },
+          "why": {
+            "id": "Salah. Trusted Advisor memberi rekomendasi best practice."
+          }
+        },
+        {
+          "id": "a94454f8-4206-5340-bebe-37283658f0b9",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "AWS Secrets Manager"
+          },
+          "why": {
+            "id": "Salah. Secrets Manager menyimpan dan merotasi rahasia."
+          }
+        },
+        {
+          "id": "eca04333-6623-5455-bb5a-c9712c72a56a",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "AWS Cost & Usage Report (AWS CUR)"
+          },
+          "why": {
+            "id": "Salah. Cost and Usage Report berisi data biaya dan penggunaan."
+          }
+        },
+        {
+          "id": "ce13e16d-0f10-56ba-be38-f9ecd842fe60",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "AWS Artifact"
+          },
+          "why": {
+            "id": "Benar. Artifact menyediakan laporan PCI dan compliance lainnya."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/artifact/"
+      ]
+    },
+    {
+      "id": "034c7c1f-b648-55b3-b521-15044f2dd22a",
+      "code": "PT4-039",
+      "domain": 2,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "global-infrastructure"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following describes an Availability Zone (AZ) in the AWS Cloud?"
+        },
+        "id": {
+          "explanation": "Availability Zone adalah satu atau beberapa data center terpisah di lokasi yang sama di dalam sebuah Region, dengan daya, jaringan, dan konektivitas redundan.",
+          "exam_tip": "AZ = 1 atau lebih data center, 1 lokasi."
+        }
+      },
+      "options": [
+        {
+          "id": "e30e474d-3c52-503d-a393-4460346f9901",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "One or more server racks in the same location"
+          },
+          "why": {
+            "id": "Salah. AZ adalah data center, bukan rak server."
+          }
+        },
+        {
+          "id": "a9d2e30b-e537-5e10-98b4-035fb0689308",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "One or more data centers in multiple locations"
+          },
+          "why": {
+            "id": "Salah. Data center dalam satu AZ berada di lokasi yang sama."
+          }
+        },
+        {
+          "id": "5d2beded-9c21-5749-9ea2-81e79207c8c9",
+          "position": 3,
+          "correct": true,
+          "body": {
+            "en": "One or more data centers in the same location"
+          },
+          "why": {
+            "id": "Benar. Satu atau beberapa data center di lokasi yang sama."
+          }
+        },
+        {
+          "id": "389d8f0d-7d33-5cc6-bc4c-09991e23f7ea",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "One or more server racks in multiple locations"
+          },
+          "why": {
+            "id": "Salah. AZ adalah data center, bukan rak server."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/"
+      ]
+    },
+    {
+      "id": "030e3d12-cd90-5f2e-8a02-b802300c5923",
+      "code": "PT4-040",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "route53"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which Amazon Route 53 routing policy would you use to route traffic to a single resource such as a web server for your website?"
+        },
+        "id": {
+          "explanation": "Simple routing dipakai untuk mengarahkan traffic ke satu resource, misalnya satu web server untuk situs Anda.",
+          "exam_tip": "Satu resource = Simple routing."
+        }
+      },
+      "options": [
+        {
+          "id": "ee4b1f0a-86b6-5883-a0d6-0d685657f1bd",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Failover routing"
+          },
+          "why": {
+            "id": "Salah. Failover routing untuk konfigurasi active-passive."
+          }
+        },
+        {
+          "id": "619bf2c1-307c-5427-bb82-95d4bfa4ea69",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Latency-based routing"
+          },
+          "why": {
+            "id": "Salah. Latency-based routing memilih Region dengan latensi terbaik."
+          }
+        },
+        {
+          "id": "136598ed-d13b-56bf-91d0-05e56343f2e2",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Weighted routing"
+          },
+          "why": {
+            "id": "Salah. Weighted routing membagi traffic ke banyak resource dengan proporsi tertentu."
+          }
+        },
+        {
+          "id": "7ad36e60-a721-50fe-ab52-79d7ee1a0e17",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "Simple routing"
+          },
+          "why": {
+            "id": "Benar. Simple routing untuk satu resource."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy.html"
+      ]
+    },
+    {
+      "id": "7362e9af-8305-5cbc-89b9-7a74826c9065",
+      "code": "PT4-041",
+      "domain": 2,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "mfa",
+        "iam"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following AWS authentication mechanisms supports an AWS Multi-Factor Authentication (AWS MFA) device that you can plug into a USB port on your computer?"
+        },
+        "id": {
+          "explanation": "U2F security key adalah perangkat yang dicolokkan ke port USB komputer; Anda cukup mengetuknya saat login.",
+          "exam_tip": "USB MFA = U2F security key."
+        }
+      },
+      "options": [
+        {
+          "id": "6c3c93e5-74ec-5de8-b9f6-df7d2c041813",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Hardware Multi-Factor Authentication (AWS MFA) device"
+          },
+          "why": {
+            "id": "Salah. Hardware MFA menghasilkan kode 6 digit, bukan dicolok ke USB."
+          }
+        },
+        {
+          "id": "58c981c7-d9ec-5eca-8fde-d87623d5669b",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "SMS text message-based Multi-Factor Authentication (AWS MFA)"
+          },
+          "why": {
+            "id": "Salah. SMS MFA mengirim kode via pesan teks."
+          }
+        },
+        {
+          "id": "984c2edc-b04d-5446-aab4-7999b60b1843",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Virtual Multi-Factor Authentication (AWS MFA) device"
+          },
+          "why": {
+            "id": "Salah. Virtual MFA adalah aplikasi di ponsel atau perangkat lain."
+          }
+        },
+        {
+          "id": "830cc548-8ed9-57a1-9b00-3ebe92fd3aa4",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "U2F security key"
+          },
+          "why": {
+            "id": "Benar. U2F security key dicolok ke port USB."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa_enable_u2f.html"
+      ]
+    },
+    {
+      "id": "a1911f9b-3c35-53fe-ba82-ecd5a0408071",
+      "code": "PT4-042",
+      "domain": 4,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "ec2-pricing",
+        "on-demand",
+        "spot",
+        "reserved-instances",
+        "dedicated-host"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following is the MOST cost-effective Amazon Elastic Compute Cloud (Amazon EC2) instance purchasing option for short-term, spiky, and critical workloads on the AWS Cloud?"
+        },
+        "id": {
+          "explanation": "On-Demand tanpa komitmen, bayar per detik, dan tidak dapat diinterupsi, sehingga cocok untuk beban kerja jangka pendek, tidak terduga, dan kritis.",
+          "exam_tip": "Short-term, spiky, critical = On-Demand."
+        }
+      },
+      "options": [
+        {
+          "id": "f69490c8-aa21-5a9e-901a-a78feb61b9db",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Dedicated Hosts"
+          },
+          "why": {
+            "id": "Salah. Dedicated Host mahal dan untuk kebutuhan lisensi atau kepatuhan."
+          }
+        },
+        {
+          "id": "fff22bcc-9c09-555f-942a-7d2c44f1edd4",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Reserved Instances (RIs)"
+          },
+          "why": {
+            "id": "Salah. RI butuh komitmen 1 atau 3 tahun, tidak cocok untuk beban jangka pendek."
+          }
+        },
+        {
+          "id": "f6f1d14f-bbd3-52d9-9764-2eb1c566326c",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Spot Instances"
+          },
+          "why": {
+            "id": "Salah. Spot bisa diinterupsi sehingga tidak cocok untuk beban kritis."
+          }
+        },
+        {
+          "id": "e9f06e25-583c-57a2-a729-e90ab04408b5",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "On-Demand Instances"
+          },
+          "why": {
+            "id": "Benar. On-Demand fleksibel tanpa komitmen jangka panjang."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/ec2/pricing/"
+      ]
+    },
+    {
+      "id": "9e7f9062-a2b2-5103-967d-f243d50185b2",
+      "code": "PT4-043",
+      "domain": 4,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "reserved-instances"
+      ],
+      "text": {
+        "en": {
+          "stem": "Reserved Instance (RI) pricing is available for the following AWS services?"
+        },
+        "id": {
+          "explanation": "Reserved Instance pricing tersedia untuk layanan seperti EC2 dan RDS (juga Redshift dan ElastiCache).",
+          "exam_tip": "RI: EC2 dan RDS."
+        }
+      },
+      "options": [
+        {
+          "id": "372127ea-4670-571d-938b-f3ce487ebbaa",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Amazon Simple Storage Service (Amazon S3)"
+          },
+          "why": {
+            "id": "Salah. S3 tidak punya RI, tetapi menawarkan diskon volume."
+          }
+        },
+        {
+          "id": "45e4594e-e003-53c5-bdda-b050c65ff5c4",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "AWS Identity and Access Management (AWS IAM)"
+          },
+          "why": {
+            "id": "Salah. IAM adalah layanan gratis."
+          }
+        },
+        {
+          "id": "9f6a5f6a-4e11-5ee3-a0fe-74278c2a0047",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Amazon CloudFront"
+          },
+          "why": {
+            "id": "Salah. CloudFront tidak menawarkan harga reserved capacity."
+          }
+        },
+        {
+          "id": "add2ca28-f520-52ff-bd88-8c162f36f249",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "Amazon Relational Database Service (Amazon RDS)"
+          },
+          "why": {
+            "id": "Benar. RDS mendukung Reserved Instance."
+          }
+        },
+        {
+          "id": "c6a73d31-7449-5d62-a1d3-c133d9463072",
+          "position": 5,
+          "correct": true,
+          "body": {
+            "en": "Amazon Elastic Compute Cloud (Amazon EC2)"
+          },
+          "why": {
+            "id": "Benar. EC2 mendukung Reserved Instance."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/con-bill-blended-rates.html"
+      ]
+    },
+    {
+      "id": "52e7f091-a2fe-5a0c-86bc-9bd340d46839",
+      "code": "PT4-044",
+      "domain": 1,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "global-infrastructure"
+      ],
+      "text": {
+        "en": {
+          "stem": "The DevOps team at a Big Data consultancy has set up Amazon Elastic Compute Cloud (Amazon EC2) instances across two AWS Regions for its flagship application. Which of the following characterizes this application architecture?"
+        },
+        "id": {
+          "explanation": "Setiap Region AWS terisolasi penuh, sehingga menerapkan aplikasi di dua Region meningkatkan ketersediaan (availability).",
+          "exam_tip": "Multi-Region atau multi-AZ = availability."
+        }
+      },
+      "options": [
+        {
+          "id": "cf0c2c67-59e2-512c-8890-87067f56173e",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Deploying the application across two AWS Regions improves agility"
+          },
+          "why": {
+            "id": "Salah. Agility terkait kemudahan mengakses teknologi dan berinovasi cepat."
+          }
+        },
+        {
+          "id": "16f630be-9078-5cd2-876b-66493e609e7a",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "Deploying the application across two AWS Regions improves availability"
+          },
+          "why": {
+            "id": "Benar. Multi-Region meningkatkan availability."
+          }
+        },
+        {
+          "id": "a9e70947-93d9-5340-ad24-81dc711b080f",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Deploying the application across two AWS Regions improves security"
+          },
+          "why": {
+            "id": "Salah. Keamanan ditentukan faktor lain seperti enkripsi, IAM, dan security group."
+          }
+        },
+        {
+          "id": "42892e52-7e8a-5d85-91e1-082c14d2416a",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Deploying the application across two AWS Regions improves scalability"
+          },
+          "why": {
+            "id": "Salah. Scalability dicapai dengan load balancer dan Auto Scaling."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/about-aws/global-infrastructure/"
+      ]
+    },
+    {
+      "id": "ddfacb90-a31b-5f4d-b8fa-3b6150565d43",
+      "code": "PT4-045",
+      "domain": 3,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "ec2",
+        "cloud-benefits"
+      ],
+      "text": {
+        "en": {
+          "stem": "How is Amazon EC2 different from traditional hosting systems?"
+        },
+        "id": {
+          "explanation": "EC2 dapat diluncurkan dan dihentikan kapan saja, menyesuaikan kebutuhan komputasi, dan ditagih sesuai penggunaan. Risiko over-provisioning dan biaya bulanan tetap justru ada di hosting tradisional.",
+          "exam_tip": "EC2 = elastis dan bayar sesuai pemakaian."
+        }
+      },
+      "options": [
+        {
+          "id": "55632eac-af6c-5559-b8c8-60180f4138f9",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "With Amazon EC2, customers risk overprovisioning resources"
+          },
+          "why": {
+            "id": "Salah. Over-provisioning adalah risiko hosting tradisional."
+          }
+        },
+        {
+          "id": "aba20c37-5d7e-562c-8d3e-801d46d95808",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Amazon EC2 provides pre-configured instances at a fixed monthly cost"
+          },
+          "why": {
+            "id": "Salah. EC2 tanpa biaya bulanan tetap; Anda bayar sesuai konsumsi."
+          }
+        },
+        {
+          "id": "05bdde00-5722-57ba-8c85-3587c5739d76",
+          "position": 3,
+          "correct": true,
+          "body": {
+            "en": "With Amazon EC2, developers can launch and terminate the instances anytime they need to"
+          },
+          "why": {
+            "id": "Benar. Developer dapat launch dan terminate instance kapan saja."
+          }
+        },
+        {
+          "id": "0c08db30-4cdb-577a-8fc9-c9e507afc6df",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "Amazon EC2 can scale with changing computing requirements"
+          },
+          "why": {
+            "id": "Benar. EC2 dapat menyesuaikan perubahan kebutuhan komputasi."
+          }
+        },
+        {
+          "id": "6e47f638-2f06-51f6-a6c7-87954dfe13f9",
+          "position": 5,
+          "correct": false,
+          "body": {
+            "en": "Amazon EC2 is more suitable for a group of users with similar system requirements so that server resources can be shared across multiple users and costs are reduced"
+          },
+          "why": {
+            "id": "Salah. Resource tidak dibagi antar pengguna di EC2."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/ec2/faqs/"
+      ]
+    },
+    {
+      "id": "5402a5c7-521e-5b9a-af6f-b71351529105",
+      "code": "PT4-046",
+      "domain": 2,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "cloudwatch",
+        "sns"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which AWS services can be used together to send alerts whenever the AWS account root user signs in?"
+        },
+        "id": {
+          "explanation": "Buat aturan Amazon CloudWatch (Events) yang memantau login root user, lalu kirim notifikasi lewat topik Amazon SNS.",
+          "exam_tip": "Alert = CloudWatch + SNS."
+        }
+      },
+      "options": [
+        {
+          "id": "aa9226b3-2da4-53b5-a271-806726ae84a2",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "AWS Lambda"
+          },
+          "why": {
+            "id": "Salah. Lambda adalah layanan compute, bukan untuk mengirim alert di kasus ini."
+          }
+        },
+        {
+          "id": "2504d7e3-42c0-5906-852b-60f773a1f94b",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "Amazon Simple Notification Service (Amazon SNS)"
+          },
+          "why": {
+            "id": "Benar. SNS mengirim notifikasi (email, SMS, push)."
+          }
+        },
+        {
+          "id": "dd1e55d0-f5af-564e-aba4-9a7c4aacd5f9",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Amazon Simple Queue Service (Amazon SQS)"
+          },
+          "why": {
+            "id": "Salah. SQS adalah antrean pesan."
+          }
+        },
+        {
+          "id": "db03a8f0-c00a-5d43-a9fb-96e9c28215c3",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "Amazon CloudWatch"
+          },
+          "why": {
+            "id": "Benar. CloudWatch Events mendeteksi login root dan memicu alert."
+          }
+        },
+        {
+          "id": "286f9ffb-dc4a-5c41-8e35-ca43045e99be",
+          "position": 5,
+          "correct": false,
+          "body": {
+            "en": "AWS Step Functions"
+          },
+          "why": {
+            "id": "Salah. Step Functions mengoordinasikan workflow."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/premiumsupport/knowledge-center/root-user-account-cloudwatch-rule/"
+      ]
+    },
+    {
+      "id": "13b799cb-899a-5c18-b169-7e5063240de7",
+      "code": "PT4-047",
+      "domain": 4,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "support-plans"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following AWS Support plans provide programmatic access to AWS Support Center features to create, manage, and close your support cases?"
+        },
+        "id": {
+          "explanation": "Akses terprogram (Support API) untuk membuat, mengelola, dan menutup kasus tersedia di paket Business, Enterprise On-Ramp, dan Enterprise. Basic dan Developer tidak memilikinya.",
+          "exam_tip": "Support API: Business dan Enterprise."
+        }
+      },
+      "options": [
+        {
+          "id": "0ccd3d91-1d17-54ea-a0c7-0354eb594775",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "AWS Developer Support"
+          },
+          "why": {
+            "id": "Salah. Developer Support tidak mendukung akses API."
+          }
+        },
+        {
+          "id": "e7f5dad0-9fc7-5986-89b9-86ccdafa128f",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "AWS Basic Support"
+          },
+          "why": {
+            "id": "Salah. Basic Support tidak mendukung akses API."
+          }
+        },
+        {
+          "id": "6a0be66e-cba8-51cf-a684-5e56052e9ffc",
+          "position": 3,
+          "correct": true,
+          "body": {
+            "en": "AWS Business Support"
+          },
+          "why": {
+            "id": "Benar. Business Support mendukung akses API."
+          }
+        },
+        {
+          "id": "a1b01351-293d-5273-9d74-2c914a6e8d07",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "AWS Enterprise Support"
+          },
+          "why": {
+            "id": "Benar. Enterprise Support mendukung akses API."
+          }
+        },
+        {
+          "id": "ad794724-7175-50c8-b983-4542c6b10950",
+          "position": 5,
+          "correct": false,
+          "body": {
+            "en": "AWS Enterprise Support (listed twice in the source test)"
+          },
+          "why": {
+            "id": "Duplikat dari opsi sebelumnya di dokumen sumber. Dalam materi sumber, opsi ini dianggap distraktor."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/premiumsupport/plans/"
+      ]
+    },
+    {
+      "id": "9a2e4d78-905b-5481-8306-ef25893a4c81",
+      "code": "PT4-048",
+      "domain": 1,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "serverless",
+        "lambda",
+        "fargate"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following are serverless compute services offered by AWS?"
+        },
+        "id": {
+          "explanation": "Serverless menghilangkan pengelolaan server. Layanan compute serverless AWS yang diuji di sini: Lambda dan Fargate.",
+          "exam_tip": "Serverless compute: Lambda dan Fargate."
+        }
+      },
+      "options": [
+        {
+          "id": "39de524a-b7aa-5588-935d-a0e318f584a1",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "AWS Elastic Beanstalk"
+          },
+          "why": {
+            "id": "Salah. Elastic Beanstalk menyediakan server."
+          }
+        },
+        {
+          "id": "ac071530-f4a8-5386-869c-f851a52a0efc",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Amazon Lightsail"
+          },
+          "why": {
+            "id": "Salah. Lightsail menyediakan server virtual dengan paket bulanan."
+          }
+        },
+        {
+          "id": "3ac847b0-2411-53f1-b47c-ea65d549412a",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Amazon Elastic Compute Cloud (Amazon EC2)"
+          },
+          "why": {
+            "id": "Salah. EC2 adalah server yang Anda kelola."
+          }
+        },
+        {
+          "id": "79a198f5-62c0-5984-a37d-0cdb2f7478bb",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "AWS Lambda"
+          },
+          "why": {
+            "id": "Benar. Lambda menjalankan kode tanpa mengelola server."
+          }
+        },
+        {
+          "id": "3f8420fb-7c67-5886-ae40-2167bcb9a85d",
+          "position": 5,
+          "correct": true,
+          "body": {
+            "en": "AWS Fargate"
+          },
+          "why": {
+            "id": "Benar. Fargate menjalankan container tanpa mengelola server."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/serverless/"
+      ]
+    },
+    {
+      "id": "42614077-c21d-5f67-90c9-fe05e4cc2828",
+      "code": "PT4-049",
+      "domain": 2,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "trusted-advisor"
+      ],
+      "text": {
+        "en": {
+          "stem": "AWS Trusted Advisor can provide alerts on which of the following common security misconfigurations?"
+        },
+        "id": {
+          "explanation": "Trusted Advisor memberi peringatan untuk misconfigurasi keamanan umum seperti akses publik ke bucket S3, CloudTrail yang belum aktif, port terbuka, dan MFA root yang belum aktif.",
+          "exam_tip": "Trusted Advisor security: S3 public, CloudTrail off, MFA root."
+        }
+      },
+      "options": [
+        {
+          "id": "49e4bc5b-5eed-5b00-b867-d745d316d1d9",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "When you don't enable data encryption on Amazon S3 Glacier"
+          },
+          "why": {
+            "id": "Salah. Data di S3 Glacier dienkripsi secara default."
+          }
+        },
+        {
+          "id": "5a31d75c-bbeb-5ad6-9a24-32809d8b6221",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "When you allow public access to an Amazon S3 bucket"
+          },
+          "why": {
+            "id": "Benar. Akses publik ke bucket S3 terdeteksi oleh Trusted Advisor."
+          }
+        },
+        {
+          "id": "6b3f7b29-91d4-5ee7-8f6d-a18cc29d683f",
+          "position": 3,
+          "correct": true,
+          "body": {
+            "en": "When you don't turn on user activity logging (AWS CloudTrail)"
+          },
+          "why": {
+            "id": "Benar. Logging aktivitas (CloudTrail) yang tidak aktif terdeteksi."
+          }
+        },
+        {
+          "id": "786814a7-972d-53d6-a75c-3d4c9eba4584",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "When you share IAM user credentials with others"
+          },
+          "why": {
+            "id": "Salah. Berbagi kredensial IAM adalah tanggung jawab pelanggan; Trusted Advisor tidak mendeteksinya."
+          }
+        },
+        {
+          "id": "fd4fa1f8-95c8-5d19-aae4-bebbd26b21d2",
+          "position": 5,
+          "correct": false,
+          "body": {
+            "en": "When you don't tag objects in an Amazon S3 bucket"
+          },
+          "why": {
+            "id": "Salah. Tagging objek bukan ancaman keamanan."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/premiumsupport/technology/trusted-advisor/best-practice-checklist/"
+      ]
+    },
+    {
+      "id": "f7bd9947-76dc-502d-90f6-2865f93b5729",
+      "code": "PT4-050",
+      "domain": 2,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "iam",
+        "ec2",
+        "dynamodb"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following entities should be used for an Amazon Elastic Compute Cloud (Amazon EC2) instance to access a DynamoDB table?"
+        },
+        "id": {
+          "explanation": "IAM role memberi kredensial keamanan sementara kepada instance EC2 untuk mengakses layanan AWS seperti DynamoDB. Ini lebih aman daripada access key jangka panjang.",
+          "exam_tip": "EC2 akses layanan AWS = IAM role."
+        }
+      },
+      "options": [
+        {
+          "id": "168791e8-a479-5f96-a74a-2d48f3098107",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "IAM role"
+          },
+          "why": {
+            "id": "Benar. IAM role adalah cara yang direkomendasikan untuk instance EC2."
+          }
+        },
+        {
+          "id": "cfe90c38-39ae-51e8-9173-56065e28045e",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Amazon Cognito"
+          },
+          "why": {
+            "id": "Salah. Cognito untuk sign-up dan sign-in pengguna aplikasi."
+          }
+        },
+        {
+          "id": "bf46dcd5-0150-5eb5-8031-3e171385f733",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "AWS Key Management Service (AWS KMS)"
+          },
+          "why": {
+            "id": "Salah. KMS untuk mengelola kunci enkripsi."
+          }
+        },
+        {
+          "id": "75166f9d-4eea-5eba-b372-4fcb232f1609",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "AWS IAM user access keys"
+          },
+          "why": {
+            "id": "Salah. Access key adalah kredensial jangka panjang; AWS menyarankan role."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.amazonaws.cn/en_us/amazondynamodb/latest/developerguide/authentication-and-access-control.html"
+      ]
+    },
+    {
+      "id": "23172eb1-b22d-5d0f-935f-a3c65b7297ce",
+      "code": "PT4-051",
+      "domain": 2,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "s3"
+      ],
+      "text": {
+        "en": {
+          "stem": "A financial services company wants to ensure that all customer data uploaded to its data lake on Amazon Simple Storage Service (Amazon S3) always stays private. Which of the following is the MOST efficient solution to meet this compliance requirement?"
+        },
+        "id": {
+          "explanation": "S3 Block Public Access menimpa kebijakan dan izin yang membuka akses publik, pada level akun, bucket, atau access point, sehingga resource tetap privat.",
+          "exam_tip": "Jaga S3 tetap privat = Block Public Access."
+        }
+      },
+      "options": [
+        {
+          "id": "23c2a9a8-0d83-5dca-9cdd-2800aae4b9bc",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "Use Amazon S3 Block Public Access to ensure all Amazon S3 resources stay private"
+          },
+          "why": {
+            "id": "Benar. Block Public Access adalah cara paling efisien."
+          }
+        },
+        {
+          "id": "26786b63-1af2-5a42-a6f0-01b919ef8f3c",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Set up a high-level advisory committee to review the privacy settings of each object uploaded to Amazon S3"
+          },
+          "why": {
+            "id": "Salah. Opsi ini distraktor dan tidak efisien."
+          }
+        },
+        {
+          "id": "a154db96-a284-5a81-bd71-67eaaf63dff5",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Use Amazon CloudWatch to ensure all Amazon S3 resources stay private"
+          },
+          "why": {
+            "id": "Salah. CloudWatch memantau, tidak menjamin privasi data S3."
+          }
+        },
+        {
+          "id": "0cdbe6b7-22fb-5594-b04a-4869a4803839",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Trigger a Lambda function every time an object is uploaded on Amazon S3. The Lambda function should change the object settings to make sure it stays private"
+          },
+          "why": {
+            "id": "Salah. Bisa dilakukan, tetapi kurang efisien dibanding fitur bawaan Block Public Access."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/AmazonS3/latest/dev/access-control-block-public-access.html"
+      ]
+    },
+    {
+      "id": "7d401e60-1c1a-50b9-a59d-c1b5b84fe80b",
+      "code": "PT4-052",
+      "domain": 4,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "cloudwatch",
+        "billing"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which AWS service can be used to set up billing alarms to monitor the estimated charges on your AWS account?"
+        },
+        "id": {
+          "explanation": "Amazon CloudWatch dapat membuat billing alarm yang berbunyi saat biaya aktual melewati ambang batas. Berbeda dengan AWS Budgets yang bisa memberi alert juga berdasarkan perkiraan (forecast).",
+          "exam_tip": "Billing alarm = CloudWatch (actual). Forecast alert = Budgets."
+        }
+      },
+      "options": [
+        {
+          "id": "0d65d6f6-c5c4-51dd-a481-de1102c8a402",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "Amazon CloudWatch"
+          },
+          "why": {
+            "id": "Benar. CloudWatch billing alarm memantau estimated charges."
+          }
+        },
+        {
+          "id": "ccf254ec-6a09-5792-a522-5bbf3b8b6a05",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "AWS CloudTrail"
+          },
+          "why": {
+            "id": "Salah. CloudTrail untuk audit aktivitas API."
+          }
+        },
+        {
+          "id": "b797bd54-12e6-5e7b-9372-579352f746f5",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "AWS Organizations"
+          },
+          "why": {
+            "id": "Salah. Organizations untuk manajemen multi-akun dan consolidated billing."
+          }
+        },
+        {
+          "id": "e1636ac6-16dc-54d6-808a-c01b09aeeef0",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "AWS Cost Explorer"
+          },
+          "why": {
+            "id": "Salah. Cost Explorer untuk analisis, bukan alarm."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/monitor_estimated_charges_with_cloudwatch.html"
+      ]
+    },
+    {
+      "id": "7967a74b-6a4c-5f8f-ae8a-1de1e15bd012",
+      "code": "PT4-053",
+      "domain": 1,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 3,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "transit-gateway",
+        "direct-connect",
+        "vpc"
+      ],
+      "text": {
+        "en": {
+          "stem": "A multinational organization has a separate virtual private cloud (VPC) for each of its business units on the AWS Cloud. The organization also wants to connect its on-premises data centers with the different virtual private clouds (VPCs) for better collaboration across the organization. Which AWS services can be combined to build the MOST efficient solution for this use case?"
+        },
+        "id": {
+          "explanation": "Transit Gateway menghubungkan banyak VPC dan jaringan on-premises lewat satu hub pusat. Direct Connect membuat koneksi privat khusus dari data center ke AWS.",
+          "exam_tip": "Banyak VPC + on-premises = Transit Gateway + Direct Connect."
+        }
+      },
+      "options": [
+        {
+          "id": "98e6da3b-3028-5ab1-bf24-904686b21985",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "AWS Transit Gateway"
+          },
+          "why": {
+            "id": "Benar. Transit Gateway adalah hub pusat untuk banyak VPC dan on-premises."
+          }
+        },
+        {
+          "id": "1708b695-3052-5008-b224-22ad92865842",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "AWS Storage Gateway"
+          },
+          "why": {
+            "id": "Salah. Storage Gateway untuk hybrid storage."
+          }
+        },
+        {
+          "id": "c16d2c97-61bf-55da-af68-9a290f205b8f",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "VPC peering connection"
+          },
+          "why": {
+            "id": "Salah. VPC peering tidak transitif dan sulit dikelola untuk banyak VPC."
+          }
+        },
+        {
+          "id": "bdcc6478-1f78-534d-9909-3d2443138f37",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "AWS Direct Connect"
+          },
+          "why": {
+            "id": "Benar. Direct Connect menghubungkan data center on-premises ke AWS secara privat."
+          }
+        },
+        {
+          "id": "adafdb0c-e87d-540a-b2d3-e434a5d817cb",
+          "position": 5,
+          "correct": false,
+          "body": {
+            "en": "Internet Gateway"
+          },
+          "why": {
+            "id": "Salah. Internet Gateway untuk akses VPC ke internet."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/transit-gateway/"
+      ]
+    },
+    {
+      "id": "4ef4411c-522d-5ef3-b641-6bfcf32e4106",
+      "code": "PT4-054",
+      "domain": 4,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "cost-explorer"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following AWS services can be used to forecast your AWS account usage and costs?"
+        },
+        "id": {
+          "explanation": "AWS Cost Explorer memvisualisasikan biaya dan penggunaan dari waktu ke waktu dan mendukung forecasting untuk memperkirakan biaya dan penggunaan ke depan.",
+          "exam_tip": "Analisis dan forecast biaya akun = Cost Explorer."
+        }
+      },
+      "options": [
+        {
+          "id": "f5b6b91e-e65a-570d-85b5-0588b8c722e3",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "AWS Budgets"
+          },
+          "why": {
+            "id": "Salah. Budgets menetapkan ambang dan alert, bukan forecasting laporan."
+          }
+        },
+        {
+          "id": "c2ace05d-2ce0-59e7-8c47-c1609e9dd905",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "AWS Pricing Calculator"
+          },
+          "why": {
+            "id": "Salah. Pricing Calculator memperkirakan biaya solusi baru, bukan akun yang berjalan."
+          }
+        },
+        {
+          "id": "2e6c5215-fa59-585f-9b39-f41fd32637c5",
+          "position": 3,
+          "correct": true,
+          "body": {
+            "en": "AWS Cost Explorer"
+          },
+          "why": {
+            "id": "Benar. Cost Explorer menyediakan forecast."
+          }
+        },
+        {
+          "id": "b6fbd57e-1659-53ed-88bc-61530594d644",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "AWS Cost & Usage Report (AWS CUR)"
+          },
+          "why": {
+            "id": "Salah. CUR berisi data detail, tidak memperkirakan biaya."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/aws-cost-management/aws-cost-explorer/"
+      ]
+    },
+    {
+      "id": "f97b0a83-1987-5168-a699-a94ced4a882a",
+      "code": "PT4-055",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "vpc"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which AWS service would you use to create a logically isolated section of the AWS Cloud where you can launch AWS resources in your virtual network?"
+        },
+        "id": {
+          "explanation": "Amazon VPC adalah bagian AWS Cloud yang terisolasi secara logis tempat Anda meluncurkan resource di jaringan virtual yang Anda definisikan.",
+          "exam_tip": "Logically isolated network = VPC."
+        }
+      },
+      "options": [
+        {
+          "id": "dfdf7c99-4966-5073-97c8-7b91ed14eb90",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "Virtual Private Cloud (VPC)"
+          },
+          "why": {
+            "id": "Benar. VPC adalah jaringan virtual yang terisolasi secara logis."
+          }
+        },
+        {
+          "id": "43ceac57-126e-5645-ac51-b8c7b148fcae",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Virtual Private Network (VPN)"
+          },
+          "why": {
+            "id": "Salah. VPN membuat terowongan terenkripsi dari jaringan lokal ke AWS."
+          }
+        },
+        {
+          "id": "f588e9ba-e5a0-5b76-82df-787f8092cb47",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Network Access Control List (network ACL)"
+          },
+          "why": {
+            "id": "Salah. Network ACL adalah firewall opsional di tingkat subnet, bukan layanan."
+          }
+        },
+        {
+          "id": "8c369ba1-fcf4-5ab1-8795-e75de95fba5c",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Subnet"
+          },
+          "why": {
+            "id": "Salah. Subnet adalah rentang IP di dalam VPC, bukan layanan."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/vpc/"
+      ]
+    },
+    {
+      "id": "cf70a138-b722-5dfd-adb1-c2fca559614d",
+      "code": "PT4-056",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "s3",
+        "s3-lifecycle"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following AWS services offers a Lifecycle configuration for cost-effective storage?"
+        },
+        "id": {
+          "explanation": "S3 Lifecycle configuration berisi aturan transition (pindah storage class) dan expiration (hapus objek) agar penyimpanan hemat biaya.",
+          "exam_tip": "Lifecycle rule = S3."
+        }
+      },
+      "options": [
+        {
+          "id": "ce691c47-ef0c-5d6a-a7fb-f087984f6f1f",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "AWS Storage Gateway"
+          },
+          "why": {
+            "id": "Salah. Storage Gateway tidak punya lifecycle configuration."
+          }
+        },
+        {
+          "id": "c700384c-28ed-50e1-aab0-3ad818362d02",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "Amazon Simple Storage Service (Amazon S3)"
+          },
+          "why": {
+            "id": "Benar. S3 menawarkan lifecycle configuration."
+          }
+        },
+        {
+          "id": "46dfded4-93cd-5ebc-b84c-6dccbb50e8cf",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Amazon Elastic Block Store (Amazon EBS)"
+          },
+          "why": {
+            "id": "Salah. EBS tidak menawarkan konfigurasi lifecycle seperti S3."
+          }
+        },
+        {
+          "id": "c155ab9b-dd1b-5a9a-8bb5-969effe86520",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Amazon EC2 Instance Store"
+          },
+          "why": {
+            "id": "Salah. Instance Store bersifat sementara dan tanpa lifecycle configuration."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/AmazonS3/latest/dev/object-lifecycle-mgmt.html"
+      ]
+    },
+    {
+      "id": "31e22111-42c9-5dcb-9008-7226d37c2fc0",
+      "code": "PT4-057",
+      "domain": 4,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "organizations"
+      ],
+      "text": {
+        "en": {
+          "stem": "AWS Organizations provides the following benefits?"
+        },
+        "id": {
+          "explanation": "AWS Organizations menyederhanakan penagihan (satu metode pembayaran), menggabungkan usage untuk diskon volume, dan berbagi Reserved Instances antar akun anggota.",
+          "exam_tip": "Organizations: consolidated billing, volume discount, berbagi RI."
+        }
+      },
+      "options": [
+        {
+          "id": "a01848e9-cf6d-5a85-8bdd-ae63a8795a2f",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Apply patches on Amazon EC2 instances across member AWS accounts"
+          },
+          "why": {
+            "id": "Salah. Patching bukan fungsi Organizations."
+          }
+        },
+        {
+          "id": "75350ec6-f77b-58c8-9039-5a3e294003cc",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Provision Amazon EC2 Spot instances across member AWS accounts"
+          },
+          "why": {
+            "id": "Salah. Provisioning Spot bukan fungsi Organizations."
+          }
+        },
+        {
+          "id": "c0a93043-66dc-55d6-b3b5-b3d091431c4a",
+          "position": 3,
+          "correct": true,
+          "body": {
+            "en": "Share the reserved Amazon EC2 instances amongst member AWS accounts"
+          },
+          "why": {
+            "id": "Benar. RI dapat dibagikan antar akun anggota."
+          }
+        },
+        {
+          "id": "dc7553aa-ac81-523b-8a58-44a93417cacf",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "Volume discounts for Amazon EC2 and Amazon S3 aggregated across member AWS accounts"
+          },
+          "why": {
+            "id": "Benar. Diskon volume EC2 dan S3 dihitung dari usage gabungan."
+          }
+        },
+        {
+          "id": "005feb40-7020-55ff-b6c2-055ed8c81407",
+          "position": 5,
+          "correct": false,
+          "body": {
+            "en": "Check vulnerabilities on Amazon EC2 instances across member AWS accounts"
+          },
+          "why": {
+            "id": "Salah. Pemeriksaan kerentanan bukan fungsi Organizations."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/organizations/"
+      ]
+    },
+    {
+      "id": "760dfb4d-9046-53ec-abef-2b9b1b872e07",
+      "code": "PT4-058",
+      "domain": 1,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "efs",
+        "storage"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following AWS storage services can be directly used with on-premises systems?"
+        },
+        "id": {
+          "explanation": "Amazon EFS menyediakan file system NFS yang dapat di-mount dari server on-premises lewat Direct Connect atau VPN.",
+          "exam_tip": "Akses langsung dari on-premises = EFS."
+        }
+      },
+      "options": [
+        {
+          "id": "e9028a72-7cc9-509e-b33b-5a7bfe432910",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Amazon Elastic Block Store (Amazon EBS)"
+          },
+          "why": {
+            "id": "Salah. Volume EBS hanya dapat dipasang ke EC2."
+          }
+        },
+        {
+          "id": "2d15e702-7c9a-5f91-a51b-9012187f900f",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "Amazon Elastic File System (Amazon EFS)"
+          },
+          "why": {
+            "id": "Benar. EFS dapat dipakai langsung dari sistem on-premises."
+          }
+        },
+        {
+          "id": "873140db-373f-551f-acd6-a6fc15c71e75",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "Amazon EC2 Instance Store"
+          },
+          "why": {
+            "id": "Salah. Instance Store bersifat sementara dan tidak bisa dipakai on-premises."
+          }
+        },
+        {
+          "id": "261e1ae6-a4b2-51f5-af60-db9b01a23ddb",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Amazon Simple Storage Service (Amazon S3)"
+          },
+          "why": {
+            "id": "Salah. S3 hanya bisa diakses dari on-premises melalui Storage Gateway."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/efs/faq/"
+      ]
+    },
+    {
+      "id": "e8f07d03-3192-5714-857e-0fca6526ca4f",
+      "code": "PT4-059",
+      "domain": 2,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "iam",
+        "credential-report"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following AWS entities lists all users in your account and the status of various aspects of their accounts such as passwords, access keys, and MFA devices?"
+        },
+        "id": {
+          "explanation": "IAM Credential Report adalah laporan yang bisa diunduh berisi semua user dan status kredensial mereka (password, access key, MFA).",
+          "exam_tip": "Daftar user + status password, key, MFA = Credential Report."
+        }
+      },
+      "options": [
+        {
+          "id": "82dddfbb-b68a-5f24-bbb5-320159f6eafe",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Amazon Inspector"
+          },
+          "why": {
+            "id": "Salah. Inspector menilai kerentanan keamanan EC2."
+          }
+        },
+        {
+          "id": "b1454681-6c4b-54c9-a966-89bac1712851",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "AWS Cost & Usage Report (AWS CUR)"
+          },
+          "why": {
+            "id": "Salah. CUR berisi data biaya dan penggunaan."
+          }
+        },
+        {
+          "id": "86b1c59d-7378-53f4-9e5f-882ecf2a1f1a",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "AWS Trusted Advisor"
+          },
+          "why": {
+            "id": "Salah. Trusted Advisor memberi rekomendasi best practice."
+          }
+        },
+        {
+          "id": "fb166eb6-4545-5859-89fb-e46cc2755548",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "Credential Report"
+          },
+          "why": {
+            "id": "Benar. Credential report berisi daftar user dan status kredensialnya."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_getting-report.html"
+      ]
+    },
+    {
+      "id": "fbe96d39-d18b-5d63-9108-885a5eb05a1f",
+      "code": "PT4-060",
+      "domain": 1,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "auto-scaling",
+        "ec2"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which entity ensures that your applications on Amazon Elastic Compute Cloud (Amazon EC2) always have the right amount of capacity to handle the current traffic demand?"
+        },
+        "id": {
+          "explanation": "EC2 Auto Scaling menjaga jumlah instance EC2 yang tepat untuk menangani beban aplikasi.",
+          "exam_tip": "Kapasitas pas = Auto Scaling. Bagi traffic = ELB."
+        }
+      },
+      "options": [
+        {
+          "id": "660491a1-a497-5a89-bb02-e3c28963c6f0",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Application Load Balancer"
+          },
+          "why": {
+            "id": "Salah. Application Load Balancer mendistribusikan traffic, tidak mengubah kapasitas."
+          }
+        },
+        {
+          "id": "7ac03bda-bc22-5326-98a1-3ae005e3e006",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "Multi-AZ deployment"
+          },
+          "why": {
+            "id": "Salah. Multi-AZ memberi high availability, bukan scaling."
+          }
+        },
+        {
+          "id": "1a17a3f8-470b-51d9-901a-5c9863d54855",
+          "position": 3,
+          "correct": true,
+          "body": {
+            "en": "Amazon EC2 Auto Scaling"
+          },
+          "why": {
+            "id": "Benar. Auto Scaling menyesuaikan kapasitas dengan permintaan."
+          }
+        },
+        {
+          "id": "ec60e35b-5e27-537c-9c65-15d6a3ed8214",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Network Load Balancer"
+          },
+          "why": {
+            "id": "Salah. Network Load Balancer mendistribusikan traffic, tidak menskalakan resource."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html"
+      ]
+    },
+    {
+      "id": "23a53110-76ab-53e7-a41d-c6795ff50f53",
+      "code": "PT4-061",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "spot",
+        "containers",
+        "ec2-pricing"
+      ],
+      "text": {
+        "en": {
+          "stem": "Amazon Elastic Compute Cloud (Amazon EC2) Spot Instances are best suited for which of the following scenarios?"
+        },
+        "id": {
+          "explanation": "Spot Instances cocok untuk workload fleksibel yang dapat diinterupsi, seperti container stateless dengan ECS, batch, atau analisis data. Tidak cocok untuk beban kritis, jadwal tetap, atau database.",
+          "exam_tip": "Spot = interruptible."
+        }
+      },
+      "options": [
+        {
+          "id": "6aa6225b-70b2-5290-a06c-f0b9d2e8f7f1",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "To run batch processes for critical workloads"
+          },
+          "why": {
+            "id": "Salah. Beban kritis tidak cocok di Spot karena bisa diinterupsi."
+          }
+        },
+        {
+          "id": "8d502164-a1c0-5ab4-8730-044923e7cc1d",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "To run containerized workloads with Amazon Elastic Container Service (Amazon ECS) that can be interrupted"
+          },
+          "why": {
+            "id": "Benar. Container workload yang tahan interupsi cocok untuk Spot."
+          }
+        },
+        {
+          "id": "ed01b1e2-5e9c-53fa-8bb2-5a92ce9f68a6",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "To run scheduled jobs (jobs that run at the same time every day)"
+          },
+          "why": {
+            "id": "Salah. Tidak ada jaminan Spot tersedia pada waktu tertentu setiap hari."
+          }
+        },
+        {
+          "id": "371fec44-9e4b-5a8a-a786-07a0d9502269",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "To install a cost-effective Amazon RDS database"
+          },
+          "why": {
+            "id": "Salah. Spot dapat diambil kembali kapan saja, tidak cocok untuk database."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/ec2/spot/containers-for-less/"
+      ]
+    },
+    {
+      "id": "36972b5c-dd4e-5061-a01c-3789bbddb07b",
+      "code": "PT4-062",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "elb"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following is the best fit for balancing HTTP and HTTPS traffic?"
+        },
+        "id": {
+          "explanation": "Application Load Balancer menyeimbangkan lalu lintas HTTP dan HTTPS dengan routing permintaan tingkat lanjut.",
+          "exam_tip": "HTTP/HTTPS = ALB. TCP/UDP = NLB."
+        }
+      },
+      "options": [
+        {
+          "id": "38355b8f-2443-51a8-aebd-92a6eb47a5aa",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "Network Load Balancer"
+          },
+          "why": {
+            "id": "Salah. Network Load Balancer untuk TCP, UDP, dan TLS."
+          }
+        },
+        {
+          "id": "c3bad6cb-df01-5230-8da0-7aad96bf00ad",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "AWS Auto Scaling"
+          },
+          "why": {
+            "id": "Salah. Auto Scaling mengatur kapasitas, bukan menyeimbangkan traffic."
+          }
+        },
+        {
+          "id": "f9daf44f-1079-598d-adae-ceeb9db1060b",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "System Load Balancer"
+          },
+          "why": {
+            "id": "Salah. System Load Balancer tidak ada, hanya distraktor."
+          }
+        },
+        {
+          "id": "f9efd64a-644b-592a-a631-cd22ad64f969",
+          "position": 4,
+          "correct": true,
+          "body": {
+            "en": "Application Load Balancer"
+          },
+          "why": {
+            "id": "Benar. ALB untuk HTTP dan HTTPS."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/elasticloadbalancing/"
+      ]
+    },
+    {
+      "id": "d92b3203-c508-5bba-a5ac-38e492fef52a",
+      "code": "PT4-063",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 1,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "device-farm"
+      ],
+      "text": {
+        "en": {
+          "stem": "The QA team at a company wants a tool/service that can provide access to a wide variety of mobile devices with different firmware versions and operating systems. Which AWS service can handle this use case?"
+        },
+        "id": {
+          "explanation": "AWS Device Farm menguji aplikasi web dan mobile pada banyak browser desktop dan perangkat seluler nyata dengan beragam versi OS dan firmware.",
+          "exam_tip": "Uji di device nyata = Device Farm."
+        }
+      },
+      "options": [
+        {
+          "id": "2a6d7007-8c72-5f72-8813-44191d985bb1",
+          "position": 1,
+          "correct": false,
+          "body": {
+            "en": "AWS Elastic Beanstalk"
+          },
+          "why": {
+            "id": "Salah. Elastic Beanstalk untuk deploy aplikasi web."
+          }
+        },
+        {
+          "id": "0aa0a3c2-43b1-5940-b7ed-520ef4bf6b56",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "AWS Device Farm"
+          },
+          "why": {
+            "id": "Benar. Device Farm menyediakan perangkat nyata untuk pengujian."
+          }
+        },
+        {
+          "id": "dc6a1ddd-fd3c-5efc-9e77-eedd7ff416d5",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "AWS Mobile Farm"
+          },
+          "why": {
+            "id": "Salah. AWS Mobile Farm tidak ada, hanya distraktor."
+          }
+        },
+        {
+          "id": "01845e06-b634-55c7-a84f-d23fe2d29ee2",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "AWS CodePipeline"
+          },
+          "why": {
+            "id": "Salah. CodePipeline untuk continuous delivery."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/device-farm/"
+      ]
+    },
+    {
+      "id": "fbfc8b43-8e8f-56e6-b939-86bae9b4e4da",
+      "code": "PT4-064",
+      "domain": 3,
+      "type": "single",
+      "correct_count": 1,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "s3",
+        "s3-transfer-acceleration"
+      ],
+      "text": {
+        "en": {
+          "stem": "A media company uploads media files (audio and video) to a centralized Amazon Simple Storage Service (Amazon S3) bucket from geographically dispersed locations. Which of the following solutions can the company use to optimize transfer speed?"
+        },
+        "id": {
+          "explanation": "S3 Transfer Acceleration mempercepat upload jarak jauh ke bucket S3 lewat edge location CloudFront yang tersebar global. Cocok untuk upload dari lokasi yang tersebar secara geografis ke bucket terpusat.",
+          "exam_tip": "Upload global ke satu bucket = S3 Transfer Acceleration."
+        }
+      },
+      "options": [
+        {
+          "id": "0a95e9bf-a2fe-5809-bbcd-066c24da4f4b",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "Amazon S3 Transfer Acceleration (S3TA)"
+          },
+          "why": {
+            "id": "Benar. S3TA mengoptimalkan kecepatan upload global ke S3."
+          }
+        },
+        {
+          "id": "0d457d64-a489-57ae-b810-da12bbf6f2e2",
+          "position": 2,
+          "correct": false,
+          "body": {
+            "en": "AWS Global Accelerator"
+          },
+          "why": {
+            "id": "Salah. Global Accelerator meningkatkan performa aplikasi, bukan upload ke S3."
+          }
+        },
+        {
+          "id": "df345f59-5e15-51a3-b5b7-e36ab5dc68e3",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "AWS Direct Connect"
+          },
+          "why": {
+            "id": "Salah. Direct Connect membutuhkan waktu setup lama dan tidak dioptimalkan untuk ini."
+          }
+        },
+        {
+          "id": "6a1c1e5b-ead3-5c31-b233-8241b2ad9a2d",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "Amazon CloudFront"
+          },
+          "why": {
+            "id": "Salah. CloudFront untuk pengiriman konten, bukan upload."
+          }
+        }
+      ],
+      "references": [
+        "https://aws.amazon.com/s3/transfer-acceleration/"
+      ]
+    },
+    {
+      "id": "8a4a013a-1610-5a84-9f74-cf699d75e1d1",
+      "code": "PT4-065",
+      "domain": 2,
+      "type": "multiple",
+      "correct_count": 2,
+      "difficulty": 2,
+      "status": "draft",
+      "source": "practice-test-4",
+      "version": 1,
+      "tags": [
+        "waf",
+        "shield"
+      ],
+      "text": {
+        "en": {
+          "stem": "Which of the following are benefits of AWS Web Application Firewall (AWS WAF)?"
+        },
+        "id": {
+          "explanation": "AWS WAF adalah firewall aplikasi web (Layer 7) yang dapat memblokir semua permintaan kecuali yang diizinkan dan memeriksa pola serangan seperti SQL injection dan cross-site scripting.",
+          "exam_tip": "WAF = Layer 7. DRT = Shield Advanced."
+        }
+      },
+      "options": [
+        {
+          "id": "ef6c3eb2-a6a6-547d-af19-a6b7b5caf7e7",
+          "position": 1,
+          "correct": true,
+          "body": {
+            "en": "AWS WAF can block all requests except the ones that you allow"
+          },
+          "why": {
+            "id": "Benar. WAF dapat dikonfigurasi untuk hanya mengizinkan permintaan tertentu."
+          }
+        },
+        {
+          "id": "9a03a3cb-740b-5684-8503-f2c3d2c553c7",
+          "position": 2,
+          "correct": true,
+          "body": {
+            "en": "AWS WAF can check for the presence of SQL code that is likely to be malicious (known as SQL injection)"
+          },
+          "why": {
+            "id": "Benar. WAF dapat mendeteksi pola SQL injection."
+          }
+        },
+        {
+          "id": "5a7938ea-af67-5cac-b568-e268c8853d30",
+          "position": 3,
+          "correct": false,
+          "body": {
+            "en": "AWS WAF offers protection against all known infrastructure attacks (Layer 3 and 4)"
+          },
+          "why": {
+            "id": "Salah. WAF bekerja di Layer 7, bukan Layer 3 dan 4."
+          }
+        },
+        {
+          "id": "aa87a723-59df-5b40-9c85-8ef9cede6693",
+          "position": 4,
+          "correct": false,
+          "body": {
+            "en": "AWS WAF offers dedicated support from the DDoS Response Team (DRT) and advanced reporting"
+          },
+          "why": {
+            "id": "Salah. Dukungan DRT adalah fitur Shield Advanced."
+          }
+        },
+        {
+          "id": "7f8a44b8-9a56-5564-a86d-29e50484835d",
+          "position": 5,
+          "correct": false,
+          "body": {
+            "en": "AWS WAF allows you to monitor HTTP and HTTPS requests that are forwarded to Amazon Route 53"
+          },
+          "why": {
+            "id": "Salah. WAF mendukung CloudFront, ALB, dan API Gateway, bukan Route 53."
+          }
+        }
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html"
+      ]
+    }
+  ]
+}

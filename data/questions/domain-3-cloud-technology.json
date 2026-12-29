@@ -1,0 +1,1287 @@
+[
+  {
+    "code": "CLF-D3-001",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["s3"],
+    "text": {
+      "en": {
+        "stem": "A company must archive financial audit records for 7 years to comply with regulations. The data is rarely accessed, retrieval times of 12 hours are acceptable, and the company wants the lowest possible storage cost. Which Amazon S3 storage class should they choose?"
+      },
+      "id": {
+        "explanation": "Amazon S3 Glacier Deep Archive adalah kelas penyimpanan termurah di Amazon S3, dirancang untuk pengarsipan jangka panjang (7–10 tahun) dengan waktu pengambilan (retrieval) standar 12 jam.",
+        "examTip": "Lowest cost + arsip 7-10 tahun + retrieval 12 jam = S3 Glacier Deep Archive. Jika butuh akses milidetik untuk data jarang diakses = S3 Glacier Instant Retrieval atau S3 Standard-IA."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Amazon S3 Glacier Deep Archive" },
+          "id": { "why": "Benar. S3 Glacier Deep Archive menawarkan biaya terendah untuk arsip jangka panjang dengan retrieval 12 jam." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon S3 Standard" },
+          "id": { "why": "Salah. S3 Standard untuk data yang sering diakses dan biayanya jauh lebih mahal untuk arsip 7 tahun." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon S3 Intelligent-Tiering" },
+          "id": { "why": "Salah. Intelligent-Tiering ideal saat pola akses tidak diketahui/berubah-ubah, namun Deep Archive lebih murah jika sudah pasti arsip." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon S3 One Zone-IA" },
+          "id": { "why": "Salah. One Zone-IA hanya menyimpan di 1 AZ (kurang tahan bencana untuk data audit kritis) dan lebih mahal dari Deep Archive." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Amazon S3 Storage Classes",
+        "url": "https://aws.amazon.com/s3/storage-classes/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-002",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["lambda"],
+    "text": {
+      "en": {
+        "stem": "A developer wants to run Python code automatically whenever a new image is uploaded to an Amazon S3 bucket, without provisioning or managing any servers, and pay only for the compute time consumed. Which AWS service should be used?"
+      },
+      "id": {
+        "explanation": "AWS Lambda adalah layanan komputasi serverless dan event-driven. Kode dijalankan otomatis sebagai respons terhadap event (seperti unggahan S3) tanpa mengelola server, dan biaya dihitung per jumlah request dan durasi eksekusi.",
+        "examTip": "Event-driven + no servers to manage + pay only for execution time = AWS Lambda."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Lambda" },
+          "id": { "why": "Benar. AWS Lambda mengeksekusi kode secara serverless berdasarkan pemicu event S3 dan ditagih per milidetik eksekusi." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon EC2" },
+          "id": { "why": "Salah. EC2 mengharuskan Anda menyediakan dan mengelola server virtual yang berjalan terus-menerus." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Lightsail" },
+          "id": { "why": "Salah. Lightsail menyediakan VPS sederhana dengan tarif bulanan tetap, bukan serverless event-driven." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Batch" },
+          "id": { "why": "Salah. AWS Batch ditujukan untuk menjalankan ratusan ribu batch computing job besar, bukan fungsi event-driven ringan." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Lambda",
+        "url": "https://aws.amazon.com/lambda/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-003",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["ec2", "savings-plans"],
+    "text": {
+      "en": {
+        "stem": "A data science team runs fault-tolerant, stateless batch image rendering jobs that can be interrupted and resumed at any time. Which Amazon EC2 purchasing option provides the GREATEST cost savings (up to 90% off On-Demand)?"
+      },
+      "id": {
+        "explanation": "Amazon EC2 Spot Instances memanfaatkan kapasitas EC2 tak terpakai di AWS dengan diskon hingga 90% dibandingkan harga On-Demand. Cocok untuk beban kerja stateless, fault-tolerant, batch processing, dan CI/CD yang toleran terhadap interupsi (notifikasi 2 menit).",
+        "examTip": "Fault-tolerant / interruptible / batch / diskon hingga 90% = EC2 Spot Instances!"
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Spot Instances" },
+          "id": { "why": "Benar. Spot Instances memberikan penghematan terbesar (hingga 90%) untuk workload yang dapat diinterupsi." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "On-Demand Instances" },
+          "id": { "why": "Salah. On-Demand tidak memberikan diskon dan paling mahal untuk beban batch yang toleran interupsi." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Dedicated Hosts" },
+          "id": { "why": "Salah. Dedicated Hosts paling mahal dan digunakan untuk kepatuhan lisensi BYOL (Bring Your Own License)." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Reserved Instances" },
+          "id": { "why": "Salah. Reserved Instances memberikan diskon hingga ~72% dengan komitmen 1-3 tahun untuk workload steady-state, lebih kecil dari diskon Spot." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Amazon EC2 Spot Instances",
+        "url": "https://aws.amazon.com/ec2/spot/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-004",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["cloudfront"],
+    "text": {
+      "en": {
+        "stem": "A global news portal serves static images, CSS, and videos from an Amazon S3 bucket in us-east-1, causing high latency for readers in Asia and Europe. Which AWS service should be placed in front of S3 to cache content closer to users worldwide?"
+      },
+      "id": {
+        "explanation": "Amazon CloudFront adalah Content Delivery Network (CDN) global AWS yang melakukan caching konten statis dan dinamis di ratusan Edge Locations di seluruh dunia untuk memangkas latensi ke pengguna akhir.",
+        "examTip": "CDN + Edge Locations + caching konten global untuk menurunkan latensi = Amazon CloudFront."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Amazon CloudFront" },
+          "id": { "why": "Benar. CloudFront mendistribusikan dan menyimpan cache konten di Edge Locations terdekat dengan pengguna global." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Direct Connect" },
+          "id": { "why": "Salah. Direct Connect adalah jalur jaringan privat antara data center perusahaan dan AWS, bukan CDN untuk pengguna publik." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Route 53" },
+          "id": { "why": "Salah. Route 53 adalah layanan DNS, tidak menyimpan cache file gambar atau video." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Transit Gateway" },
+          "id": { "why": "Salah. Transit Gateway adalah hub jaringan untuk menghubungkan banyak VPC dan jaringan on-premises." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Amazon CloudFront",
+        "url": "https://aws.amazon.com/cloudfront/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-005",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["dynamodb"],
+    "text": {
+      "en": {
+        "stem": "A mobile gaming company needs a fully managed, serverless NoSQL key-value database capable of delivering consistent single-digit millisecond latency at any scale. Which AWS database service should it choose?"
+      },
+      "id": {
+        "explanation": "Amazon DynamoDB adalah database NoSQL (key-value dan document) yang sepenuhnya serverless dan terkelola, dirancang untuk performa latensi single-digit millisecond yang konsisten pada skala berapa pun.",
+        "examTip": "Serverless NoSQL + key-value + single-digit millisecond latency = Amazon DynamoDB."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Amazon DynamoDB" },
+          "id": { "why": "Benar. DynamoDB adalah database NoSQL serverless dengan performa konsisten satu digit milidetik." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon RDS" },
+          "id": { "why": "Salah. Amazon RDS adalah database relasional (SQL) seperti MySQL dan PostgreSQL, bukan NoSQL key-value." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Redshift" },
+          "id": { "why": "Salah. Redshift adalah data warehouse (OLAP) untuk analitik skala petabyte, bukan database game real-time berlatensi milidetik." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Aurora" },
+          "id": { "why": "Salah. Aurora adalah database relasional (MySQL/PostgreSQL compatible), bukan NoSQL." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Amazon DynamoDB",
+        "url": "https://aws.amazon.com/dynamodb/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-006",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["rds", "aurora"],
+    "text": {
+      "en": {
+        "stem": "A company needs a PostgreSQL-compatible relational database with up to 3x the throughput of standard PostgreSQL, automatic storage scaling up to 128 TB, and built-in replication of 6 copies across 3 Availability Zones. Which AWS service meets these requirements?"
+      },
+      "id": {
+        "explanation": "Amazon Aurora adalah database relasional cloud-native buatan AWS yang kompatibel dengan MySQL (hingga 5x lebih cepat) dan PostgreSQL (hingga 3x lebih cepat), dengan penyimpanan otomatis hingga 128 TB yang mereplikasi 6 salinan data di 3 AZ.",
+        "examTip": "5x MySQL / 3x PostgreSQL + 6 copies across 3 AZs + auto-scaling storage = Amazon Aurora."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Amazon Aurora" },
+          "id": { "why": "Benar. Aurora memberikan performa 3x PostgreSQL dengan arsitektur storage terdistribusi 6 salinan di 3 AZ." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Redshift" },
+          "id": { "why": "Salah. Redshift adalah data warehouse OLAP, bukan database transaksional PostgreSQL-compatible." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon ElastiCache" },
+          "id": { "why": "Salah. ElastiCache adalah layanan in-memory caching (Redis/Valkey/Memcached)." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Neptune" },
+          "id": { "why": "Salah. Neptune adalah database graf (graph database) terkelola." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Amazon Aurora",
+        "url": "https://aws.amazon.com/rds/aurora/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-007",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["redshift"],
+    "text": {
+      "en": {
+        "stem": "A retail enterprise wants to run complex SQL analytical queries (OLAP) across petabytes of historical sales data for its Business Intelligence (BI) dashboards. Which AWS service is purpose-built for this?"
+      },
+      "id": {
+        "explanation": "Amazon Redshift adalah layanan data warehouse terkelola berskala petabyte yang dioptimalkan untuk beban kerja analitik (OLAP) dan Business Intelligence (BI).",
+        "examTip": "Data warehouse + OLAP + BI + petabyte SQL analytics = Amazon Redshift."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Amazon Redshift" },
+          "id": { "why": "Benar. Redshift adalah cloud data warehouse yang dirancang khusus untuk query analitik OLAP skala besar." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon DynamoDB" },
+          "id": { "why": "Salah. DynamoDB adalah database NoSQL transaksional (OLTP), bukan untuk query analitik SQL kompleks." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon RDS" },
+          "id": { "why": "Salah. RDS dioptimalkan untuk transaksi harian (OLTP), bukan data warehouse skala petabyte." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon ElastiCache" },
+          "id": { "why": "Salah. ElastiCache adalah cache in-memory untuk mempercepat pembacaan data." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Amazon Redshift",
+        "url": "https://aws.amazon.com/redshift/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-008",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["efs", "ebs"],
+    "text": {
+      "en": {
+        "stem": "Multiple Linux Amazon EC2 instances running across three Availability Zones need simultaneous read/write access to a shared file system using the NFS protocol. Which AWS storage service should be used?"
+      },
+      "id": {
+        "explanation": "Amazon EFS (Elastic File System) adalah sistem file jaringan (NFS) terkelola yang elastis dan dapat di-mount secara bersamaan oleh ratusan hingga ribuan instance Linux EC2 di beberapa Availability Zones sekaligus.",
+        "examTip": "Shared file storage lintas banyak Linux EC2 & Multi-AZ (NFS) = Amazon EFS. Block storage untuk 1 EC2 di 1 AZ = Amazon EBS. Windows SMB = Amazon FSx for Windows File Server."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Amazon EFS" },
+          "id": { "why": "Benar. Amazon EFS menyediakan shared NFS file system lintas beberapa Availability Zone untuk instance Linux." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon EBS" },
+          "id": { "why": "Salah. Volume EBS bersifat spesifik pada satu Availability Zone dan secara umum dipasang ke satu EC2 instance." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "EC2 Instance Store" },
+          "id": { "why": "Salah. Instance Store bersifat sementara (ephemeral) dan terikat secara fisik pada satu host EC2." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon S3 Glacier" },
+          "id": { "why": "Salah. S3 Glacier adalah object storage untuk arsip, bukan shared POSIX/NFS file system." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Amazon Elastic File System (EFS)",
+        "url": "https://aws.amazon.com/efs/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-009",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["sqs", "sns"],
+    "text": {
+      "en": {
+        "stem": "A microservices architecture needs a fully managed publish/subscribe (pub/sub) messaging service that can fan out a single order-confirmation event simultaneously to an email address, an SMS recipient, and an Amazon SQS queue. Which AWS service provides this?"
+      },
+      "id": {
+        "explanation": "Amazon SNS (Simple Notification Service) adalah layanan pub/sub terkelola yang mengirim (push) pesan dari satu topik ke banyak subscriber sekaligus (Email, SMS, HTTP/S, Lambda, dan SQS).",
+        "examTip": "Bedakan: SNS = Pub/Sub (Push ke banyak subscriber/notifikasi email & SMS). SQS = Queue (Pull/decoupling antar komponen)."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Amazon SNS" },
+          "id": { "why": "Benar. Amazon SNS mendukung pola pub/sub fan-out ke berbagai endpoint termasuk email, SMS, dan SQS." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon SQS" },
+          "id": { "why": "Salah. SQS adalah layanan antrean pesan (queue) berbasis pull, tidak mengirim email atau SMS secara langsung." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon SES" },
+          "id": { "why": "Salah. SES (Simple Email Service) khusus untuk pengiriman email massal/transaksional, bukan pub/sub ke SQS/SMS." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Step Functions" },
+          "id": { "why": "Salah. Step Functions adalah orkestrator workflow visual (state machine), bukan layanan pub/sub." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Amazon Simple Notification Service (SNS)",
+        "url": "https://aws.amazon.com/sns/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-010",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["fargate", "ecs", "eks"],
+    "text": {
+      "en": {
+        "stem": "A development team wants to run Docker containers on Amazon ECS without having to provision, patch, or scale the underlying Amazon EC2 instances. Which compute engine should they select?"
+      },
+      "id": {
+        "explanation": "AWS Fargate adalah serverless compute engine untuk container yang bekerja dengan Amazon ECS maupun Amazon EKS. Anda cukup mendefinisikan CPU dan memori yang dibutuhkan container tanpa perlu mengelola server EC2 sama sekali.",
+        "examTip": "Menjalankan container (ECS/EKS) secara SERVERLESS tanpa kelola EC2 = AWS Fargate!"
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Fargate" },
+          "id": { "why": "Benar. AWS Fargate menghilangkan kebutuhan mengelola instance EC2 saat menjalankan container di ECS/EKS." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon ECR" },
+          "id": { "why": "Salah. ECR (Elastic Container Registry) adalah repositori untuk menyimpan image Docker, bukan compute engine." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Elastic Beanstalk" },
+          "id": { "why": "Salah. Elastic Beanstalk tetap mem-provision EC2 instance di akun Anda di balik layar." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Lightsail" },
+          "id": { "why": "Salah. Lightsail bukan compute engine untuk Amazon ECS." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Fargate",
+        "url": "https://aws.amazon.com/fargate/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-011",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["cloudformation"],
+    "text": {
+      "en": {
+        "stem": "An infrastructure team wants to define its entire VPC, subnets, EC2 instances, and RDS databases in JSON or YAML template files so that identical environments can be provisioned repeatedly and consistently. Which AWS service enables this Infrastructure as Code (IaC) approach?"
+      },
+      "id": {
+        "explanation": "AWS CloudFormation memungkinkan Anda memodelkan dan mem-provision seluruh sumber daya infrastruktur AWS secara otomatis dan konsisten menggunakan template JSON atau YAML (Infrastructure as Code).",
+        "examTip": "Template JSON/YAML untuk provisioning infrastruktur otomatis (IaC) = AWS CloudFormation. Jika menulis IaC dengan bahasa pemrograman (TypeScript/Python) = AWS CDK."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS CloudFormation" },
+          "id": { "why": "Benar. CloudFormation adalah layanan IaC native AWS berbasis template JSON/YAML." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS CodeDeploy" },
+          "id": { "why": "Salah. CodeDeploy mengotomasi deployment kode aplikasi ke EC2/Lambda/ECS, bukan provisioning infrastruktur VPC/RDS." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Config" },
+          "id": { "why": "Salah. AWS Config mengaudit konfigurasi resource, bukan membuatnya dari template." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS OpsWorks" },
+          "id": { "why": "Salah. OpsWorks adalah layanan manajemen konfigurasi berbasis Chef/Puppet." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS CloudFormation",
+        "url": "https://aws.amazon.com/cloudformation/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-012",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["elastic-beanstalk"],
+    "text": {
+      "en": {
+        "stem": "A small developer team wants to upload their Node.js web application code and let AWS automatically handle capacity provisioning, load balancing, auto scaling, and application health monitoring while still retaining control over the underlying resources. Which service should they choose?"
+      },
+      "id": {
+        "explanation": "AWS Elastic Beanstalk adalah layanan PaaS (Platform as a Service) di mana developer cukup mengunggah kode aplikasi (Java, Node.js, Python, .NET, Go, dll.) dan AWS otomatis menyiapkan EC2, ELB, Auto Scaling, serta monitoring.",
+        "examTip": "Upload kode -> AWS otomatis urus provisioning, load balancing, auto scaling = AWS Elastic Beanstalk (layanan ini gratis, hanya bayar resource di baliknya)."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Elastic Beanstalk" },
+          "id": { "why": "Benar. Elastic Beanstalk menyederhanakan deployment aplikasi web lengkap dengan ELB dan Auto Scaling secara otomatis." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS CloudFormation" },
+          "id": { "why": "Salah. CloudFormation memerlukan penulisan template infrastruktur secara manual." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon S3" },
+          "id": { "why": "Salah. S3 hanya mendukung hosting website statis (HTML/CSS/JS), tidak bisa menjalankan server backend Node.js." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS CodeCommit" },
+          "id": { "why": "Salah. CodeCommit adalah layanan repositori Git privat, bukan platform hosting aplikasi." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Elastic Beanstalk",
+        "url": "https://aws.amazon.com/elasticbeanstalk/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-013",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["route53"],
+    "text": {
+      "en": {
+        "stem": "Which highly available and scalable AWS service translates human-readable domain names (such as www.example.com) into numeric IP addresses and supports routing policies like latency-based and geolocation routing?"
+      },
+      "id": {
+        "explanation": "Amazon Route 53 adalah layanan Domain Name System (DNS) web yang sangat tersedia (100% SLA) dan skalabel, sekaligus mendukung registrasi domain, health check, dan berbagai routing policy (Simple, Weighted, Latency, Failover, Geolocation).",
+        "examTip": "DNS + domain registration + routing policy (latency/failover/geolocation) = Amazon Route 53 (port 53 adalah port standar DNS!)."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Amazon Route 53" },
+          "id": { "why": "Benar. Route 53 adalah layanan DNS terkelola AWS dengan dukungan berbagai kebijakan routing pintar." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon CloudFront" },
+          "id": { "why": "Salah. CloudFront adalah layanan CDN untuk caching konten, bukan layanan DNS." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Elastic Load Balancing" },
+          "id": { "why": "Salah. ELB mendistribusikan trafik ke target backend (EC2/ECS/Lambda), bukan menerjemahkan nama domain DNS." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Global Accelerator" },
+          "id": { "why": "Salah. Global Accelerator memberikan alamat IP statis Anycast melalui jaringan global AWS, bukan layanan DNS." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Amazon Route 53",
+        "url": "https://aws.amazon.com/route53/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-014",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["vpc"],
+    "text": {
+      "en": {
+        "stem": "An EC2 instance inside a private subnet needs to download OS security updates from the internet, while preventing any inbound connections initiated from the internet. Which VPC component should be deployed in a public subnet to enable this?"
+      },
+      "id": {
+        "explanation": "NAT Gateway (Network Address Translation Gateway) ditempatkan di public subnet agar instance di private subnet dapat mengakses internet keluar (outbound) untuk mengunduh patch, sambil tetap memblokir koneksi masuk (inbound) dari internet.",
+        "examTip": "Private subnet akses internet KELUAR saja (tidak bisa diakses dari luar) = NAT Gateway (diletakkan di Public Subnet)."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "NAT Gateway" },
+          "id": { "why": "Benar. NAT Gateway memungkinkan trafik outbound dari private subnet ke internet tanpa mengekspos instance ke trafik inbound." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Internet Gateway" },
+          "id": { "why": "Salah. Menghubungkan langsung subnet ke Internet Gateway menjadikannya public subnet (mengizinkan akses dua arah)." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "VPC Peering" },
+          "id": { "why": "Salah. VPC Peering menghubungkan dua VPC secara privat, bukan menyediakan akses ke internet." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Virtual Private Gateway" },
+          "id": { "why": "Salah. Virtual Private Gateway digunakan untuk koneksi VPN atau Direct Connect ke jaringan on-premises." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "NAT Gateways - Amazon VPC",
+        "url": "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-015",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["elb", "auto-scaling"],
+    "text": {
+      "en": {
+        "stem": "Which combination of AWS services automatically distributes incoming HTTP/HTTPS traffic across multiple EC2 instances in different Availability Zones AND adds or removes instances based on CPU utilization?"
+      },
+      "id": {
+        "explanation": "Application Load Balancer (bagian dari Elastic Load Balancing) mendistribusikan trafik HTTP/HTTPS ke beberapa target di berbagai AZ, sementara Amazon EC2 Auto Scaling otomatis menambah/mengurangi jumlah instance berdasarkan metrik seperti CPU utilization.",
+        "examTip": "Distribusi trafik = Elastic Load Balancing (ALB). Tambah/kurang jumlah instance otomatis = Amazon EC2 Auto Scaling."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Elastic Load Balancing (ALB) and Amazon EC2 Auto Scaling" },
+          "id": { "why": "Benar. Kombinasi ALB dan EC2 Auto Scaling adalah arsitektur standar AWS untuk high availability dan elasticity." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Route 53 and AWS CloudTrail" },
+          "id": { "why": "Salah. CloudTrail adalah layanan audit API dan tidak melakukan scaling instance." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon CloudFront and Amazon S3" },
+          "id": { "why": "Salah. Kombinasi ini untuk distribusi konten statis, bukan scaling compute EC2." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Direct Connect and Amazon VPC" },
+          "id": { "why": "Salah. Direct Connect adalah koneksi privat on-premises ke AWS." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Elastic Load Balancing",
+        "url": "https://aws.amazon.com/elasticloadbalancing/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-016",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 1,
+    "status": "published",
+    "version": 1,
+    "tags": ["cloudwatch"],
+    "text": {
+      "en": {
+        "stem": "An operations engineer wants to monitor CPU utilization and network throughput of Amazon EC2 instances in real time and trigger an alarm whenever average CPU exceeds 80% for 5 minutes. Which AWS service should be used?"
+      },
+      "id": {
+        "explanation": "Amazon CloudWatch mengumpulkan metrik, log, dan event dari resource AWS secara real-time, serta memungkinkan pembuatan CloudWatch Alarms untuk mengirim notifikasi atau memicu aksi Auto Scaling ketika ambang batas terlampaui.",
+        "examTip": "Monitoring metrik (CPU, disk, network) + Alarm + Logs = Amazon CloudWatch."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Amazon CloudWatch" },
+          "id": { "why": "Benar. CloudWatch memantau metrik performa resource AWS dan memicu alarm berdasarkan ambang batas." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS CloudTrail" },
+          "id": { "why": "Salah. CloudTrail mencatat audit panggilan API, bukan metrik CPU atau alarm performa." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS X-Ray" },
+          "id": { "why": "Salah. AWS X-Ray digunakan untuk distributed tracing permintaan pada aplikasi microservices." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Trusted Advisor" },
+          "id": { "why": "Salah. Trusted Advisor memberikan rekomendasi best practice, bukan alarm CPU real-time." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Amazon CloudWatch",
+        "url": "https://aws.amazon.com/cloudwatch/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-017",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["ai-ml"],
+    "text": {
+      "en": {
+        "stem": "A media company wants to automatically detect inappropriate content, identify celebrities, and extract text from uploaded images and videos without training custom machine learning models. Which AWS AI service should they use?"
+      },
+      "id": {
+        "explanation": "Amazon Rekognition adalah layanan computer vision siap pakai berbasis API untuk menganalisis gambar dan video, termasuk deteksi objek, wajah, selebriti, moderasi konten, dan ekstraksi teks.",
+        "examTip": "Hafalkan cepat layanan AI AWS: Rekognition (gambar/video), Polly (text-to-speech), Transcribe (speech-to-text), Translate (terjemahan), Comprehend (NLP sentimen), Textract (ekstrak formulir/dokumen PDF), Bedrock (Generative AI foundation models)."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Amazon Rekognition" },
+          "id": { "why": "Benar. Amazon Rekognition menganalisis gambar dan video untuk moderasi konten, deteksi objek, dan pengenalan wajah." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Comprehend" },
+          "id": { "why": "Salah. Amazon Comprehend adalah layanan NLP untuk menganalisis sentimen dan entitas dalam teks." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Polly" },
+          "id": { "why": "Salah. Amazon Polly mengubah teks menjadi suara alami (text-to-speech)." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Lex" },
+          "id": { "why": "Salah. Amazon Lex digunakan untuk membangun chatbot percakapan suara dan teks." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Amazon Rekognition",
+        "url": "https://aws.amazon.com/rekognition/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-018",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["ai-ml"],
+    "text": {
+      "en": {
+        "stem": "A company wants to build a generative AI customer-support assistant using foundation models (FMs) from multiple providers (such as Anthropic Claude, Meta Llama, and Amazon Titan) through a single serverless API without managing GPU infrastructure. Which AWS service should they use?"
+      },
+      "id": {
+        "explanation": "Amazon Bedrock adalah layanan serverless terkelola penuh untuk membangun dan menskalakan aplikasi Generative AI menggunakan berbagai Foundation Models (FMs) terkemuka melalui satu API terpadu.",
+        "examTip": "Serverless Generative AI + akses berbagai Foundation Models via API = Amazon Bedrock. Jika melatih/hosting custom ML model end-to-end = Amazon SageMaker."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Amazon Bedrock" },
+          "id": { "why": "Benar. Amazon Bedrock menyediakan akses serverless ke berbagai Foundation Models untuk aplikasi Generative AI." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon SageMaker" },
+          "id": { "why": "Salah. SageMaker adalah platform ML lengkap untuk membangun, melatih, dan men-deploy model ML kustom (memerlukan pengelolaan endpoint/training)." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Textract" },
+          "id": { "why": "Salah. Textract khusus mengekstrak teks, tabel, dan formulir dari dokumen hasil scan." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Transcribe" },
+          "id": { "why": "Salah. Transcribe mengubah rekaman audio/ucapan menjadi teks (speech-to-text)." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Amazon Bedrock",
+        "url": "https://aws.amazon.com/bedrock/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-019",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["systems-manager"],
+    "text": {
+      "en": {
+        "stem": "An administrator needs to securely connect to a Linux EC2 instance in a private subnet for shell access and automate OS patching across 200 instances without opening SSH port 22 or using bastion hosts. Which AWS service provides these capabilities?"
+      },
+      "id": {
+        "explanation": "AWS Systems Manager (khususnya fitur Session Manager dan Patch Manager) memungkinkan akses shell aman ke EC2 tanpa membuka port SSH 22 atau bastion host, serta mengotomasi patching OS secara massal di EC2 maupun server on-premises.",
+        "examTip": "Akses shell EC2 tanpa port 22/bastion + patching OS massal = AWS Systems Manager (Session Manager & Patch Manager)."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Systems Manager" },
+          "id": { "why": "Benar. Systems Manager menyediakan Session Manager (tanpa SSH port 22) dan Patch Manager untuk patching massal." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Direct Connect" },
+          "id": { "why": "Salah. Direct Connect adalah koneksi jaringan fisik privat, bukan alat manajemen patching atau shell session." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS CloudTrail" },
+          "id": { "why": "Salah. CloudTrail hanya mencatat log panggilan API." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Inspector" },
+          "id": { "why": "Salah. Inspector memindai kerentanan CVE, namun tidak melakukan patching atau akses shell." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Systems Manager",
+        "url": "https://aws.amazon.com/systems-manager/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-020",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["api-gateway", "lambda"],
+    "text": {
+      "en": {
+        "stem": "A company is building a serverless REST API backend using AWS Lambda and needs a fully managed service to handle HTTPS endpoints, request throttling, API keys, and authorization. Which AWS service should be placed in front of Lambda?"
+      },
+      "id": {
+        "explanation": "Amazon API Gateway adalah layanan terkelola penuh untuk membuat, menerbitkan, mengamankan, dan memantau REST, HTTP, serta WebSocket API pada skala apa pun — merupakan pintu depan standar untuk arsitektur serverless AWS Lambda.",
+        "examTip": "Serverless REST/WebSocket API + throttling + auth di depan Lambda = Amazon API Gateway."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "Amazon API Gateway" },
+          "id": { "why": "Benar. API Gateway menangani routing REST/WebSocket, throttling, API keys, dan autentikasi untuk backend Lambda." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon SQS" },
+          "id": { "why": "Salah. SQS adalah layanan message queue asinkron, bukan gateway HTTP/REST API." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Direct Connect" },
+          "id": { "why": "Salah. Direct Connect adalah jalur jaringan privat ke on-premises." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Route 53" },
+          "id": { "why": "Salah. Route 53 adalah layanan DNS, tidak menangani throttling atau otorisasi endpoint REST API." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "Amazon API Gateway",
+        "url": "https://aws.amazon.com/api-gateway/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-021",
+    "domainId": 3,
+    "type": "multiple",
+    "correctCount": 2,
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["migration", "s3"],
+    "text": {
+      "en": {
+        "stem": "A company needs to migrate 80 TB of scientific research data from an on-premises data center with limited internet bandwidth AND also migrate an on-premises Oracle database to Amazon Aurora with minimal downtime. Which TWO AWS services should be used? (Select TWO.)"
+      },
+      "id": {
+        "explanation": "AWS Snowball Edge (bagian dari AWS Snow Family) digunakan untuk transfer data fisik skala puluhan terabyte saat bandwidth internet terbatas. AWS Database Migration Service (AWS DMS) digunakan untuk migrasi database (termasuk heterogen seperti Oracle ke Aurora) dengan downtime minimal.",
+        "examTip": "Transfer data fisik offline (TB-PB) = AWS Snowball / Snowmobile. Migrasi database minimal downtime = AWS DMS!"
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Snowball Edge" },
+          "id": { "why": "Benar. Snowball Edge adalah perangkat fisik tahan banting untuk memindahkan data puluhan TB tanpa membebani internet." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Database Migration Service (AWS DMS)" },
+          "id": { "why": "Benar. AWS DMS memigrasikan database relasional (termasuk heterogen Oracle ke Aurora) dengan downtime sangat minimal." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon CloudFront" },
+          "id": { "why": "Salah. CloudFront adalah CDN untuk distribusi konten ke pengguna, bukan alat migrasi data 80 TB atau database." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Elastic Beanstalk" },
+          "id": { "why": "Salah. Elastic Beanstalk adalah layanan deployment aplikasi web." }
+        }
+      },
+      {
+        "position": 5,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon Athena" },
+          "id": { "why": "Salah. Athena adalah layanan query SQL serverless langsung pada data yang sudah ada di Amazon S3." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Snowball & AWS DMS",
+        "url": "https://aws.amazon.com/dms/"
+      }
+    ]
+  },
+  {
+    "code": "CLF-D3-022",
+    "domainId": 3,
+    "type": "single",
+    "difficulty": 2,
+    "status": "published",
+    "version": 1,
+    "tags": ["vpc"],
+    "text": {
+      "en": {
+        "stem": "An enterprise requires a dedicated, private, high-bandwidth network connection between its on-premises headquarters and AWS that bypasses the public internet for consistent network performance. Which AWS service meets this requirement?"
+      },
+      "id": {
+        "explanation": "AWS Direct Connect membangun koneksi jaringan fiber fisik terdedikasi antara data center on-premises dan AWS, melewati internet publik untuk bandwidth tinggi dan performa jaringan yang konsisten.",
+        "examTip": "Koneksi privat fisik dedicated (tanpa internet publik) = AWS Direct Connect. Koneksi terenkripsi lewat internet publik = AWS Site-to-Site VPN."
+      }
+    },
+    "options": [
+      {
+        "position": 1,
+        "correct": true,
+        "text": {
+          "en": { "label": "AWS Direct Connect" },
+          "id": { "why": "Benar. AWS Direct Connect menyediakan jalur jaringan privat khusus yang melewati internet publik." }
+        }
+      },
+      {
+        "position": 2,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS Site-to-Site VPN" },
+          "id": { "why": "Salah. Site-to-Site VPN membangun terowongan IPsec terenkripsi di atas internet publik." }
+        }
+      },
+      {
+        "position": 3,
+        "correct": false,
+        "text": {
+          "en": { "label": "Amazon VPC Peering" },
+          "id": { "why": "Salah. VPC Peering menghubungkan dua VPC di dalam AWS, bukan menghubungkan kantor on-premises." }
+        }
+      },
+      {
+        "position": 4,
+        "correct": false,
+        "text": {
+          "en": { "label": "AWS PrivateLink" },
+          "id": { "why": "Salah. PrivateLink menyediakan akses privat dari VPC ke layanan AWS/endpoint tanpa internet, bukan kabel fisik ke headquarters." }
+        }
+      }
+    ],
+    "references": [
+      {
+        "title": "AWS Direct Connect",
+        "url": "https://aws.amazon.com/directconnect/"
+      }
+    ]
+  }
+]
